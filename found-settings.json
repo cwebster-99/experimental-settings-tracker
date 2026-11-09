@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-11-02T19:09:25.249Z",
-  "count": 205,
+  "timestamp": "2026-11-09T19:29:42.641Z",
+  "count": 204,
   "settings": [
     {
       "name": "agents.voice.enabled",
@@ -105,7 +105,7 @@
     {
       "name": "chat.agentHost.forwardSSHAgent",
       "file": "[VS Code] src/vs/sessions/contrib/providers/remoteAgentHost/browser/remoteAgentHost.contribution.ts",
-      "line": 46,
+      "line": 45,
       "area": "chat.agentHost",
       "default": "false",
       "tags": [
@@ -131,7 +131,7 @@
     {
       "name": "chat.allowAnonymousAccess",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 2467,
+      "line": 2481,
       "area": "chat.allowAnonymousAccess",
       "default": "false",
       "tags": [
@@ -154,34 +154,9 @@
       }
     },
     {
-      "name": "chat.defaultToCopilotHarness",
-      "file": "[VS Code] src/vs/platform/agentHost/common/agentHostEnablementService.ts",
-      "line": 89,
-      "area": "chat.defaultToCopilotHarness",
-      "default": "false",
-      "tags": [
-        "experimental"
-      ],
-      "repoPath": "./vscode",
-      "repoFile": "src/vs/platform/agentHost/common/agentHostEnablementService.ts",
-      "repoName": "VS Code",
-      "addedDate": "2026-07-16",
-      "addedCommit": "ce9ca21",
-      "addedBy": {
-        "name": "Tyler James Leonhardt",
-        "email": "2644648+TylerLeonhardt@users.noreply.github.com"
-      },
-      "owner": {
-        "name": "Tyler James Leonhardt",
-        "email": "2644648+TylerLeonhardt@users.noreply.github.com",
-        "date": "2026-07-17",
-        "commit": "ce9ca21"
-      }
-    },
-    {
       "name": "chat.editing.explainChanges.enabled",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 598,
+      "line": 600,
       "area": "chat.editing",
       "default": "false",
       "tags": [
@@ -206,7 +181,7 @@
     {
       "name": "chat.editor.localAgent.enabled",
       "file": "[VS Code] src/vs/platform/agentHost/common/agentHostEnablementService.ts",
-      "line": 96,
+      "line": 92,
       "area": "chat.editor",
       "default": "true",
       "tags": [
@@ -229,34 +204,9 @@
       }
     },
     {
-      "name": "chat.editor.preferCopilotHarness",
-      "file": "[VS Code] src/vs/platform/agentHost/common/agentHostEnablementService.ts",
-      "line": 71,
-      "area": "chat.editor",
-      "default": "false",
-      "tags": [
-        "experimental"
-      ],
-      "repoPath": "./vscode",
-      "repoFile": "src/vs/platform/agentHost/common/agentHostEnablementService.ts",
-      "repoName": "VS Code",
-      "addedDate": "2026-07-16",
-      "addedCommit": "44908a4",
-      "addedBy": {
-        "name": "Tyler James Leonhardt",
-        "email": "2644648+TylerLeonhardt@users.noreply.github.com"
-      },
-      "owner": {
-        "name": "Tyler James Leonhardt",
-        "email": "2644648+TylerLeonhardt@users.noreply.github.com",
-        "date": "2026-07-16",
-        "commit": "44908a4"
-      }
-    },
-    {
       "name": "chat.experimentalSessionsWindowOverride",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 333,
+      "line": 335,
       "area": "chat.experimentalSessionsWindowOverride",
       "default": "false",
       "tags": [
@@ -281,7 +231,7 @@
     {
       "name": "chat.extensionUnification.enabled",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 2512,
+      "line": 2526,
       "area": "chat.extensionUnification",
       "default": "true",
       "tags": [
@@ -306,7 +256,7 @@
     {
       "name": "chat.implicitContext.enabled",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 544,
+      "line": 546,
       "area": "chat.implicitContext",
       "default": "{",
       "tags": [
@@ -331,7 +281,7 @@
     {
       "name": "chat.implicitContext.includeActiveEditor",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 572,
+      "line": 574,
       "area": "chat.implicitContext",
       "default": "true",
       "tags": [
@@ -356,7 +306,7 @@
     {
       "name": "chat.sshRemoteAgentHostCommand",
       "file": "[VS Code] src/vs/sessions/contrib/providers/remoteAgentHost/browser/remoteAgentHost.contribution.ts",
-      "line": 32,
+      "line": 31,
       "area": "chat.sshRemoteAgentHostCommand",
       "default": "''",
       "tags": [
@@ -382,7 +332,7 @@
     {
       "name": "chat.wslRemoteAgentHostCommand",
       "file": "[VS Code] src/vs/sessions/contrib/providers/remoteAgentHost/browser/remoteAgentHost.contribution.ts",
-      "line": 39,
+      "line": 38,
       "area": "chat.wslRemoteAgentHostCommand",
       "default": "''",
       "tags": [
@@ -408,7 +358,7 @@
     {
       "name": "dictation.enabled",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 358,
+      "line": 360,
       "area": "dictation.enabled",
       "default": "true",
       "tags": [
@@ -433,7 +383,7 @@
     {
       "name": "dictation.experimental.llmCleanup",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 427,
+      "line": 429,
       "area": "dictation.experimental",
       "default": "true",
       "tags": [
@@ -458,7 +408,7 @@
     {
       "name": "dictation.experimental.llmCleanupModel",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 444,
+      "line": 446,
       "area": "dictation.experimental",
       "default": "'auto'",
       "tags": [
@@ -483,7 +433,7 @@
     {
       "name": "dictation.model",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 375,
+      "line": 377,
       "area": "dictation.model",
       "default": "<computed>",
       "tags": [
@@ -508,7 +458,7 @@
     {
       "name": "diffEditor.experimental.verifyDiffSampleRate",
       "file": "[VS Code] src/vs/editor/common/config/editorConfigurationSchema.ts",
-      "line": 278,
+      "line": 279,
       "area": "diffEditor.experimental",
       "default": "0",
       "tags": [
@@ -708,7 +658,7 @@
     {
       "name": "editor.inlineSuggest.edits.longDistanceHintContextLineCount",
       "file": "[VS Code] src/vs/editor/common/config/editorOptions.ts",
-      "line": 4716,
+      "line": 4809,
       "area": "editor.inlineSuggest",
       "default": "defaults.edits.longDistanceHintContextLineCount",
       "tags": [
@@ -734,7 +684,7 @@
     {
       "name": "editor.inlineSuggest.edits.showLongDistanceHint",
       "file": "[VS Code] src/vs/editor/common/config/editorOptions.ts",
-      "line": 4710,
+      "line": 4803,
       "area": "editor.inlineSuggest",
       "default": "defaults.edits.showLongDistanceHint",
       "tags": [
@@ -760,7 +710,7 @@
     {
       "name": "editor.inlineSuggest.experimental.emptyResponseInformation",
       "file": "[VS Code] src/vs/editor/common/config/editorOptions.ts",
-      "line": 4670,
+      "line": 4763,
       "area": "editor.inlineSuggest",
       "default": "defaults.experimental.emptyResponseInformation",
       "tags": [
@@ -785,7 +735,7 @@
     {
       "name": "editor.inlineSuggest.experimental.showOnSuggestConflict",
       "file": "[VS Code] src/vs/editor/common/config/editorOptions.ts",
-      "line": 4688,
+      "line": 4781,
       "area": "editor.inlineSuggest",
       "default": "defaults.experimental.showOnSuggestConflict",
       "tags": [
@@ -810,7 +760,7 @@
     {
       "name": "editor.inlineSuggest.experimental.suppressInlineSuggestions",
       "file": "[VS Code] src/vs/editor/common/config/editorOptions.ts",
-      "line": 4661,
+      "line": 4754,
       "area": "editor.inlineSuggest",
       "default": "defaults.experimental.suppressInlineSuggestions",
       "tags": [
@@ -835,7 +785,7 @@
     {
       "name": "editor.inlineSuggest.triggerCommandOnProviderChange",
       "file": "[VS Code] src/vs/editor/common/config/editorOptions.ts",
-      "line": 4679,
+      "line": 4772,
       "area": "editor.inlineSuggest",
       "default": "defaults.triggerCommandOnProviderChange",
       "tags": [
@@ -5048,6 +4998,31 @@
       }
     },
     {
+      "name": "update.restartWhenIdle",
+      "file": "[VS Code] src/vs/platform/update/common/update.config.contribution.ts",
+      "line": 74,
+      "area": "update.restartWhenIdle",
+      "default": "false",
+      "tags": [
+        "experimental"
+      ],
+      "repoPath": "./vscode",
+      "repoFile": "src/vs/platform/update/common/update.config.contribution.ts",
+      "repoName": "VS Code",
+      "addedDate": "2026-11-03",
+      "addedCommit": "e5568db",
+      "addedBy": {
+        "name": "Alexandru Dima",
+        "email": "alex.dima@outlook.com"
+      },
+      "owner": {
+        "name": "Alexandru Dima",
+        "email": "alex.dima@outlook.com",
+        "date": "2026-11-03",
+        "commit": "e5568db"
+      }
+    },
+    {
       "name": "workbench.browser.experimentalUserTools.enabled",
       "file": "[VS Code] src/vs/workbench/contrib/browserView/electron-browser/features/browserEditorChatFeatures.ts",
       "line": 1152,
@@ -5271,7 +5246,7 @@
     {
       "name": "workbench.welcomePage.experimentalOnboarding",
       "file": "[VS Code] src/vs/workbench/contrib/welcomeGettingStarted/browser/gettingStarted.contribution.ts",
-      "line": 334,
+      "line": 322,
       "area": "workbench.welcomePage",
       "default": "true",
       "tags": [
