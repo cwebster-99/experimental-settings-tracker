@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-11-09T19:29:42.641Z",
-  "count": 204,
+  "timestamp": "2026-11-16T19:15:48.051Z",
+  "count": 207,
   "settings": [
     {
       "name": "agents.voice.enabled",
@@ -131,7 +131,7 @@
     {
       "name": "chat.allowAnonymousAccess",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 2481,
+      "line": 2524,
       "area": "chat.allowAnonymousAccess",
       "default": "false",
       "tags": [
@@ -156,7 +156,7 @@
     {
       "name": "chat.editing.explainChanges.enabled",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 600,
+      "line": 595,
       "area": "chat.editing",
       "default": "false",
       "tags": [
@@ -206,7 +206,7 @@
     {
       "name": "chat.experimentalSessionsWindowOverride",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 335,
+      "line": 343,
       "area": "chat.experimentalSessionsWindowOverride",
       "default": "false",
       "tags": [
@@ -231,7 +231,7 @@
     {
       "name": "chat.extensionUnification.enabled",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 2526,
+      "line": 2569,
       "area": "chat.extensionUnification",
       "default": "true",
       "tags": [
@@ -256,7 +256,7 @@
     {
       "name": "chat.implicitContext.enabled",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 546,
+      "line": 541,
       "area": "chat.implicitContext",
       "default": "{",
       "tags": [
@@ -281,7 +281,7 @@
     {
       "name": "chat.implicitContext.includeActiveEditor",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 574,
+      "line": 569,
       "area": "chat.implicitContext",
       "default": "true",
       "tags": [
@@ -358,7 +358,7 @@
     {
       "name": "dictation.enabled",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 360,
+      "line": 368,
       "area": "dictation.enabled",
       "default": "true",
       "tags": [
@@ -383,7 +383,7 @@
     {
       "name": "dictation.experimental.llmCleanup",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 429,
+      "line": 437,
       "area": "dictation.experimental",
       "default": "true",
       "tags": [
@@ -408,7 +408,7 @@
     {
       "name": "dictation.experimental.llmCleanupModel",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 446,
+      "line": 454,
       "area": "dictation.experimental",
       "default": "'auto'",
       "tags": [
@@ -433,7 +433,7 @@
     {
       "name": "dictation.model",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 377,
+      "line": 385,
       "area": "dictation.model",
       "default": "<computed>",
       "tags": [
@@ -658,7 +658,7 @@
     {
       "name": "editor.inlineSuggest.edits.longDistanceHintContextLineCount",
       "file": "[VS Code] src/vs/editor/common/config/editorOptions.ts",
-      "line": 4809,
+      "line": 4811,
       "area": "editor.inlineSuggest",
       "default": "defaults.edits.longDistanceHintContextLineCount",
       "tags": [
@@ -684,7 +684,7 @@
     {
       "name": "editor.inlineSuggest.edits.showLongDistanceHint",
       "file": "[VS Code] src/vs/editor/common/config/editorOptions.ts",
-      "line": 4803,
+      "line": 4805,
       "area": "editor.inlineSuggest",
       "default": "defaults.edits.showLongDistanceHint",
       "tags": [
@@ -710,7 +710,7 @@
     {
       "name": "editor.inlineSuggest.experimental.emptyResponseInformation",
       "file": "[VS Code] src/vs/editor/common/config/editorOptions.ts",
-      "line": 4763,
+      "line": 4764,
       "area": "editor.inlineSuggest",
       "default": "defaults.experimental.emptyResponseInformation",
       "tags": [
@@ -735,7 +735,7 @@
     {
       "name": "editor.inlineSuggest.experimental.showOnSuggestConflict",
       "file": "[VS Code] src/vs/editor/common/config/editorOptions.ts",
-      "line": 4781,
+      "line": 4782,
       "area": "editor.inlineSuggest",
       "default": "defaults.experimental.showOnSuggestConflict",
       "tags": [
@@ -760,7 +760,7 @@
     {
       "name": "editor.inlineSuggest.experimental.suppressInlineSuggestions",
       "file": "[VS Code] src/vs/editor/common/config/editorOptions.ts",
-      "line": 4754,
+      "line": 4755,
       "area": "editor.inlineSuggest",
       "default": "defaults.experimental.suppressInlineSuggestions",
       "tags": [
@@ -785,7 +785,7 @@
     {
       "name": "editor.inlineSuggest.triggerCommandOnProviderChange",
       "file": "[VS Code] src/vs/editor/common/config/editorOptions.ts",
-      "line": 4772,
+      "line": 4773,
       "area": "editor.inlineSuggest",
       "default": "defaults.triggerCommandOnProviderChange",
       "tags": [
@@ -1123,7 +1123,7 @@
     {
       "name": "github.copilot.chat.agentDebugLog.fileLogging.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 5086,
+      "line": 5096,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -1150,7 +1150,7 @@
     {
       "name": "github.copilot.chat.agentDebugLog.fileLogging.flushIntervalMs",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 5096,
+      "line": 5106,
       "area": "github.copilot",
       "default": "4000",
       "tags": [
@@ -1176,7 +1176,7 @@
     {
       "name": "github.copilot.chat.agentDebugLog.fileLogging.maxRetainedSessionLogs",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 5106,
+      "line": 5116,
       "area": "github.copilot",
       "default": "50",
       "tags": [
@@ -1203,7 +1203,7 @@
     {
       "name": "github.copilot.chat.agentDebugLog.fileLogging.maxSessionLogSizeMB",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 5117,
+      "line": 5127,
       "area": "github.copilot",
       "default": "100",
       "tags": [
@@ -1740,6 +1740,33 @@
         "email": "12821956+mjbvz@users.noreply.github.com",
         "date": "2026-05-20",
         "commit": "503a4db"
+      }
+    },
+    {
+      "name": "github.copilot.chat.cli.legacyProvider.enabled",
+      "file": "[VS Code] extensions/copilot/package.json",
+      "line": 4997,
+      "area": "github.copilot",
+      "default": "true",
+      "tags": [
+        "advanced",
+        "experimental",
+        "onExp"
+      ],
+      "repoPath": "./vscode",
+      "repoFile": "extensions/copilot/package.json",
+      "repoName": "VS Code",
+      "addedDate": "2026-11-09",
+      "addedCommit": "8f6a1ed",
+      "addedBy": {
+        "name": "Vijay Upadya",
+        "email": "41652029+vijayupadya@users.noreply.github.com"
+      },
+      "owner": {
+        "name": "Vijay Upadya",
+        "email": "41652029+vijayupadya@users.noreply.github.com",
+        "date": "2026-11-10",
+        "commit": "8f6a1ed"
       }
     },
     {
@@ -3990,7 +4017,7 @@
     {
       "name": "github.copilot.chat.searchSubagent.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 5028,
+      "line": 5038,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -4017,7 +4044,7 @@
     {
       "name": "github.copilot.chat.searchSubagent.model",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 5046,
+      "line": 5056,
       "area": "github.copilot",
       "default": "\"\"",
       "tags": [
@@ -4044,7 +4071,7 @@
     {
       "name": "github.copilot.chat.searchSubagent.subagentSemanticSearchEnabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 5076,
+      "line": 5086,
       "area": "github.copilot",
       "default": "true",
       "tags": [
@@ -4071,7 +4098,7 @@
     {
       "name": "github.copilot.chat.searchSubagent.thoroughnessEnabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 5066,
+      "line": 5076,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -4098,7 +4125,7 @@
     {
       "name": "github.copilot.chat.searchSubagent.toolCallLimit",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 5056,
+      "line": 5066,
       "area": "github.copilot",
       "default": "4",
       "tags": [
@@ -4799,7 +4826,7 @@
     {
       "name": "imageCarousel.explorerContextMenu.enabled",
       "file": "[VS Code] src/vs/workbench/contrib/imageCarousel/browser/imageCarousel.contribution.ts",
-      "line": 40,
+      "line": 42,
       "area": "imageCarousel.explorerContextMenu",
       "default": "true",
       "tags": [
@@ -4849,7 +4876,7 @@
     {
       "name": "markdown.experimental.richLinks.enabled",
       "file": "[VS Code] extensions/markdown-language-features/package.json",
-      "line": 1466,
+      "line": 1598,
       "area": "markdown.experimental",
       "default": "true",
       "tags": [
@@ -4895,6 +4922,31 @@
         "email": "3372902+lszomoru@users.noreply.github.com",
         "date": "2025-10-30",
         "commit": "9e8f533"
+      }
+    },
+    {
+      "name": "scm.structuralDiff.enabled",
+      "file": "[VS Code] src/vs/workbench/contrib/scm/browser/scm.contribution.ts",
+      "line": 385,
+      "area": "scm.structuralDiff",
+      "default": "false",
+      "tags": [
+        "experimental"
+      ],
+      "repoPath": "./vscode",
+      "repoFile": "src/vs/workbench/contrib/scm/browser/scm.contribution.ts",
+      "repoName": "VS Code",
+      "addedDate": "2026-11-13",
+      "addedCommit": "580745c",
+      "addedBy": {
+        "name": "Dirk Bäumer",
+        "email": "dirkb@microsoft.com"
+      },
+      "owner": {
+        "name": "Dirk Bäumer",
+        "email": "dirkb@microsoft.com",
+        "date": "2026-11-13",
+        "commit": "580745c"
       }
     },
     {
@@ -5025,7 +5077,7 @@
     {
       "name": "workbench.browser.experimentalUserTools.enabled",
       "file": "[VS Code] src/vs/workbench/contrib/browserView/electron-browser/features/browserEditorChatFeatures.ts",
-      "line": 1152,
+      "line": 1154,
       "area": "workbench.browser",
       "default": "false",
       "tags": [
@@ -5050,7 +5102,7 @@
     {
       "name": "workbench.commandPalette.experimental.askChatLocation",
       "file": "[VS Code] src/vs/workbench/browser/workbench.contribution.ts",
-      "line": 532,
+      "line": 548,
       "area": "workbench.commandPalette",
       "default": null,
       "tags": [
@@ -5075,7 +5127,7 @@
     {
       "name": "workbench.commandPalette.experimental.enableNaturalLanguageSearch",
       "file": "[VS Code] src/vs/workbench/browser/workbench.contribution.ts",
-      "line": 549,
+      "line": 565,
       "area": "workbench.commandPalette",
       "default": null,
       "tags": [
@@ -5100,7 +5152,7 @@
     {
       "name": "workbench.commandPalette.experimental.suggestCommands",
       "file": "[VS Code] src/vs/workbench/browser/workbench.contribution.ts",
-      "line": 526,
+      "line": 542,
       "area": "workbench.commandPalette",
       "default": null,
       "tags": [
@@ -5125,7 +5177,7 @@
     {
       "name": "workbench.commandPalette.showAskInChat",
       "file": "[VS Code] src/vs/workbench/browser/workbench.contribution.ts",
-      "line": 543,
+      "line": 559,
       "area": "workbench.commandPalette",
       "default": null,
       "tags": [
@@ -5145,6 +5197,29 @@
         "email": "dmitriv@microsoft.com",
         "date": "2025-10-11",
         "commit": "5f88101"
+      }
+    },
+    {
+      "name": "workbench.editor.experimental.emptyEditorHintActions",
+      "file": "[VS Code] src/vs/workbench/browser/workbench.contribution.ts",
+      "line": 182,
+      "area": "workbench.editor",
+      "default": null,
+      "tags": [],
+      "repoPath": "./vscode",
+      "repoFile": "src/vs/workbench/browser/workbench.contribution.ts",
+      "repoName": "VS Code",
+      "addedDate": "2026-11-12",
+      "addedCommit": "4b76638",
+      "addedBy": {
+        "name": "Henning Dieterichs",
+        "email": "hdieterichs@microsoft.com"
+      },
+      "owner": {
+        "name": "Henning Dieterichs",
+        "email": "hdieterichs@microsoft.com",
+        "date": "2026-11-12",
+        "commit": "4b76638"
       }
     },
     {
@@ -5221,7 +5296,7 @@
     {
       "name": "workbench.secondarySideBar.forceMaximized",
       "file": "[VS Code] src/vs/workbench/browser/workbench.contribution.ts",
-      "line": 630,
+      "line": 646,
       "area": "workbench.secondarySideBar",
       "default": "false",
       "tags": [
