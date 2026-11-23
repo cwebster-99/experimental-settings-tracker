@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-11-16T19:15:48.051Z",
-  "count": 207,
+  "timestamp": "2026-11-23T20:53:17.071Z",
+  "count": 211,
   "settings": [
     {
       "name": "agents.voice.enabled",
@@ -55,7 +55,7 @@
     {
       "name": "breadcrumbs.showEditorType",
       "file": "[VS Code] src/vs/workbench/browser/parts/editor/breadcrumbs.ts",
-      "line": 172,
+      "line": 211,
       "area": "breadcrumbs.showEditorType",
       "default": "true",
       "tags": [
@@ -80,7 +80,7 @@
     {
       "name": "chat.agent.thinking.collapsedTools",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chatProgressConfiguration.ts",
-      "line": 83,
+      "line": 118,
       "area": "chat.agent",
       "default": "'always'",
       "tags": [
@@ -131,7 +131,7 @@
     {
       "name": "chat.allowAnonymousAccess",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 2524,
+      "line": 2513,
       "area": "chat.allowAnonymousAccess",
       "default": "false",
       "tags": [
@@ -156,7 +156,7 @@
     {
       "name": "chat.editing.explainChanges.enabled",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 595,
+      "line": 590,
       "area": "chat.editing",
       "default": "false",
       "tags": [
@@ -206,7 +206,7 @@
     {
       "name": "chat.experimentalSessionsWindowOverride",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 343,
+      "line": 344,
       "area": "chat.experimentalSessionsWindowOverride",
       "default": "false",
       "tags": [
@@ -231,7 +231,7 @@
     {
       "name": "chat.extensionUnification.enabled",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 2569,
+      "line": 2558,
       "area": "chat.extensionUnification",
       "default": "true",
       "tags": [
@@ -256,7 +256,7 @@
     {
       "name": "chat.implicitContext.enabled",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 541,
+      "line": 536,
       "area": "chat.implicitContext",
       "default": "{",
       "tags": [
@@ -281,7 +281,7 @@
     {
       "name": "chat.implicitContext.includeActiveEditor",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 569,
+      "line": 564,
       "area": "chat.implicitContext",
       "default": "true",
       "tags": [
@@ -358,7 +358,7 @@
     {
       "name": "dictation.enabled",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 368,
+      "line": 369,
       "area": "dictation.enabled",
       "default": "true",
       "tags": [
@@ -383,7 +383,7 @@
     {
       "name": "dictation.experimental.llmCleanup",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 437,
+      "line": 438,
       "area": "dictation.experimental",
       "default": "true",
       "tags": [
@@ -408,7 +408,7 @@
     {
       "name": "dictation.experimental.llmCleanupModel",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 454,
+      "line": 455,
       "area": "dictation.experimental",
       "default": "'auto'",
       "tags": [
@@ -433,7 +433,7 @@
     {
       "name": "dictation.model",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 385,
+      "line": 386,
       "area": "dictation.model",
       "default": "<computed>",
       "tags": [
@@ -835,7 +835,7 @@
     {
       "name": "git.optimisticUpdate",
       "file": "[VS Code] extensions/git/package.json",
-      "line": 4053,
+      "line": 4054,
       "area": "git.optimisticUpdate",
       "default": "true",
       "tags": [
@@ -860,7 +860,7 @@
     {
       "name": "git.worktreeIncludeFiles",
       "file": "[VS Code] extensions/git/package.json",
-      "line": 3734,
+      "line": 3735,
       "area": "git.worktreeIncludeFiles",
       "default": "[]",
       "tags": [
@@ -885,7 +885,7 @@
     {
       "name": "git.worktreeSymlinkFolders",
       "file": "[VS Code] extensions/git/package.json",
-      "line": 3746,
+      "line": 3747,
       "area": "git.worktreeSymlinkFolders",
       "default": "[]",
       "tags": [
@@ -4751,7 +4751,7 @@
     {
       "name": "http.experimental.networkInterfaceCheckInterval",
       "file": "[VS Code] src/vs/platform/request/common/request.ts",
-      "line": 420,
+      "line": 423,
       "area": "http.experimental",
       "default": "300",
       "tags": [
@@ -4776,7 +4776,7 @@
     {
       "name": "http.experimental.systemCertificatesV2",
       "file": "[VS Code] src/vs/platform/request/common/request.ts",
-      "line": 401,
+      "line": 404,
       "area": "http.experimental",
       "default": "false",
       "tags": [
@@ -4801,7 +4801,7 @@
     {
       "name": "http.systemCertificatesNode",
       "file": "[VS Code] src/vs/platform/request/common/request.ts",
-      "line": 391,
+      "line": 393,
       "area": "http.systemCertificatesNode",
       "default": "systemCertificatesNodeDefault",
       "tags": [
@@ -4871,6 +4871,32 @@
         "email": "don.jayamanne@outlook.com",
         "date": "2024-09-12",
         "commit": "c4645ea"
+      }
+    },
+    {
+      "name": "markdown.editor.initialMode",
+      "file": "[VS Code] extensions/markdown-language-features/package.json",
+      "line": 1614,
+      "area": "markdown.editor",
+      "default": "\"read\"",
+      "tags": [
+        "experimental",
+        "onExP"
+      ],
+      "repoPath": "./vscode",
+      "repoFile": "extensions/markdown-language-features/package.json",
+      "repoName": "VS Code",
+      "addedDate": "2026-11-19",
+      "addedCommit": "a0d97fb",
+      "addedBy": {
+        "name": "Henning Dieterichs",
+        "email": "hdieterichs@microsoft.com"
+      },
+      "owner": {
+        "name": "Henning Dieterichs",
+        "email": "hdieterichs@microsoft.com",
+        "date": "2026-11-19",
+        "commit": "a0d97fb"
       }
     },
     {
@@ -5025,6 +5051,31 @@
       }
     },
     {
+      "name": "sessions.keepAwakeWhileWorking",
+      "file": "[VS Code] src/vs/platform/agentHost/common/agentHostStarter.config.contribution.ts",
+      "line": 244,
+      "area": "sessions.keepAwakeWhileWorking",
+      "default": null,
+      "tags": [
+        "preview"
+      ],
+      "repoPath": "./vscode",
+      "repoFile": "src/vs/platform/agentHost/common/agentHostStarter.config.contribution.ts",
+      "repoName": "VS Code",
+      "addedDate": "2026-11-19",
+      "addedCommit": "2df724f",
+      "addedBy": {
+        "name": "Megan Rogge",
+        "email": "megan.rogge@microsoft.com"
+      },
+      "owner": {
+        "name": "Megan Rogge",
+        "email": "megan.rogge@microsoft.com",
+        "date": "2026-11-19",
+        "commit": "2df724f"
+      }
+    },
+    {
       "name": "telemetry.performance.inputLatencySamplingProbability",
       "file": "[VS Code] src/vs/workbench/contrib/performance/browser/performance.contribution.ts",
       "line": 151,
@@ -5050,9 +5101,34 @@
       }
     },
     {
-      "name": "update.restartWhenIdle",
+      "name": "update.enableEarlyStaging",
       "file": "[VS Code] src/vs/platform/update/common/update.config.contribution.ts",
       "line": 74,
+      "area": "update.enableEarlyStaging",
+      "default": "false",
+      "tags": [
+        "experimental"
+      ],
+      "repoPath": "./vscode",
+      "repoFile": "src/vs/platform/update/common/update.config.contribution.ts",
+      "repoName": "VS Code",
+      "addedDate": "2026-11-17",
+      "addedCommit": "6694f88",
+      "addedBy": {
+        "name": "Robo",
+        "email": "hop2deep@gmail.com"
+      },
+      "owner": {
+        "name": "Robo",
+        "email": "hop2deep@gmail.com",
+        "date": "2026-11-17",
+        "commit": "6694f88"
+      }
+    },
+    {
+      "name": "update.restartWhenIdle",
+      "file": "[VS Code] src/vs/platform/update/common/update.config.contribution.ts",
+      "line": 83,
       "area": "update.restartWhenIdle",
       "default": "false",
       "tags": [
@@ -5102,7 +5178,7 @@
     {
       "name": "workbench.commandPalette.experimental.askChatLocation",
       "file": "[VS Code] src/vs/workbench/browser/workbench.contribution.ts",
-      "line": 548,
+      "line": 555,
       "area": "workbench.commandPalette",
       "default": null,
       "tags": [
@@ -5127,7 +5203,7 @@
     {
       "name": "workbench.commandPalette.experimental.enableNaturalLanguageSearch",
       "file": "[VS Code] src/vs/workbench/browser/workbench.contribution.ts",
-      "line": 565,
+      "line": 572,
       "area": "workbench.commandPalette",
       "default": null,
       "tags": [
@@ -5152,7 +5228,7 @@
     {
       "name": "workbench.commandPalette.experimental.suggestCommands",
       "file": "[VS Code] src/vs/workbench/browser/workbench.contribution.ts",
-      "line": 542,
+      "line": 549,
       "area": "workbench.commandPalette",
       "default": null,
       "tags": [
@@ -5177,7 +5253,7 @@
     {
       "name": "workbench.commandPalette.showAskInChat",
       "file": "[VS Code] src/vs/workbench/browser/workbench.contribution.ts",
-      "line": 559,
+      "line": 566,
       "area": "workbench.commandPalette",
       "default": null,
       "tags": [
@@ -5220,6 +5296,29 @@
         "email": "hdieterichs@microsoft.com",
         "date": "2026-11-12",
         "commit": "4b76638"
+      }
+    },
+    {
+      "name": "workbench.editor.experimental.emptyEditorHintOpenInMarkdownEditor",
+      "file": "[VS Code] src/vs/workbench/browser/workbench.contribution.ts",
+      "line": 189,
+      "area": "workbench.editor",
+      "default": null,
+      "tags": [],
+      "repoPath": "./vscode",
+      "repoFile": "src/vs/workbench/browser/workbench.contribution.ts",
+      "repoName": "VS Code",
+      "addedDate": "2026-11-20",
+      "addedCommit": "cb3368a",
+      "addedBy": {
+        "name": "Henning Dieterichs",
+        "email": "hdieterichs@microsoft.com"
+      },
+      "owner": {
+        "name": "Henning Dieterichs",
+        "email": "hdieterichs@microsoft.com",
+        "date": "2026-11-20",
+        "commit": "cb3368a"
       }
     },
     {
@@ -5296,7 +5395,7 @@
     {
       "name": "workbench.secondarySideBar.forceMaximized",
       "file": "[VS Code] src/vs/workbench/browser/workbench.contribution.ts",
-      "line": 646,
+      "line": 653,
       "area": "workbench.secondarySideBar",
       "default": "false",
       "tags": [
