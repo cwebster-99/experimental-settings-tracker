@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-11-30T21:59:23.566Z",
-  "count": 214,
+  "timestamp": "2026-12-07T22:29:52.814Z",
+  "count": 217,
   "settings": [
     {
       "name": "agents.voice.enabled",
@@ -30,7 +30,7 @@
     {
       "name": "application.experimental.rendererProfiling",
       "file": "[VS Code] src/vs/workbench/contrib/performance/electron-browser/performance.contribution.ts",
-      "line": 40,
+      "line": 30,
       "area": "application.experimental",
       "default": "false",
       "tags": [
@@ -105,7 +105,7 @@
     {
       "name": "chat.agentHost.forwardSSHAgent",
       "file": "[VS Code] src/vs/sessions/contrib/providers/remoteAgentHost/browser/remoteAgentHost.contribution.ts",
-      "line": 45,
+      "line": 48,
       "area": "chat.agentHost",
       "default": "false",
       "tags": [
@@ -131,7 +131,7 @@
     {
       "name": "chat.allowAnonymousAccess",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 2557,
+      "line": 2587,
       "area": "chat.allowAnonymousAccess",
       "default": "false",
       "tags": [
@@ -154,9 +154,34 @@
       }
     },
     {
+      "name": "chat.customizations.location",
+      "file": "[VS Code] src/vs/workbench/contrib/chat/browser/aiCustomization/chatCustomizations.contribution.ts",
+      "line": 25,
+      "area": "chat.customizations",
+      "default": "'auto'",
+      "tags": [
+        "experimental"
+      ],
+      "repoPath": "./vscode",
+      "repoFile": "src/vs/workbench/contrib/chat/browser/aiCustomization/chatCustomizations.contribution.ts",
+      "repoName": "VS Code",
+      "addedDate": "2026-12-02",
+      "addedCommit": "717de41",
+      "addedBy": {
+        "name": "Martin Aeschlimann",
+        "email": "martinae@microsoft.com"
+      },
+      "owner": {
+        "name": "Martin Aeschlimann",
+        "email": "martinae@microsoft.com",
+        "date": "2026-12-02",
+        "commit": "717de41"
+      }
+    },
+    {
       "name": "chat.editing.explainChanges.enabled",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 593,
+      "line": 594,
       "area": "chat.editing",
       "default": "false",
       "tags": [
@@ -206,7 +231,7 @@
     {
       "name": "chat.experimentalSessionsWindowOverride",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 347,
+      "line": 348,
       "area": "chat.experimentalSessionsWindowOverride",
       "default": "false",
       "tags": [
@@ -231,7 +256,7 @@
     {
       "name": "chat.extensionUnification.enabled",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 2602,
+      "line": 2632,
       "area": "chat.extensionUnification",
       "default": "true",
       "tags": [
@@ -256,7 +281,7 @@
     {
       "name": "chat.implicitContext.enabled",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 539,
+      "line": 540,
       "area": "chat.implicitContext",
       "default": "{",
       "tags": [
@@ -281,7 +306,7 @@
     {
       "name": "chat.implicitContext.includeActiveEditor",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 567,
+      "line": 568,
       "area": "chat.implicitContext",
       "default": "true",
       "tags": [
@@ -306,7 +331,7 @@
     {
       "name": "chat.sshRemoteAgentHostCommand",
       "file": "[VS Code] src/vs/sessions/contrib/providers/remoteAgentHost/browser/remoteAgentHost.contribution.ts",
-      "line": 31,
+      "line": 34,
       "area": "chat.sshRemoteAgentHostCommand",
       "default": "''",
       "tags": [
@@ -332,7 +357,7 @@
     {
       "name": "chat.wslRemoteAgentHostCommand",
       "file": "[VS Code] src/vs/sessions/contrib/providers/remoteAgentHost/browser/remoteAgentHost.contribution.ts",
-      "line": 38,
+      "line": 41,
       "area": "chat.wslRemoteAgentHostCommand",
       "default": "''",
       "tags": [
@@ -358,7 +383,7 @@
     {
       "name": "dictation.enabled",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 372,
+      "line": 373,
       "area": "dictation.enabled",
       "default": "true",
       "tags": [
@@ -383,7 +408,7 @@
     {
       "name": "dictation.experimental.llmCleanup",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 441,
+      "line": 442,
       "area": "dictation.experimental",
       "default": "true",
       "tags": [
@@ -408,7 +433,7 @@
     {
       "name": "dictation.experimental.llmCleanupModel",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 458,
+      "line": 459,
       "area": "dictation.experimental",
       "default": "'auto'",
       "tags": [
@@ -433,7 +458,7 @@
     {
       "name": "dictation.model",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 389,
+      "line": 390,
       "area": "dictation.model",
       "default": "<computed>",
       "tags": [
@@ -458,7 +483,7 @@
     {
       "name": "diffEditor.experimental.verifyDiffSampleRate",
       "file": "[VS Code] src/vs/editor/common/config/editorConfigurationSchema.ts",
-      "line": 303,
+      "line": 325,
       "area": "diffEditor.experimental",
       "default": "0",
       "tags": [
@@ -481,9 +506,35 @@
       }
     },
     {
+      "name": "editor.dirtyDiff.useDiffPackage",
+      "file": "[VS Code] src/vs/editor/common/config/editorConfigurationSchema.ts",
+      "line": 193,
+      "area": "editor.dirtyDiff",
+      "default": "false",
+      "tags": [
+        "experimental",
+        "advanced"
+      ],
+      "repoPath": "./vscode",
+      "repoFile": "src/vs/editor/common/config/editorConfigurationSchema.ts",
+      "repoName": "VS Code",
+      "addedDate": "2026-12-02",
+      "addedCommit": "8fca116",
+      "addedBy": {
+        "name": "Henning Dieterichs",
+        "email": "hdieterichs@microsoft.com"
+      },
+      "owner": {
+        "name": "Henning Dieterichs",
+        "email": "hdieterichs@microsoft.com",
+        "date": "2026-12-02",
+        "commit": "8fca116"
+      }
+    },
+    {
       "name": "editor.experimental.asyncTokenization",
       "file": "[VS Code] src/vs/editor/common/config/editorConfigurationSchema.ts",
-      "line": 100,
+      "line": 108,
       "area": "editor.experimental",
       "default": "true",
       "tags": [
@@ -508,7 +559,7 @@
     {
       "name": "editor.experimental.asyncTokenizationVerification",
       "file": "[VS Code] src/vs/editor/common/config/editorConfigurationSchema.ts",
-      "line": 111,
+      "line": 119,
       "area": "editor.experimental",
       "default": "false",
       "tags": [
@@ -533,7 +584,7 @@
     {
       "name": "editor.experimental.editorViewGlyphCache",
       "file": "[VS Code] src/vs/editor/common/config/editorConfigurationSchema.ts",
-      "line": 117,
+      "line": 125,
       "area": "editor.experimental",
       "default": "'characters'",
       "tags": [
@@ -558,7 +609,7 @@
     {
       "name": "editor.experimental.editorViewIncrementalRendering",
       "file": "[VS Code] src/vs/editor/common/config/editorConfigurationSchema.ts",
-      "line": 128,
+      "line": 136,
       "area": "editor.experimental",
       "default": "true",
       "tags": [
@@ -583,7 +634,7 @@
     {
       "name": "editor.experimental.editorViewOverscan",
       "file": "[VS Code] src/vs/editor/common/config/editorConfigurationSchema.ts",
-      "line": 134,
+      "line": 142,
       "area": "editor.experimental",
       "default": "true",
       "tags": [
@@ -608,7 +659,7 @@
     {
       "name": "editor.experimental.preferTreeSitter.css",
       "file": "[VS Code] src/vs/editor/common/config/editorConfigurationSchema.ts",
-      "line": 149,
+      "line": 157,
       "area": "editor.experimental",
       "default": "false",
       "tags": [
@@ -633,7 +684,7 @@
     {
       "name": "editor.experimental.preferTreeSitter.ini",
       "file": "[VS Code] src/vs/editor/common/config/editorConfigurationSchema.ts",
-      "line": 167,
+      "line": 175,
       "area": "editor.experimental",
       "default": "false",
       "tags": [
@@ -658,7 +709,7 @@
     {
       "name": "editor.experimental.preferTreeSitter.regex",
       "file": "[VS Code] src/vs/editor/common/config/editorConfigurationSchema.ts",
-      "line": 176,
+      "line": 184,
       "area": "editor.experimental",
       "default": "false",
       "tags": [
@@ -683,7 +734,7 @@
     {
       "name": "editor.experimental.preferTreeSitter.typescript",
       "file": "[VS Code] src/vs/editor/common/config/editorConfigurationSchema.ts",
-      "line": 158,
+      "line": 166,
       "area": "editor.experimental",
       "default": "false",
       "tags": [
@@ -708,7 +759,7 @@
     {
       "name": "editor.experimental.treeSitterTelemetry",
       "file": "[VS Code] src/vs/editor/common/config/editorConfigurationSchema.ts",
-      "line": 140,
+      "line": 148,
       "area": "editor.experimental",
       "default": "false",
       "tags": [
@@ -733,7 +784,7 @@
     {
       "name": "editor.inlineSuggest.edits.longDistanceHintContextLineCount",
       "file": "[VS Code] src/vs/editor/common/config/editorOptions.ts",
-      "line": 4861,
+      "line": 4863,
       "area": "editor.inlineSuggest",
       "default": "defaults.edits.longDistanceHintContextLineCount",
       "tags": [
@@ -759,7 +810,7 @@
     {
       "name": "editor.inlineSuggest.edits.showLongDistanceHint",
       "file": "[VS Code] src/vs/editor/common/config/editorOptions.ts",
-      "line": 4855,
+      "line": 4857,
       "area": "editor.inlineSuggest",
       "default": "defaults.edits.showLongDistanceHint",
       "tags": [
@@ -785,7 +836,7 @@
     {
       "name": "editor.inlineSuggest.experimental.emptyResponseInformation",
       "file": "[VS Code] src/vs/editor/common/config/editorOptions.ts",
-      "line": 4814,
+      "line": 4816,
       "area": "editor.inlineSuggest",
       "default": "defaults.experimental.emptyResponseInformation",
       "tags": [
@@ -810,7 +861,7 @@
     {
       "name": "editor.inlineSuggest.experimental.showOnSuggestConflict",
       "file": "[VS Code] src/vs/editor/common/config/editorOptions.ts",
-      "line": 4832,
+      "line": 4834,
       "area": "editor.inlineSuggest",
       "default": "defaults.experimental.showOnSuggestConflict",
       "tags": [
@@ -835,7 +886,7 @@
     {
       "name": "editor.inlineSuggest.experimental.suppressInlineSuggestions",
       "file": "[VS Code] src/vs/editor/common/config/editorOptions.ts",
-      "line": 4805,
+      "line": 4807,
       "area": "editor.inlineSuggest",
       "default": "defaults.experimental.suppressInlineSuggestions",
       "tags": [
@@ -860,7 +911,7 @@
     {
       "name": "editor.inlineSuggest.triggerCommandOnProviderChange",
       "file": "[VS Code] src/vs/editor/common/config/editorOptions.ts",
-      "line": 4823,
+      "line": 4825,
       "area": "editor.inlineSuggest",
       "default": "defaults.triggerCommandOnProviderChange",
       "tags": [
@@ -883,9 +934,60 @@
       }
     },
     {
+      "name": "editor.minimalEdits.useDiffPackage",
+      "file": "[VS Code] src/vs/editor/common/config/editorConfigurationSchema.ts",
+      "line": 200,
+      "area": "editor.minimalEdits",
+      "default": "false",
+      "tags": [
+        "experimental",
+        "advanced"
+      ],
+      "repoPath": "./vscode",
+      "repoFile": "src/vs/editor/common/config/editorConfigurationSchema.ts",
+      "repoName": "VS Code",
+      "addedDate": "2026-12-02",
+      "addedCommit": "8fca116",
+      "addedBy": {
+        "name": "Henning Dieterichs",
+        "email": "hdieterichs@microsoft.com"
+      },
+      "owner": {
+        "name": "Henning Dieterichs",
+        "email": "hdieterichs@microsoft.com",
+        "date": "2026-12-02",
+        "commit": "8fca116"
+      }
+    },
+    {
+      "name": "editor.textMateWebAssembly",
+      "file": "[VS Code] src/vs/editor/common/config/editorConfigurationSchema.ts",
+      "line": 100,
+      "area": "editor.textMateWebAssembly",
+      "default": "false",
+      "tags": [
+        "experimental"
+      ],
+      "repoPath": "./vscode",
+      "repoFile": "src/vs/editor/common/config/editorConfigurationSchema.ts",
+      "repoName": "VS Code",
+      "addedDate": "2026-11-30",
+      "addedCommit": "b452e0d",
+      "addedBy": {
+        "name": "Alexandru Dima",
+        "email": "alex.dima@outlook.com"
+      },
+      "owner": {
+        "name": "Alexandru Dima",
+        "email": "alex.dima@outlook.com",
+        "date": "2026-11-30",
+        "commit": "b452e0d"
+      }
+    },
+    {
       "name": "extensions.allowOpenInModalEditor",
       "file": "[VS Code] src/vs/workbench/contrib/extensions/browser/extensions.contribution.ts",
-      "line": 303,
+      "line": 302,
       "area": "extensions.allowOpenInModalEditor",
       "default": "false",
       "tags": [
@@ -910,7 +1012,7 @@
     {
       "name": "git.optimisticUpdate",
       "file": "[VS Code] extensions/git/package.json",
-      "line": 4054,
+      "line": 4053,
       "area": "git.optimisticUpdate",
       "default": "true",
       "tags": [
@@ -935,7 +1037,7 @@
     {
       "name": "git.worktreeIncludeFiles",
       "file": "[VS Code] extensions/git/package.json",
-      "line": 3735,
+      "line": 3734,
       "area": "git.worktreeIncludeFiles",
       "default": "[]",
       "tags": [
@@ -960,7 +1062,7 @@
     {
       "name": "git.worktreeSymlinkFolders",
       "file": "[VS Code] extensions/git/package.json",
-      "line": 3747,
+      "line": 3746,
       "area": "git.worktreeSymlinkFolders",
       "default": "[]",
       "tags": [
@@ -985,7 +1087,7 @@
     {
       "name": "github.copilot.chat.agent.backgroundTodoAgent.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4546,
+      "line": 4393,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -1012,7 +1114,7 @@
     {
       "name": "github.copilot.chat.agent.largeToolResultsToDisk.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4576,
+      "line": 4423,
       "area": "github.copilot",
       "default": "true",
       "tags": [
@@ -1039,7 +1141,7 @@
     {
       "name": "github.copilot.chat.agent.largeToolResultsToDisk.thresholdBytes",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4586,
+      "line": 4433,
       "area": "github.copilot",
       "default": "8192",
       "tags": [
@@ -1066,7 +1168,7 @@
     {
       "name": "github.copilot.chat.agent.longToolCallCachePreservation.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4556,
+      "line": 4403,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -1093,7 +1195,7 @@
     {
       "name": "github.copilot.chat.agent.longToolCallCachePreservation.maxProbes",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4566,
+      "line": 4413,
       "area": "github.copilot",
       "default": "1",
       "tags": [
@@ -1120,7 +1222,7 @@
     {
       "name": "github.copilot.chat.agent.omitFileAttachmentContents",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4537,
+      "line": 4384,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -1146,7 +1248,7 @@
     {
       "name": "github.copilot.chat.agent.temperature",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4526,
+      "line": 4373,
       "area": "github.copilot",
       "default": null,
       "tags": [
@@ -1198,7 +1300,7 @@
     {
       "name": "github.copilot.chat.agentDebugLog.fileLogging.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 5096,
+      "line": 4748,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -1225,7 +1327,7 @@
     {
       "name": "github.copilot.chat.agentDebugLog.fileLogging.flushIntervalMs",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 5106,
+      "line": 4758,
       "area": "github.copilot",
       "default": "4000",
       "tags": [
@@ -1251,7 +1353,7 @@
     {
       "name": "github.copilot.chat.agentDebugLog.fileLogging.maxRetainedSessionLogs",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 5116,
+      "line": 4768,
       "area": "github.copilot",
       "default": "50",
       "tags": [
@@ -1278,7 +1380,7 @@
     {
       "name": "github.copilot.chat.agentDebugLog.fileLogging.maxSessionLogSizeMB",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 5127,
+      "line": 4779,
       "area": "github.copilot",
       "default": "100",
       "tags": [
@@ -1332,7 +1434,7 @@
     {
       "name": "github.copilot.chat.agentHistorySummarizationMode",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4705,
+      "line": 4552,
       "area": "github.copilot",
       "default": null,
       "tags": [
@@ -1358,7 +1460,7 @@
     {
       "name": "github.copilot.chat.alternateGeminiModelFPrompt.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 3889,
+      "line": 3736,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -1384,7 +1486,7 @@
     {
       "name": "github.copilot.chat.alternateGptPrompt.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 3881,
+      "line": 3728,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -1409,7 +1511,7 @@
     {
       "name": "github.copilot.chat.anthropic.contextEditing.mode",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 3916,
+      "line": 3763,
       "area": "github.copilot",
       "default": "\"off\"",
       "tags": [
@@ -1435,7 +1537,7 @@
     {
       "name": "github.copilot.chat.anthropic.promptCaching.extendedTtl",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4266,
+      "line": 4113,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -1462,7 +1564,7 @@
     {
       "name": "github.copilot.chat.anthropic.promptCaching.extendedTtlMessages",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4276,
+      "line": 4123,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -1489,7 +1591,7 @@
     {
       "name": "github.copilot.chat.anthropic.tools.websearch.allowedDomains",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4040,
+      "line": 3887,
       "area": "github.copilot",
       "default": "[]",
       "tags": [
@@ -1514,7 +1616,7 @@
     {
       "name": "github.copilot.chat.anthropic.tools.websearch.blockedDomains",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4051,
+      "line": 3898,
       "area": "github.copilot",
       "default": "[]",
       "tags": [
@@ -1539,7 +1641,7 @@
     {
       "name": "github.copilot.chat.anthropic.tools.websearch.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4021,
+      "line": 3868,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -1565,7 +1667,7 @@
     {
       "name": "github.copilot.chat.anthropic.tools.websearch.maxUses",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4030,
+      "line": 3877,
       "area": "github.copilot",
       "default": "5",
       "tags": [
@@ -1590,7 +1692,7 @@
     {
       "name": "github.copilot.chat.anthropic.tools.websearch.userLocation",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4062,
+      "line": 3909,
       "area": "github.copilot",
       "default": "null",
       "tags": [
@@ -1666,7 +1768,7 @@
     {
       "name": "github.copilot.chat.askAgent.additionalTools",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4142,
+      "line": 3989,
       "area": "github.copilot",
       "default": "[]",
       "tags": [
@@ -1691,7 +1793,7 @@
     {
       "name": "github.copilot.chat.askAgent.model",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4154,
+      "line": 4001,
       "area": "github.copilot",
       "default": "\"\"",
       "tags": [
@@ -1742,7 +1844,7 @@
     {
       "name": "github.copilot.chat.claudeOpus5Prompt.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 3967,
+      "line": 3814,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -1768,7 +1870,7 @@
     {
       "name": "github.copilot.chat.claudeSonnet5Prompt.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 3976,
+      "line": 3823,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -1793,113 +1895,60 @@
     },
     {
       "name": "github.copilot.chat.cli.autoCommit.enabled",
-      "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4969,
+      "file": "[Copilot Chat] package.json",
+      "line": 4559,
       "area": "github.copilot",
       "default": "true",
       "tags": [
         "advanced",
         "experimental"
       ],
-      "repoPath": "./vscode",
-      "repoFile": "extensions/copilot/package.json",
-      "repoName": "VS Code",
+      "repoPath": "./vscode-copilot-chat",
+      "repoFile": "package.json",
+      "repoName": "Copilot Chat",
       "addedDate": "2025-12-23",
-      "addedCommit": "b502918",
+      "addedCommit": "6173cd0",
       "addedBy": {
         "name": "Ladislau Szomoru",
         "email": "3372902+lszomoru@users.noreply.github.com"
       },
       "owner": {
-        "name": "Matt Bierner",
-        "email": "12821956+mjbvz@users.noreply.github.com",
-        "date": "2026-05-20",
-        "commit": "503a4db"
-      }
-    },
-    {
-      "name": "github.copilot.chat.cli.legacyProvider.enabled",
-      "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4997,
-      "area": "github.copilot",
-      "default": "true",
-      "tags": [
-        "advanced",
-        "experimental",
-        "onExp"
-      ],
-      "repoPath": "./vscode",
-      "repoFile": "extensions/copilot/package.json",
-      "repoName": "VS Code",
-      "addedDate": "2026-11-09",
-      "addedCommit": "8f6a1ed",
-      "addedBy": {
-        "name": "Vijay Upadya",
-        "email": "41652029+vijayupadya@users.noreply.github.com"
-      },
-      "owner": {
-        "name": "Vijay Upadya",
-        "email": "41652029+vijayupadya@users.noreply.github.com",
-        "date": "2026-11-10",
-        "commit": "8f6a1ed"
+        "name": "Ladislau Szomoru",
+        "email": "3372902+lszomoru@users.noreply.github.com",
+        "date": "2026-03-22",
+        "commit": "303006e"
       }
     },
     {
       "name": "github.copilot.chat.cli.mcp.enabled",
-      "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4835,
+      "file": "[Copilot Chat] package.json",
+      "line": 4518,
       "area": "github.copilot",
       "default": "true",
       "tags": [
         "advanced",
         "experimental"
       ],
-      "repoPath": "./vscode",
-      "repoFile": "extensions/copilot/package.json",
-      "repoName": "VS Code",
+      "repoPath": "./vscode-copilot-chat",
+      "repoFile": "package.json",
+      "repoName": "Copilot Chat",
       "addedDate": "2025-11-14",
-      "addedCommit": "3898ba5",
+      "addedCommit": "7098ab5",
       "addedBy": {
         "name": "Sandeep Somavarapu",
         "email": "sasomava@microsoft.com"
       },
       "owner": {
-        "name": "Matt Bierner",
-        "email": "12821956+mjbvz@users.noreply.github.com",
-        "date": "2026-05-20",
-        "commit": "503a4db"
-      }
-    },
-    {
-      "name": "github.copilot.chat.cli.sandbox.enabled",
-      "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4849,
-      "area": "github.copilot",
-      "default": "\"off\"",
-      "tags": [
-        "advanced",
-        "experimental"
-      ],
-      "repoPath": "./vscode",
-      "repoFile": "extensions/copilot/package.json",
-      "repoName": "VS Code",
-      "addedDate": "2026-06-05",
-      "addedCommit": "837d9b8",
-      "addedBy": {
-        "name": "Christof Marti",
-        "email": "chrmarti@microsoft.com"
-      },
-      "owner": {
-        "name": "Christof Marti",
-        "email": "chrmarti@microsoft.com",
-        "date": "2026-06-04",
-        "commit": "837d9b8"
+        "name": "Sandeep Somavarapu",
+        "email": "sasomava@microsoft.com",
+        "date": "2025-11-15",
+        "commit": "5e459a3"
       }
     },
     {
       "name": "github.copilot.chat.codeGeneration.instructions",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 3492,
+      "line": 3339,
       "area": "github.copilot",
       "default": "[]",
       "tags": [
@@ -1924,7 +1973,7 @@
     {
       "name": "github.copilot.chat.codesearch.agent.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4517,
+      "line": 4364,
       "area": "github.copilot",
       "default": "true",
       "tags": [
@@ -1950,7 +1999,7 @@
     {
       "name": "github.copilot.chat.codesearch.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 3396,
+      "line": 3243,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -1975,7 +2024,7 @@
     {
       "name": "github.copilot.chat.commitMessageGeneration.instructions",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 3633,
+      "line": 3480,
       "area": "github.copilot",
       "default": "[]",
       "tags": [
@@ -2000,7 +2049,7 @@
     {
       "name": "github.copilot.chat.completionsFetcher",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4091,
+      "line": 3938,
       "area": "github.copilot",
       "default": null,
       "tags": [
@@ -2052,7 +2101,7 @@
     {
       "name": "github.copilot.chat.copilotDebugCommand.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 3388,
+      "line": 3235,
       "area": "github.copilot",
       "default": "true",
       "tags": [
@@ -2128,7 +2177,7 @@
     {
       "name": "github.copilot.chat.debug.requestLogger.maxEntries",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4488,
+      "line": 4335,
       "area": "github.copilot",
       "default": "100",
       "tags": [
@@ -2154,7 +2203,7 @@
     {
       "name": "github.copilot.chat.debugTerminalCommandPatterns",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4448,
+      "line": 4295,
       "area": "github.copilot",
       "default": "[]",
       "tags": [
@@ -2180,7 +2229,7 @@
     {
       "name": "github.copilot.chat.editRecording.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4469,
+      "line": 4316,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -2206,7 +2255,7 @@
     {
       "name": "github.copilot.chat.edits.batchReplaceStringDescriptions",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4318,
+      "line": 4165,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -2233,7 +2282,7 @@
     {
       "name": "github.copilot.chat.edits.gemini3MultiReplaceString",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4308,
+      "line": 4155,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -2260,7 +2309,7 @@
     {
       "name": "github.copilot.chat.enableUserPreferences",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4616,
+      "line": 4463,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -2286,7 +2335,7 @@
     {
       "name": "github.copilot.chat.executionSubagent.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4644,
+      "line": 4491,
       "area": "github.copilot",
       "default": "true",
       "tags": [
@@ -2313,7 +2362,7 @@
     {
       "name": "github.copilot.chat.executionSubagent.model",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4654,
+      "line": 4501,
       "area": "github.copilot",
       "default": "\"gpt-5.6-luna\"",
       "tags": [
@@ -2340,7 +2389,7 @@
     {
       "name": "github.copilot.chat.executionSubagent.toolCallLimit",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4674,
+      "line": 4521,
       "area": "github.copilot",
       "default": "10",
       "tags": [
@@ -2367,7 +2416,7 @@
     {
       "name": "github.copilot.chat.executionSubagent.turnWisePrompting",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4684,
+      "line": 4531,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -2394,7 +2443,7 @@
     {
       "name": "github.copilot.chat.executionSubagent.useAgenticProxy",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4664,
+      "line": 4511,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -2421,7 +2470,7 @@
     {
       "name": "github.copilot.chat.exploreAgent.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4163,
+      "line": 4010,
       "area": "github.copilot",
       "default": "true",
       "tags": [
@@ -2447,7 +2496,7 @@
     {
       "name": "github.copilot.chat.exploreAgent.model",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4172,
+      "line": 4019,
       "area": "github.copilot",
       "default": "\"\"",
       "tags": [
@@ -2472,7 +2521,7 @@
     {
       "name": "github.copilot.chat.feedback.onChange",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4388,
+      "line": 4235,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -2498,7 +2547,7 @@
     {
       "name": "github.copilot.chat.gemini35FlashReducedToolUsePrompt.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 3898,
+      "line": 3745,
       "area": "github.copilot",
       "default": "true",
       "tags": [
@@ -2524,7 +2573,7 @@
     {
       "name": "github.copilot.chat.gemini3GetChangedFilesTool.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4003,
+      "line": 3850,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -2550,7 +2599,7 @@
     {
       "name": "github.copilot.chat.geminiFlashPromptAdditions.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 3907,
+      "line": 3754,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -2576,7 +2625,7 @@
     {
       "name": "github.copilot.chat.getChangedFilesTool.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4634,
+      "line": 4481,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -2629,7 +2678,7 @@
     {
       "name": "github.copilot.chat.githubMcpServer.channel",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 3458,
+      "line": 3305,
       "area": "github.copilot",
       "default": "\"stable\"",
       "tags": [
@@ -2654,7 +2703,7 @@
     {
       "name": "github.copilot.chat.githubMcpServer.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 3418,
+      "line": 3265,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -2679,7 +2728,7 @@
     {
       "name": "github.copilot.chat.githubMcpServer.lockdown",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 3450,
+      "line": 3297,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -2704,7 +2753,7 @@
     {
       "name": "github.copilot.chat.githubMcpServer.readonly",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 3442,
+      "line": 3289,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -2729,7 +2778,7 @@
     {
       "name": "github.copilot.chat.githubMcpServer.toolsets",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 3429,
+      "line": 3276,
       "area": "github.copilot",
       "default": "[\"default\"]",
       "tags": [
@@ -2806,7 +2855,7 @@
     {
       "name": "github.copilot.chat.gpt55GetChangedFilesTool.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 3985,
+      "line": 3832,
       "area": "github.copilot",
       "default": "true",
       "tags": [
@@ -2832,7 +2881,7 @@
     {
       "name": "github.copilot.chat.gpt55ReadFileTool.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4012,
+      "line": 3859,
       "area": "github.copilot",
       "default": "true",
       "tags": [
@@ -2858,7 +2907,7 @@
     {
       "name": "github.copilot.chat.gpt56Verbosity.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 3994,
+      "line": 3841,
       "area": "github.copilot",
       "default": "true",
       "tags": [
@@ -2884,7 +2933,7 @@
     {
       "name": "github.copilot.chat.gpt5AlternativePatch",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4755,
+      "line": 4602,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -2937,7 +2986,7 @@
     {
       "name": "github.copilot.chat.implementAgent.model",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4133,
+      "line": 3980,
       "area": "github.copilot",
       "default": "\"\"",
       "tags": [
@@ -2962,7 +3011,7 @@
     {
       "name": "github.copilot.chat.inlineChat.enableThinking",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4478,
+      "line": 4325,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -3016,7 +3065,7 @@
     {
       "name": "github.copilot.chat.inlineEdits.chatSessionContextProvider.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4507,
+      "line": 4354,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -3043,7 +3092,7 @@
     {
       "name": "github.copilot.chat.inlineEdits.diagnosticsContextProvider.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4497,
+      "line": 4344,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -3070,7 +3119,7 @@
     {
       "name": "github.copilot.chat.inlineEdits.nextCursorPrediction.currentFileMaxTokens",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4778,
+      "line": 4625,
       "area": "github.copilot",
       "default": "3000",
       "tags": [
@@ -3124,7 +3173,7 @@
     {
       "name": "github.copilot.chat.inlineEdits.renameSymbolSuggestions",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4788,
+      "line": 4635,
       "area": "github.copilot",
       "default": "true",
       "tags": [
@@ -3151,7 +3200,7 @@
     {
       "name": "github.copilot.chat.inlineEdits.triggerOnEditorChangeAfterSeconds",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4765,
+      "line": 4612,
       "area": "github.copilot",
       "default": "10",
       "tags": [
@@ -3178,7 +3227,7 @@
     {
       "name": "github.copilot.chat.inlineEdits.xtabProvider.modelConfiguration",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4243,
+      "line": 4090,
       "area": "github.copilot",
       "default": "null",
       "tags": [
@@ -3231,7 +3280,7 @@
     {
       "name": "github.copilot.chat.instantApply.shortContextLimit",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4606,
+      "line": 4453,
       "area": "github.copilot",
       "default": "8000",
       "tags": [
@@ -3258,7 +3307,7 @@
     {
       "name": "github.copilot.chat.instantApply.shortContextModelName",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4596,
+      "line": 4443,
       "area": "github.copilot",
       "default": "\"gpt-4o-instant-apply-full-ft-v66-short\"",
       "tags": [
@@ -3285,7 +3334,7 @@
     {
       "name": "github.copilot.chat.languageContext.fix.typescript.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 3826,
+      "line": 3673,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -3311,7 +3360,7 @@
     {
       "name": "github.copilot.chat.languageContext.inline.typescript.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 3836,
+      "line": 3683,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -3337,7 +3386,7 @@
     {
       "name": "github.copilot.chat.languageContext.typescript.cacheTimeout",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 3816,
+      "line": 3663,
       "area": "github.copilot",
       "default": "500",
       "tags": [
@@ -3363,7 +3412,7 @@
     {
       "name": "github.copilot.chat.languageContext.typescript.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 3765,
+      "line": 3612,
       "area": "github.copilot",
       "default": "true",
       "tags": [
@@ -3389,7 +3438,7 @@
     {
       "name": "github.copilot.chat.languageContext.typescript.includeDocumentation",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 3806,
+      "line": 3653,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -3415,7 +3464,7 @@
     {
       "name": "github.copilot.chat.languageContext.typescript.items",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 3790,
+      "line": 3637,
       "area": "github.copilot",
       "default": "\"double\"",
       "tags": [
@@ -3441,7 +3490,7 @@
     {
       "name": "github.copilot.chat.languageContext.typescript7.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 3778,
+      "line": 3625,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -3466,7 +3515,7 @@
     {
       "name": "github.copilot.chat.localWorkspaceRecording.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4460,
+      "line": 4307,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -3492,7 +3541,7 @@
     {
       "name": "github.copilot.chat.nesFetcher",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4106,
+      "line": 3953,
       "area": "github.copilot",
       "default": null,
       "tags": [
@@ -3568,7 +3617,7 @@
     {
       "name": "github.copilot.chat.notebook.alternativeFormat",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4424,
+      "line": 4271,
       "area": "github.copilot",
       "default": "\"xml\"",
       "tags": [
@@ -3595,7 +3644,7 @@
     {
       "name": "github.copilot.chat.notebook.alternativeNESFormat.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4438,
+      "line": 4285,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -3622,7 +3671,7 @@
     {
       "name": "github.copilot.chat.notebook.enhancedNextEditSuggestions.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 3854,
+      "line": 3701,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -3648,7 +3697,7 @@
     {
       "name": "github.copilot.chat.notebook.followCellExecution.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 3846,
+      "line": 3693,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -3673,7 +3722,7 @@
     {
       "name": "github.copilot.chat.notebook.summaryExperimentEnabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4406,
+      "line": 4253,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -3699,7 +3748,7 @@
     {
       "name": "github.copilot.chat.notebook.variableFilteringEnabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4415,
+      "line": 4262,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -3725,7 +3774,7 @@
     {
       "name": "github.copilot.chat.omitBaseAgentInstructions",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4725,
+      "line": 4572,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -3751,7 +3800,7 @@
     {
       "name": "github.copilot.chat.planAgent.additionalTools",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4121,
+      "line": 3968,
       "area": "github.copilot",
       "default": "[]",
       "tags": [
@@ -3776,7 +3825,7 @@
     {
       "name": "github.copilot.chat.projectLabels.chat",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4338,
+      "line": 4185,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -3803,7 +3852,7 @@
     {
       "name": "github.copilot.chat.projectLabels.expanded",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4328,
+      "line": 4175,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -3830,7 +3879,7 @@
     {
       "name": "github.copilot.chat.projectLabels.inline",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4348,
+      "line": 4195,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -3884,7 +3933,7 @@
     {
       "name": "github.copilot.chat.promptFileContextProvider.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4735,
+      "line": 4582,
       "area": "github.copilot",
       "default": "true",
       "tags": [
@@ -3911,7 +3960,7 @@
     {
       "name": "github.copilot.chat.pullRequestDescriptionGeneration.instructions",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 3695,
+      "line": 3542,
       "area": "github.copilot",
       "default": "[]",
       "tags": [
@@ -3936,7 +3985,7 @@
     {
       "name": "github.copilot.chat.recordVideoSkill.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 3483,
+      "line": 3330,
       "area": "github.copilot",
       "default": "true",
       "tags": [
@@ -3962,7 +4011,7 @@
     {
       "name": "github.copilot.chat.responsesApi.promptCacheBreakpoint.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 3949,
+      "line": 3796,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -3988,7 +4037,7 @@
     {
       "name": "github.copilot.chat.responsesApi.promptCacheKey.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 3940,
+      "line": 3787,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -4014,7 +4063,7 @@
     {
       "name": "github.copilot.chat.responsesApiContextManagement.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 3931,
+      "line": 3778,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -4066,7 +4115,7 @@
     {
       "name": "github.copilot.chat.review.intent",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4397,
+      "line": 4244,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -4092,7 +4141,7 @@
     {
       "name": "github.copilot.chat.searchSubagent.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 5038,
+      "line": 4690,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -4119,7 +4168,7 @@
     {
       "name": "github.copilot.chat.searchSubagent.model",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 5056,
+      "line": 4708,
       "area": "github.copilot",
       "default": "\"\"",
       "tags": [
@@ -4146,7 +4195,7 @@
     {
       "name": "github.copilot.chat.searchSubagent.subagentSemanticSearchEnabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 5086,
+      "line": 4738,
       "area": "github.copilot",
       "default": "true",
       "tags": [
@@ -4173,7 +4222,7 @@
     {
       "name": "github.copilot.chat.searchSubagent.thoroughnessEnabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 5076,
+      "line": 4728,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -4200,7 +4249,7 @@
     {
       "name": "github.copilot.chat.searchSubagent.toolCallLimit",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 5066,
+      "line": 4718,
       "area": "github.copilot",
       "default": "4",
       "tags": [
@@ -4227,7 +4276,7 @@
     {
       "name": "github.copilot.chat.setupTests.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 3757,
+      "line": 3604,
       "area": "github.copilot",
       "default": "true",
       "tags": [
@@ -4252,7 +4301,7 @@
     {
       "name": "github.copilot.chat.skillTool.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4625,
+      "line": 4472,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -4278,7 +4327,7 @@
     {
       "name": "github.copilot.chat.summarizeAgentConversationHistory.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 3863,
+      "line": 3710,
       "area": "github.copilot",
       "default": "true",
       "tags": [
@@ -4303,7 +4352,7 @@
     {
       "name": "github.copilot.chat.summarizeAgentConversationHistoryThreshold",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4694,
+      "line": 4541,
       "area": "github.copilot",
       "default": null,
       "tags": [
@@ -4329,7 +4378,7 @@
     {
       "name": "github.copilot.chat.switchAgent.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 3474,
+      "line": 3321,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -4355,7 +4404,7 @@
     {
       "name": "github.copilot.chat.testGeneration.instructions",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 3564,
+      "line": 3411,
       "area": "github.copilot",
       "default": "[]",
       "tags": [
@@ -4380,7 +4429,7 @@
     {
       "name": "github.copilot.chat.tools.defaultToolsGrouped",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4745,
+      "line": 4592,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -4407,7 +4456,7 @@
     {
       "name": "github.copilot.chat.tools.grepSearch.defaultMaxResults",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4194,
+      "line": 4041,
       "area": "github.copilot",
       "default": "100",
       "tags": [
@@ -4433,7 +4482,7 @@
     {
       "name": "github.copilot.chat.tools.grepSearch.maxResultsCap",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4203,
+      "line": 4050,
       "area": "github.copilot",
       "default": "200",
       "tags": [
@@ -4459,7 +4508,7 @@
     {
       "name": "github.copilot.chat.tools.grepSearch.outputFormat",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4181,
+      "line": 4028,
       "area": "github.copilot",
       "default": "\"grep\"",
       "tags": [
@@ -4510,7 +4559,7 @@
     {
       "name": "github.copilot.chat.tools.readFile.allowLineAdjustments",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4212,
+      "line": 4059,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -4536,7 +4585,7 @@
     {
       "name": "github.copilot.chat.tools.viewImage.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 3404,
+      "line": 3251,
       "area": "github.copilot",
       "default": "true",
       "tags": [
@@ -4562,7 +4611,7 @@
     {
       "name": "github.copilot.chat.updated53CodexPrompt.enabled",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 3958,
+      "line": 3805,
       "area": "github.copilot",
       "default": "true",
       "tags": [
@@ -4588,7 +4637,7 @@
     {
       "name": "github.copilot.chat.useResponsesApiTruncation",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4716,
+      "line": 4563,
       "area": "github.copilot",
       "default": "false",
       "tags": [
@@ -4614,7 +4663,7 @@
     {
       "name": "github.copilot.chat.virtualTools.threshold",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 3871,
+      "line": 3718,
       "area": "github.copilot",
       "default": "128",
       "tags": [
@@ -4639,7 +4688,7 @@
     {
       "name": "github.copilot.chat.workspace.enableCodeSearch",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4368,
+      "line": 4215,
       "area": "github.copilot",
       "default": "true",
       "tags": [
@@ -4693,7 +4742,7 @@
     {
       "name": "github.copilot.chat.workspace.maxLocalIndexSize",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4358,
+      "line": 4205,
       "area": "github.copilot",
       "default": "100000",
       "tags": [
@@ -4720,7 +4769,7 @@
     {
       "name": "github.copilot.chat.workspace.preferredEmbeddingsModel",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4378,
+      "line": 4225,
       "area": "github.copilot",
       "default": "\"\"",
       "tags": [
@@ -4773,7 +4822,7 @@
     {
       "name": "github.copilot.nextEditSuggestions.eagerness",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4808,
+      "line": 4655,
       "area": "github.copilot",
       "default": "\"auto\"",
       "tags": [
@@ -4799,7 +4848,7 @@
     {
       "name": "github.copilot.nextEditSuggestions.preferredModel",
       "file": "[VS Code] extensions/copilot/package.json",
-      "line": 4798,
+      "line": 4645,
       "area": "github.copilot",
       "default": "\"none\"",
       "tags": [
@@ -4949,6 +4998,31 @@
       }
     },
     {
+      "name": "markdown-mermaid.interactiveEditing.enabled",
+      "file": "[VS Code] extensions/mermaid-markdown-features/package.json",
+      "line": 181,
+      "area": "markdown-mermaid.interactiveEditing",
+      "default": "false",
+      "tags": [
+        "experimental"
+      ],
+      "repoPath": "./vscode",
+      "repoFile": "extensions/mermaid-markdown-features/package.json",
+      "repoName": "VS Code",
+      "addedDate": "2026-12-07",
+      "addedCommit": "be8d3fd",
+      "addedBy": {
+        "name": "Henning Dieterichs",
+        "email": "hdieterichs@microsoft.com"
+      },
+      "owner": {
+        "name": "Henning Dieterichs",
+        "email": "hdieterichs@microsoft.com",
+        "date": "2026-12-07",
+        "commit": "be8d3fd"
+      }
+    },
+    {
       "name": "markdown.editor.initialMode",
       "file": "[VS Code] extensions/markdown-language-features/package.json",
       "line": 1654,
@@ -5003,7 +5077,7 @@
     {
       "name": "scm.repositories.explorer",
       "file": "[VS Code] src/vs/workbench/contrib/scm/browser/scm.contribution.ts",
-      "line": 349,
+      "line": 346,
       "area": "scm.repositories",
       "default": "false",
       "tags": [
@@ -5028,7 +5102,7 @@
     {
       "name": "scm.structuralDiff.enabled",
       "file": "[VS Code] src/vs/workbench/contrib/scm/browser/scm.contribution.ts",
-      "line": 385,
+      "line": 382,
       "area": "scm.structuralDiff",
       "default": "false",
       "tags": [
@@ -5128,7 +5202,7 @@
     {
       "name": "sessions.keepAwakeWhileWorking",
       "file": "[VS Code] src/vs/platform/agentHost/common/agentHostStarter.config.contribution.ts",
-      "line": 243,
+      "line": 247,
       "area": "sessions.keepAwakeWhileWorking",
       "default": null,
       "tags": [
@@ -5153,7 +5227,7 @@
     {
       "name": "telemetry.performance.inputLatencySamplingProbability",
       "file": "[VS Code] src/vs/workbench/contrib/performance/browser/performance.contribution.ts",
-      "line": 151,
+      "line": 147,
       "area": "telemetry.performance",
       "default": "0",
       "tags": [
@@ -5253,7 +5327,7 @@
     {
       "name": "workbench.commandPalette.experimental.askChatLocation",
       "file": "[VS Code] src/vs/workbench/browser/workbench.contribution.ts",
-      "line": 555,
+      "line": 558,
       "area": "workbench.commandPalette",
       "default": null,
       "tags": [
@@ -5278,7 +5352,7 @@
     {
       "name": "workbench.commandPalette.experimental.enableNaturalLanguageSearch",
       "file": "[VS Code] src/vs/workbench/browser/workbench.contribution.ts",
-      "line": 572,
+      "line": 575,
       "area": "workbench.commandPalette",
       "default": null,
       "tags": [
@@ -5303,7 +5377,7 @@
     {
       "name": "workbench.commandPalette.experimental.suggestCommands",
       "file": "[VS Code] src/vs/workbench/browser/workbench.contribution.ts",
-      "line": 549,
+      "line": 552,
       "area": "workbench.commandPalette",
       "default": null,
       "tags": [
@@ -5328,7 +5402,7 @@
     {
       "name": "workbench.commandPalette.showAskInChat",
       "file": "[VS Code] src/vs/workbench/browser/workbench.contribution.ts",
-      "line": 566,
+      "line": 569,
       "area": "workbench.commandPalette",
       "default": null,
       "tags": [
@@ -5353,7 +5427,7 @@
     {
       "name": "workbench.editor.experimental.emptyEditorHintActions",
       "file": "[VS Code] src/vs/workbench/browser/workbench.contribution.ts",
-      "line": 182,
+      "line": 183,
       "area": "workbench.editor",
       "default": null,
       "tags": [],
@@ -5376,7 +5450,7 @@
     {
       "name": "workbench.editor.experimental.emptyEditorHintOpenInMarkdownEditor",
       "file": "[VS Code] src/vs/workbench/browser/workbench.contribution.ts",
-      "line": 189,
+      "line": 190,
       "area": "workbench.editor",
       "default": null,
       "tags": [],
@@ -5399,7 +5473,7 @@
     {
       "name": "workbench.experimental.cloudChanges.autoStore",
       "file": "[VS Code] src/vs/workbench/contrib/editSessions/browser/editSessions.contribution.ts",
-      "line": 1159,
+      "line": 1160,
       "area": "workbench.experimental",
       "default": null,
       "tags": [],
@@ -5422,7 +5496,7 @@
     {
       "name": "workbench.experimental.cloudChanges.partialMatches.enabled",
       "file": "[VS Code] src/vs/workbench/contrib/editSessions/browser/editSessions.contribution.ts",
-      "line": 1192,
+      "line": 1193,
       "area": "workbench.experimental",
       "default": null,
       "tags": [],
@@ -5445,7 +5519,7 @@
     {
       "name": "workbench.experimental.share.enabled",
       "file": "[VS Code] src/vs/workbench/contrib/share/browser/share.contribution.ts",
-      "line": 164,
+      "line": 165,
       "area": "workbench.experimental",
       "default": "false",
       "tags": [
@@ -5470,7 +5544,7 @@
     {
       "name": "workbench.secondarySideBar.forceMaximized",
       "file": "[VS Code] src/vs/workbench/browser/workbench.contribution.ts",
-      "line": 654,
+      "line": 656,
       "area": "workbench.secondarySideBar",
       "default": "false",
       "tags": [
@@ -5495,7 +5569,7 @@
     {
       "name": "workbench.welcomePage.experimentalOnboarding",
       "file": "[VS Code] src/vs/workbench/contrib/welcomeGettingStarted/browser/gettingStarted.contribution.ts",
-      "line": 323,
+      "line": 322,
       "area": "workbench.welcomePage",
       "default": "true",
       "tags": [

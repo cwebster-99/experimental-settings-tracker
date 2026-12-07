@@ -1,10 +1,10 @@
 # All Experimental Settings
 
-*Generated: 2026-11-30*
+*Generated: 2026-12-07*
 
-Total settings: 214
+Total settings: 217
 
-> ⚠️ **200 setting(s)** have been experimental for more than 60 days.
+> ⚠️ **199 setting(s)** have been experimental for more than 60 days.
 
 ## Settings by Area
 
@@ -22,6 +22,8 @@ Total settings: 214
 | `chat.agentHost.forwardSSHAgent` | 2026-05-13 ⚠️ | `false` | experimental, advanced |
 | **chat.allowAnonymousAccess** | | | |
 | `chat.allowAnonymousAccess` | 2026-05-19 ⚠️ | `false` | experimental |
+| **chat.customizations** | | | |
+| `chat.customizations.location` | 2026-12-02 | `'auto'` | experimental |
 | **chat.editing** | | | |
 | `chat.editing.explainChanges.enabled` | 2026-05-19 ⚠️ | `false` | experimental |
 | **chat.editor** | | | |
@@ -46,6 +48,8 @@ Total settings: 214
 | `dictation.model` | 2026-07-23 ⚠️ | `<computed>` | experimental |
 | **diffEditor.experimental** | | | |
 | `diffEditor.experimental.verifyDiffSampleRate` | 2026-10-26 | `0` | experimental |
+| **editor.dirtyDiff** | | | |
+| `editor.dirtyDiff.useDiffPackage` | 2026-12-02 | `false` | experimental, advanced |
 | **editor.experimental** | | | |
 | `editor.experimental.asyncTokenization` | 2023-02-15 ⚠️ | `true` | experimental |
 | `editor.experimental.asyncTokenizationVerification` | 2023-04-04 ⚠️ | `false` | experimental |
@@ -64,6 +68,10 @@ Total settings: 214
 | `editor.inlineSuggest.experimental.showOnSuggestConflict` | 2025-08-20 ⚠️ | `defaults.experimental.showOnSuggestConflict` | experimental |
 | `editor.inlineSuggest.experimental.suppressInlineSuggestions` | 2025-05-28 ⚠️ | `defaults.experimental.suppressInlineSuggestions` | experimental |
 | `editor.inlineSuggest.triggerCommandOnProviderChange` | 2025-09-05 ⚠️ | `defaults.triggerCommandOnProviderChange` | experimental |
+| **editor.minimalEdits** | | | |
+| `editor.minimalEdits.useDiffPackage` | 2026-12-02 | `false` | experimental, advanced |
+| **editor.textMateWebAssembly** | | | |
+| `editor.textMateWebAssembly` | 2026-11-30 | `false` | experimental |
 | **extensions.allowOpenInModalEditor** | | | |
 | `extensions.allowOpenInModalEditor` | 2026-02-16 ⚠️ | `false` | experimental |
 | **git.optimisticUpdate** | | | |
@@ -105,9 +113,7 @@ Total settings: 214
 | `github.copilot.chat.claudeOpus5Prompt.enabled` | 2026-07-24 ⚠️ | `false` | experimental, onExp |
 | `github.copilot.chat.claudeSonnet5Prompt.enabled` | 2026-07-08 ⚠️ | `false` | experimental, onExp |
 | `github.copilot.chat.cli.autoCommit.enabled` | 2025-12-23 ⚠️ | `true` | advanced, experimental |
-| `github.copilot.chat.cli.legacyProvider.enabled` | 2026-11-09 | `true` | advanced, experimental, onExp |
 | `github.copilot.chat.cli.mcp.enabled` | 2025-11-14 ⚠️ | `true` | advanced, experimental |
-| `github.copilot.chat.cli.sandbox.enabled` | 2026-06-05 ⚠️ | `"off"` | advanced, experimental |
 | `github.copilot.chat.codeGeneration.instructions` | 2025-06-27 ⚠️ | `[]` | experimental |
 | `github.copilot.chat.codesearch.agent.enabled` | 2025-11-14 ⚠️ | `true` | advanced, experimental |
 | `github.copilot.chat.codesearch.enabled` | 2025-06-27 ⚠️ | `false` | preview |
@@ -229,6 +235,8 @@ Total settings: 214
 | `imageCarousel.explorerContextMenu.enabled` | 2026-03-13 ⚠️ | `true` | experimental |
 | **ipynb.experimental** | | | |
 | `ipynb.experimental.serialization` | 2024-08-28 ⚠️ | `true` | experimental |
+| **markdown-mermaid.interactiveEditing** | | | |
+| `markdown-mermaid.interactiveEditing.enabled` | 2026-12-07 | `false` | experimental |
 | **markdown.editor** | | | |
 | `markdown.editor.initialMode` | 2026-11-19 | `"read"` | experimental, onExP |
 | **markdown.experimental** | | | |
@@ -271,207 +279,206 @@ Total settings: 214
 
 ## ⚠️ Experimental for 60+ Days
 
-200 setting(s) have been experimental for more than 60 days and may need review.
+199 setting(s) have been experimental for more than 60 days and may need review.
 
 | Setting | Added Date | Age (days) | Owner | Area |
 |---------|------------|------------|-------|------|
-| `git.optimisticUpdate` | 2022-11-04 | 1487 | Ladislau Szomoru | git.optimisticUpdate |
-| `workbench.experimental.cloudChanges.autoStore` | 2022-11-29 | 1462 | Joyce Er | workbench.experimental |
-| `workbench.experimental.cloudChanges.partialMatches.enabled` | 2022-11-29 | 1462 | Joyce Er | workbench.experimental |
-| `workbench.commandPalette.experimental.suggestCommands` | 2023-01-17 | 1413 | Tyler James Leonhardt | workbench.commandPalette |
-| `editor.experimental.asyncTokenization` | 2023-02-15 | 1384 | Henning Dieterichs | editor.experimental |
-| `editor.experimental.asyncTokenizationVerification` | 2023-04-04 | 1336 | Henning Dieterichs | editor.experimental |
-| `workbench.experimental.share.enabled` | 2023-05-22 | 1288 | Joyce Er | workbench.experimental |
-| `workbench.commandPalette.experimental.enableNaturalLanguageSearch` | 2023-08-25 | 1193 | Tyler James Leonhardt | workbench.commandPalette |
-| `workbench.commandPalette.experimental.askChatLocation` | 2023-09-08 | 1179 | Tyler James Leonhardt | workbench.commandPalette |
-| `http.experimental.systemCertificatesV2` | 2023-09-28 | 1159 | Christof Marti | http.experimental |
-| `editor.experimental.treeSitterTelemetry` | 2024-08-07 | 845 | Alex Ross | editor.experimental |
-| `ipynb.experimental.serialization` | 2024-08-28 | 824 | nojaf | ipynb.experimental |
-| `editor.experimental.preferTreeSitter.ini` | 2025-02-13 | 655 | Alex Ross | editor.experimental |
-| `editor.experimental.preferTreeSitter.typescript` | 2025-02-13 | 655 | Alex Ross | editor.experimental |
-| `editor.experimental.preferTreeSitter.regex` | 2025-03-18 | 622 | Alex Ross | editor.experimental |
-| `editor.experimental.preferTreeSitter.css` | 2025-03-19 | 621 | Alex Ross | editor.experimental |
-| `search.searchView.semanticSearchBehavior` | 2025-05-13 | 566 | Osvaldo Ortega | search.searchView |
-| `search.searchView.keywordSuggestions` | 2025-05-14 | 565 | Osvaldo Ortega | search.searchView |
-| `editor.inlineSuggest.experimental.suppressInlineSuggestions` | 2025-05-28 | 551 | Benjamin Christopher Simmonds | editor.inlineSuggest |
-| `application.experimental.rendererProfiling` | 2025-06-09 | 539 | Benjamin Pasero | application.experimental |
-| `github.copilot.chat.codeGeneration.instructions` | 2025-06-27 | 521 | kieferrm | github.copilot |
-| `github.copilot.chat.codesearch.enabled` | 2025-06-27 | 521 | kieferrm | github.copilot |
-| `github.copilot.chat.commitMessageGeneration.instructions` | 2025-06-27 | 521 | kieferrm | github.copilot |
-| `github.copilot.chat.copilotDebugCommand.enabled` | 2025-06-27 | 521 | kieferrm | github.copilot |
-| `github.copilot.chat.enableUserPreferences` | 2025-06-27 | 521 | kieferrm | github.copilot |
-| `github.copilot.chat.languageContext.fix.typescript.enabled` | 2025-06-27 | 521 | kieferrm | github.copilot |
-| `github.copilot.chat.languageContext.inline.typescript.enabled` | 2025-06-27 | 521 | kieferrm | github.copilot |
-| `github.copilot.chat.languageContext.typescript.cacheTimeout` | 2025-06-27 | 521 | kieferrm | github.copilot |
-| `github.copilot.chat.languageContext.typescript.enabled` | 2025-06-27 | 521 | kieferrm | github.copilot |
-| `github.copilot.chat.newWorkspaceCreation.enabled` | 2025-06-27 | 521 | kieferrm | github.copilot |
-| `github.copilot.chat.notebook.followCellExecution.enabled` | 2025-06-27 | 521 | kieferrm | github.copilot |
-| `github.copilot.chat.pullRequestDescriptionGeneration.instructions` | 2025-06-27 | 521 | kieferrm | github.copilot |
-| `github.copilot.chat.setupTests.enabled` | 2025-06-27 | 521 | kieferrm | github.copilot |
-| `github.copilot.chat.summarizeAgentConversationHistory.enabled` | 2025-06-27 | 521 | kieferrm | github.copilot |
-| `github.copilot.chat.testGeneration.instructions` | 2025-06-27 | 521 | kieferrm | github.copilot |
-| `github.copilot.chat.newWorkspace.useContext7` | 2025-07-28 | 490 | Bhavya U | github.copilot |
-| `github.copilot.chat.virtualTools.threshold` | 2025-07-29 | 489 | Connor Peet | github.copilot |
-| `github.copilot.chat.alternateGptPrompt.enabled` | 2025-08-09 | 478 | Burke Holland | github.copilot |
-| `editor.inlineSuggest.experimental.showOnSuggestConflict` | 2025-08-20 | 467 | Henning Dieterichs | editor.inlineSuggest |
-| `github.copilot.chat.notebook.enhancedNextEditSuggestions.enabled` | 2025-08-28 | 459 | Don Jayamanne | github.copilot |
-| `editor.inlineSuggest.triggerCommandOnProviderChange` | 2025-09-05 | 451 | Henning Dieterichs | editor.inlineSuggest |
-| `github.copilot.chat.imageUpload.enabled` | 2025-09-09 | 447 | Justin Chen | github.copilot |
-| `github.copilot.chat.responsesApiReasoningSummary` | 2025-09-12 | 444 | Rob Lourens | github.copilot |
-| `github.copilot.chat.languageContext.typescript.includeDocumentation` | 2025-09-29 | 427 | Dirk Bäumer | github.copilot |
-| `github.copilot.chat.languageContext.typescript.items` | 2025-09-29 | 427 | Dirk Bäumer | github.copilot |
-| `http.experimental.networkInterfaceCheckInterval` | 2025-09-30 | 426 | Christof Marti | http.experimental |
-| `editor.inlineSuggest.experimental.emptyResponseInformation` | 2025-10-01 | 425 | BeniBenj | editor.inlineSuggest |
-| `github.copilot.chat.completionsFetcher` | 2025-10-07 | 419 | Christof Marti | github.copilot |
-| `github.copilot.chat.nesFetcher` | 2025-10-07 | 419 | Christof Marti | github.copilot |
-| `workbench.commandPalette.showAskInChat` | 2025-10-10 | 416 | Dmitriy Vasyura | workbench.commandPalette |
-| `github.copilot.chat.anthropic.tools.websearch.enabled` | 2025-10-30 | 396 | Bhavya U | github.copilot |
-| `github.copilot.chat.tools.memory.enabled` | 2025-10-30 | 396 | Bhavya U | github.copilot |
-| `scm.repositories.explorer` | 2025-10-30 | 396 | Ladislau Szomoru | scm.repositories |
-| `http.systemCertificatesNode` | 2025-11-02 | 393 | Christof Marti | http.systemCertificatesNode |
-| `github.copilot.chat.anthropic.tools.websearch.allowedDomains` | 2025-11-03 | 392 | Bhavya U | github.copilot |
-| `github.copilot.chat.anthropic.tools.websearch.blockedDomains` | 2025-11-03 | 392 | Bhavya U | github.copilot |
-| `github.copilot.chat.anthropic.tools.websearch.maxUses` | 2025-11-03 | 392 | Bhavya U | github.copilot |
-| `github.copilot.chat.anthropic.tools.websearch.userLocation` | 2025-11-03 | 392 | Bhavya U | github.copilot |
-| `editor.inlineSuggest.edits.showLongDistanceHint` | 2025-11-12 | 383 | Henning Dieterichs | editor.inlineSuggest |
-| `github.copilot.chat.agent.temperature` | 2025-11-14 | 381 | Sandeep Somavarapu | github.copilot |
-| `github.copilot.chat.agentHistorySummarizationMode` | 2025-11-14 | 381 | Sandeep Somavarapu | github.copilot |
-| `github.copilot.chat.cli.mcp.enabled` | 2025-11-14 | 381 | Sandeep Somavarapu | github.copilot |
-| `github.copilot.chat.codesearch.agent.enabled` | 2025-11-14 | 381 | Sandeep Somavarapu | github.copilot |
-| `github.copilot.chat.debugTerminalCommandPatterns` | 2025-11-14 | 381 | Sandeep Somavarapu | github.copilot |
-| `github.copilot.chat.editRecording.enabled` | 2025-11-14 | 381 | Sandeep Somavarapu | github.copilot |
-| `github.copilot.chat.feedback.onChange` | 2025-11-14 | 381 | Sandeep Somavarapu | github.copilot |
-| `github.copilot.chat.gpt5AlternativePatch` | 2025-11-14 | 381 | Sandeep Somavarapu | github.copilot |
-| `github.copilot.chat.inlineEdits.nextCursorPrediction.currentFileMaxTokens` | 2025-11-14 | 381 | Sandeep Somavarapu | github.copilot |
-| `github.copilot.chat.inlineEdits.nextCursorPrediction.displayLine` | 2025-11-14 | 381 | Sandeep Somavarapu | github.copilot |
-| `github.copilot.chat.inlineEdits.triggerOnEditorChangeAfterSeconds` | 2025-11-14 | 381 | Sandeep Somavarapu | github.copilot |
-| `github.copilot.chat.instantApply.shortContextLimit` | 2025-11-14 | 381 | Sandeep Somavarapu | github.copilot |
-| `github.copilot.chat.instantApply.shortContextModelName` | 2025-11-14 | 381 | Sandeep Somavarapu | github.copilot |
-| `github.copilot.chat.localWorkspaceRecording.enabled` | 2025-11-14 | 381 | Sandeep Somavarapu | github.copilot |
-| `github.copilot.chat.notebook.alternativeFormat` | 2025-11-14 | 381 | Sandeep Somavarapu | github.copilot |
-| `github.copilot.chat.notebook.alternativeNESFormat.enabled` | 2025-11-14 | 381 | Sandeep Somavarapu | github.copilot |
-| `github.copilot.chat.notebook.summaryExperimentEnabled` | 2025-11-14 | 381 | Sandeep Somavarapu | github.copilot |
-| `github.copilot.chat.notebook.variableFilteringEnabled` | 2025-11-14 | 381 | Sandeep Somavarapu | github.copilot |
-| `github.copilot.chat.omitBaseAgentInstructions` | 2025-11-14 | 381 | Sandeep Somavarapu | github.copilot |
-| `github.copilot.chat.projectLabels.chat` | 2025-11-14 | 381 | Sandeep Somavarapu | github.copilot |
-| `github.copilot.chat.projectLabels.expanded` | 2025-11-14 | 381 | Sandeep Somavarapu | github.copilot |
-| `github.copilot.chat.projectLabels.inline` | 2025-11-14 | 381 | Sandeep Somavarapu | github.copilot |
-| `github.copilot.chat.promptFileContextProvider.enabled` | 2025-11-14 | 381 | Sandeep Somavarapu | github.copilot |
-| `github.copilot.chat.review.intent` | 2025-11-14 | 381 | Sandeep Somavarapu | github.copilot |
-| `github.copilot.chat.summarizeAgentConversationHistoryThreshold` | 2025-11-14 | 381 | Sandeep Somavarapu | github.copilot |
-| `github.copilot.chat.tools.defaultToolsGrouped` | 2025-11-14 | 381 | Sandeep Somavarapu | github.copilot |
-| `github.copilot.chat.useResponsesApiTruncation` | 2025-11-14 | 381 | Sandeep Somavarapu | github.copilot |
-| `github.copilot.chat.workspace.enableCodeSearch` | 2025-11-14 | 381 | Sandeep Somavarapu | github.copilot |
-| `github.copilot.chat.workspace.maxLocalIndexSize` | 2025-11-14 | 381 | Sandeep Somavarapu | github.copilot |
-| `github.copilot.chat.workspace.preferredEmbeddingsModel` | 2025-11-14 | 381 | Sandeep Somavarapu | github.copilot |
-| `github.copilot.chat.workspace.prototypeAdoCodeSearchEndpointOverride` | 2025-11-14 | 381 | Sandeep Somavarapu | github.copilot |
-| `github.copilot.chat.debug.requestLogger.maxEntries` | 2025-11-17 | 378 | Sandeep Somavarapu | github.copilot |
-| `github.copilot.chat.inlineEdits.diagnosticsContextProvider.enabled` | 2025-11-17 | 378 | Sandeep Somavarapu | github.copilot |
-| `github.copilot.chat.githubMcpServer.enabled` | 2025-11-20 | 375 | Tyler James Leonhardt | github.copilot |
-| `github.copilot.chat.githubMcpServer.lockdown` | 2025-11-20 | 375 | Tyler James Leonhardt | github.copilot |
-| `github.copilot.chat.githubMcpServer.readonly` | 2025-11-20 | 375 | Tyler James Leonhardt | github.copilot |
-| `github.copilot.chat.githubMcpServer.toolsets` | 2025-11-20 | 375 | Tyler James Leonhardt | github.copilot |
-| `github.copilot.chat.edits.gemini3MultiReplaceString` | 2025-11-24 | 371 | Connor Peet | github.copilot |
-| `github.copilot.chat.inlineEdits.renameSymbolSuggestions` | 2025-11-24 | 371 | Benjamin Christopher Simmonds | github.copilot |
-| `github.copilot.chat.inlineChat.selectionRatioThreshold` | 2025-12-01 | 364 | Johannes Rieken | github.copilot |
-| `github.copilot.nextEditSuggestions.preferredModel` | 2025-12-02 | 363 | Ulugbek Abdullaev | github.copilot |
-| `github.copilot.chat.alternateGeminiModelFPrompt.enabled` | 2025-12-16 | 349 | Paul | github.copilot |
-| `github.copilot.chat.cli.autoCommit.enabled` | 2025-12-23 | 342 | Ladislau Szomoru | github.copilot |
-| `git.worktreeIncludeFiles` | 2026-01-09 | 325 | Ladislau Szomoru | git.worktreeIncludeFiles |
-| `github.copilot.chat.searchSubagent.enabled` | 2026-01-14 | 320 | Anisha Agarwal | github.copilot |
-| `github.copilot.chat.anthropic.toolSearchTool.enabled` | 2026-01-15 | 319 | Bhavya U | github.copilot |
-| `github.copilot.chat.agent.omitFileAttachmentContents` | 2026-01-18 | 316 | Rob Lourens | github.copilot |
-| `github.copilot.chat.inlineEdits.chatSessionContextProvider.enabled` | 2026-01-22 | 312 | Benjamin Christopher Simmonds | github.copilot |
-| `github.copilot.chat.planAgent.additionalTools` | 2026-01-22 | 312 | Harald Kirschner | github.copilot |
-| `github.copilot.chat.agent.largeToolResultsToDisk.enabled` | 2026-01-23 | 311 | Connor Peet | github.copilot |
-| `github.copilot.chat.agent.largeToolResultsToDisk.thresholdBytes` | 2026-01-23 | 311 | Connor Peet | github.copilot |
-| `github.copilot.chat.implementAgent.model` | 2026-01-25 | 309 | Eleanor Boyd | github.copilot |
-| `workbench.secondarySideBar.forceMaximized` | 2026-01-25 | 309 | Benjamin Pasero | workbench.secondarySideBar |
-| `github.copilot.chat.copilotMemory.enabled` | 2026-01-28 | 306 | Bhavya U | github.copilot |
-| `github.copilot.chat.searchSubagent.model` | 2026-01-29 | 305 | Anisha Agarwal | github.copilot |
-| `github.copilot.chat.searchSubagent.toolCallLimit` | 2026-01-29 | 305 | Anisha Agarwal | github.copilot |
-| `github.copilot.chat.switchAgent.enabled` | 2026-01-29 | 305 | SteVen Batten | github.copilot |
-| `github.copilot.chat.askAgent.additionalTools` | 2026-02-10 | 293 | Benjamin Christopher Simmonds | github.copilot |
-| `github.copilot.chat.askAgent.model` | 2026-02-10 | 293 | Benjamin Christopher Simmonds | github.copilot |
-| `github.copilot.chat.backgroundCompaction` | 2026-02-11 | 292 | Bhavya U | github.copilot |
-| `github.copilot.chat.exploreAgent.model` | 2026-02-12 | 291 | Harald Kirschner | github.copilot |
-| `github.copilot.chat.responsesApiContextManagement.enabled` | 2026-02-15 | 288 | dileepyavan | github.copilot |
-| `extensions.allowOpenInModalEditor` | 2026-02-16 | 287 | Benjamin Pasero | extensions.allowOpenInModalEditor |
-| `github.copilot.chat.anthropic.contextEditing.mode` | 2026-02-17 | 286 | Bhavya U | github.copilot |
-| `github.copilot.chat.updated53CodexPrompt.enabled` | 2026-02-17 | 286 | dileepyavan | github.copilot |
-| `github.copilot.chat.getSearchViewResultsSkill.enabled` | 2026-02-23 | 280 | Alex Ross | github.copilot |
-| `github.copilot.chat.installExtensionSkill.enabled` | 2026-02-23 | 280 | Alex Ross | github.copilot |
-| `github.copilot.chat.projectSetupInfoSkill.enabled` | 2026-02-23 | 280 | Alex Ross | github.copilot |
-| `github.copilot.nextEditSuggestions.eagerness` | 2026-03-02 | 273 | Benjamin Christopher Simmonds | github.copilot |
-| `github.copilot.chat.anthropic.toolSearchTool.mode` | 2026-03-04 | 271 | Bhavya U | github.copilot |
-| `github.copilot.chat.agentDebugLog.enabled` | 2026-03-13 | 262 | Paul | github.copilot |
-| `github.copilot.chat.agentDebugLog.fileLogging.enabled` | 2026-03-13 | 262 | Vijay Upadya | github.copilot |
-| `github.copilot.chat.agentDebugLog.fileLogging.flushIntervalMs` | 2026-03-13 | 262 | Vijay Upadya | github.copilot |
-| `github.copilot.chat.tools.viewImage.enabled` | 2026-03-13 | 262 | Rob Lourens | github.copilot |
-| `imageCarousel.explorerContextMenu.enabled` | 2026-03-13 | 262 | Tyler James Leonhardt | imageCarousel.explorerContextMenu |
-| `github.copilot.chat.conversationTranscriptLookup.enabled` | 2026-03-17 | 258 | Bhavya U | github.copilot |
-| `github.copilot.chat.debug.promptOverrideFile` | 2026-03-17 | 258 | Ross Wollman | github.copilot |
-| `github.copilot.chat.anthropic.promptCaching.extendedTtl` | 2026-03-19 | 256 | Bhavya U | github.copilot |
-| `github.copilot.chat.executionSubagent.enabled` | 2026-03-19 | 256 | Vikram Nitin | github.copilot |
-| `github.copilot.chat.executionSubagent.model` | 2026-03-19 | 256 | Vikram Nitin | github.copilot |
-| `github.copilot.chat.executionSubagent.toolCallLimit` | 2026-03-19 | 256 | Vikram Nitin | github.copilot |
-| `github.copilot.chat.responsesApi.promptCacheKey.enabled` | 2026-03-24 | 251 | Giuseppe Cianci | github.copilot |
-| `github.copilot.chat.gpt54ConcisePrompt.enabled` | 2026-03-26 | 249 | dileepyavan | github.copilot |
-| `github.copilot.chat.gpt54LargePrompt.enabled` | 2026-03-26 | 249 | dileepyavan | github.copilot |
-| `github.copilot.chat.workspace.maxDiffSizeBeforeUsingExternalIngest` | 2026-03-26 | 249 | Matt Bierner | github.copilot |
-| `github.copilot.chat.agentDebugLog.fileLogging.maxRetainedSessionLogs` | 2026-03-30 | 245 | Vijay Upadya | github.copilot |
-| `github.copilot.chat.agentDebugLog.fileLogging.maxSessionLogSizeMB` | 2026-03-31 | 244 | Vijay Upadya | github.copilot |
-| `github.copilot.chat.githubMcpServer.channel` | 2026-04-02 | 242 | Harald Kirschner | github.copilot |
-| `github.copilot.chat.agentHistorySummarizationInline` | 2026-04-03 | 241 | Bhavya U | github.copilot |
-| `github.copilot.chat.edits.batchReplaceStringDescriptions` | 2026-04-03 | 241 | Connor Peet | github.copilot |
-| `github.copilot.chat.exploreAgent.enabled` | 2026-04-07 | 237 | Bhavya U | github.copilot |
-| `telemetry.performance.inputLatencySamplingProbability` | 2026-04-09 | 235 | Henning Dieterichs | telemetry.performance |
-| `workbench.welcomePage.experimentalOnboarding` | 2026-04-10 | 234 | Elijah King | workbench.welcomePage |
-| `github.copilot.chat.searchSubagent.thoroughnessEnabled` | 2026-04-14 | 230 | Anisha Agarwal | github.copilot |
-| `github.copilot.chat.inlineChat.enableThinking` | 2026-04-20 | 224 | Johannes | github.copilot |
-| `github.copilot.chat.executionSubagent.useAgenticProxy` | 2026-04-22 | 222 | Vikram Nitin | github.copilot |
-| `github.copilot.chat.skillTool.enabled` | 2026-04-24 | 220 | Paul | github.copilot |
-| `github.copilot.chat.inlineEdits.xtabProvider.modelConfiguration` | 2026-04-30 | 214 | Ulugbek Abdullaev | github.copilot |
-| `github.copilot.chat.agent.backgroundTodoAgent.enabled` | 2026-05-02 | 212 | vritant24 | github.copilot |
-| `github.copilot.chat.getChangedFilesTool.enabled` | 2026-05-07 | 207 | Isidor | github.copilot |
-| `github.copilot.chat.gpt55GetChangedFilesTool.enabled` | 2026-05-07 | 207 | dileepyavan | github.copilot |
-| `github.copilot.chat.gpt55ReadFileTool.enabled` | 2026-05-07 | 207 | dileepyavan | github.copilot |
-| `chat.agentHost.forwardSSHAgent` | 2026-05-13 | 201 | Sandeep Somavarapu | chat.agentHost |
-| `chat.sshRemoteAgentHostCommand` | 2026-05-13 | 201 | Sandeep Somavarapu | chat.sshRemoteAgentHostCommand |
-| `search.experimental.useIgnoreFilesInFindFiles` | 2026-05-13 | 201 | Osvaldo Ortega | search.experimental |
-| `github.copilot.chat.anthropic.promptCaching.extendedTtlMessages` | 2026-05-15 | 199 | Bhavya U | github.copilot |
-| `chat.allowAnonymousAccess` | 2026-05-19 | 195 | vs-code-engineering[bot] | chat.allowAnonymousAccess |
-| `chat.editing.explainChanges.enabled` | 2026-05-19 | 195 | vs-code-engineering[bot] | chat.editing |
-| `chat.experimentalSessionsWindowOverride` | 2026-05-19 | 195 | vs-code-engineering[bot] | chat.experimentalSessionsWindowOverride |
-| `chat.extensionUnification.enabled` | 2026-05-19 | 195 | vs-code-engineering[bot] | chat.extensionUnification |
-| `chat.implicitContext.enabled` | 2026-05-19 | 195 | vs-code-engineering[bot] | chat.implicitContext |
-| `github.copilot.chat.agent.longToolCallCachePreservation.enabled` | 2026-05-29 | 185 | Vikram Nitin | github.copilot |
-| `github.copilot.chat.agent.longToolCallCachePreservation.maxProbes` | 2026-05-29 | 185 | Vikram Nitin | github.copilot |
-| `github.copilot.chat.gemini3GetChangedFilesTool.enabled` | 2026-05-29 | 185 | Vijay Upadya | github.copilot |
-| `workbench.browser.experimentalUserTools.enabled` | 2026-05-29 | 185 | Joaquín Ruales | workbench.browser |
-| `github.copilot.chat.cli.sandbox.enabled` | 2026-06-05 | 178 | Christof Marti | github.copilot |
-| `agents.voice.enabled` | 2026-06-11 | 172 | Megan Rogge | agents.voice |
-| `github.copilot.chat.gemini35FlashReducedToolUsePrompt.enabled` | 2026-06-12 | 171 | Vijay Upadya | github.copilot |
-| `github.copilot.chat.tools.grepSearch.outputFormat` | 2026-06-16 | 167 | Dirk Bäumer | github.copilot |
-| `github.copilot.chat.tools.grepSearch.defaultMaxResults` | 2026-06-30 | 153 | Dirk Bäumer | github.copilot |
-| `github.copilot.chat.tools.grepSearch.maxResultsCap` | 2026-06-30 | 153 | Dirk Bäumer | github.copilot |
-| `chat.implicitContext.includeActiveEditor` | 2026-07-01 | 152 | Dmitriy Vasyura | chat.implicitContext |
-| `github.copilot.chat.responsesApi.promptCacheBreakpoint.enabled` | 2026-07-02 | 151 | dileepyavan | github.copilot |
-| `breadcrumbs.showEditorType` | 2026-07-07 | 146 | Henning Dieterichs | breadcrumbs.showEditorType |
-| `chat.editor.localAgent.enabled` | 2026-07-08 | 145 | Sandeep Somavarapu | chat.editor |
-| `editor.inlineSuggest.edits.longDistanceHintContextLineCount` | 2026-07-08 | 145 | Ulugbek Abdullaev | editor.inlineSuggest |
-| `github.copilot.chat.claudeSonnet5Prompt.enabled` | 2026-07-08 | 145 | Bhavya U | github.copilot |
-| `github.copilot.chat.gpt56Verbosity.enabled` | 2026-07-20 | 133 | Dileep Yavanmandha | github.copilot |
-| `dictation.enabled` | 2026-07-23 | 130 | Megan Rogge | dictation.enabled |
-| `dictation.experimental.llmCleanup` | 2026-07-23 | 130 | Megan Rogge | dictation.experimental |
-| `dictation.model` | 2026-07-23 | 130 | Megan Rogge | dictation.model |
-| `github.copilot.chat.claudeOpus5Prompt.enabled` | 2026-07-24 | 129 | Bhavya U | github.copilot |
-| `markdown.experimental.richLinks.enabled` | 2026-08-14 | 108 | Henning Dieterichs | markdown.experimental |
-| `dictation.experimental.llmCleanupModel` | 2026-08-17 | 105 | Megan Rogge | dictation.experimental |
-| `github.copilot.chat.languageContext.typescript7.enabled` | 2026-08-21 | 101 | Dirk Bäumer | github.copilot |
-| `chat.wslRemoteAgentHostCommand` | 2026-08-26 | 96 | Connor Peet | chat.wslRemoteAgentHostCommand |
-| `github.copilot.chat.geminiFlashPromptAdditions.enabled` | 2026-08-29 | 93 | Vijay Upadya | github.copilot |
-| `github.copilot.chat.searchSubagent.subagentSemanticSearchEnabled` | 2026-09-01 | 90 | Anisha Agarwal | github.copilot |
-| `github.copilot.chat.executionSubagent.turnWisePrompting` | 2026-09-21 | 70 | Vikram Nitin | github.copilot |
-| `git.worktreeSymlinkFolders` | 2026-09-27 | 64 | Ladislau Szomoru | git.worktreeSymlinkFolders |
-| `github.copilot.chat.tools.readFile.allowLineAdjustments` | 2026-09-28 | 63 | Dirk Bäumer | github.copilot |
+| `git.optimisticUpdate` | 2022-11-04 | 1494 | Ladislau Szomoru | git.optimisticUpdate |
+| `workbench.experimental.cloudChanges.autoStore` | 2022-11-29 | 1469 | Joyce Er | workbench.experimental |
+| `workbench.experimental.cloudChanges.partialMatches.enabled` | 2022-11-29 | 1469 | Joyce Er | workbench.experimental |
+| `workbench.commandPalette.experimental.suggestCommands` | 2023-01-17 | 1420 | Tyler James Leonhardt | workbench.commandPalette |
+| `editor.experimental.asyncTokenization` | 2023-02-15 | 1391 | Henning Dieterichs | editor.experimental |
+| `editor.experimental.asyncTokenizationVerification` | 2023-04-04 | 1343 | Henning Dieterichs | editor.experimental |
+| `workbench.experimental.share.enabled` | 2023-05-22 | 1295 | Joyce Er | workbench.experimental |
+| `workbench.commandPalette.experimental.enableNaturalLanguageSearch` | 2023-08-25 | 1200 | Tyler James Leonhardt | workbench.commandPalette |
+| `workbench.commandPalette.experimental.askChatLocation` | 2023-09-08 | 1186 | Tyler James Leonhardt | workbench.commandPalette |
+| `http.experimental.systemCertificatesV2` | 2023-09-28 | 1166 | Christof Marti | http.experimental |
+| `editor.experimental.treeSitterTelemetry` | 2024-08-07 | 852 | Alex Ross | editor.experimental |
+| `ipynb.experimental.serialization` | 2024-08-28 | 831 | nojaf | ipynb.experimental |
+| `editor.experimental.preferTreeSitter.ini` | 2025-02-13 | 662 | Alex Ross | editor.experimental |
+| `editor.experimental.preferTreeSitter.typescript` | 2025-02-13 | 662 | Alex Ross | editor.experimental |
+| `editor.experimental.preferTreeSitter.regex` | 2025-03-18 | 629 | Alex Ross | editor.experimental |
+| `editor.experimental.preferTreeSitter.css` | 2025-03-19 | 628 | Alex Ross | editor.experimental |
+| `search.searchView.semanticSearchBehavior` | 2025-05-13 | 573 | Osvaldo Ortega | search.searchView |
+| `search.searchView.keywordSuggestions` | 2025-05-14 | 572 | Osvaldo Ortega | search.searchView |
+| `editor.inlineSuggest.experimental.suppressInlineSuggestions` | 2025-05-28 | 558 | Benjamin Christopher Simmonds | editor.inlineSuggest |
+| `application.experimental.rendererProfiling` | 2025-06-09 | 546 | Benjamin Pasero | application.experimental |
+| `github.copilot.chat.codeGeneration.instructions` | 2025-06-27 | 528 | kieferrm | github.copilot |
+| `github.copilot.chat.codesearch.enabled` | 2025-06-27 | 528 | kieferrm | github.copilot |
+| `github.copilot.chat.commitMessageGeneration.instructions` | 2025-06-27 | 528 | kieferrm | github.copilot |
+| `github.copilot.chat.copilotDebugCommand.enabled` | 2025-06-27 | 528 | kieferrm | github.copilot |
+| `github.copilot.chat.enableUserPreferences` | 2025-06-27 | 528 | kieferrm | github.copilot |
+| `github.copilot.chat.languageContext.fix.typescript.enabled` | 2025-06-27 | 528 | kieferrm | github.copilot |
+| `github.copilot.chat.languageContext.inline.typescript.enabled` | 2025-06-27 | 528 | kieferrm | github.copilot |
+| `github.copilot.chat.languageContext.typescript.cacheTimeout` | 2025-06-27 | 528 | kieferrm | github.copilot |
+| `github.copilot.chat.languageContext.typescript.enabled` | 2025-06-27 | 528 | kieferrm | github.copilot |
+| `github.copilot.chat.newWorkspaceCreation.enabled` | 2025-06-27 | 528 | kieferrm | github.copilot |
+| `github.copilot.chat.notebook.followCellExecution.enabled` | 2025-06-27 | 528 | kieferrm | github.copilot |
+| `github.copilot.chat.pullRequestDescriptionGeneration.instructions` | 2025-06-27 | 528 | kieferrm | github.copilot |
+| `github.copilot.chat.setupTests.enabled` | 2025-06-27 | 528 | kieferrm | github.copilot |
+| `github.copilot.chat.summarizeAgentConversationHistory.enabled` | 2025-06-27 | 528 | kieferrm | github.copilot |
+| `github.copilot.chat.testGeneration.instructions` | 2025-06-27 | 528 | kieferrm | github.copilot |
+| `github.copilot.chat.newWorkspace.useContext7` | 2025-07-28 | 497 | Bhavya U | github.copilot |
+| `github.copilot.chat.virtualTools.threshold` | 2025-07-29 | 496 | Connor Peet | github.copilot |
+| `github.copilot.chat.alternateGptPrompt.enabled` | 2025-08-09 | 485 | Burke Holland | github.copilot |
+| `editor.inlineSuggest.experimental.showOnSuggestConflict` | 2025-08-20 | 474 | Henning Dieterichs | editor.inlineSuggest |
+| `github.copilot.chat.notebook.enhancedNextEditSuggestions.enabled` | 2025-08-28 | 466 | Don Jayamanne | github.copilot |
+| `editor.inlineSuggest.triggerCommandOnProviderChange` | 2025-09-05 | 458 | Henning Dieterichs | editor.inlineSuggest |
+| `github.copilot.chat.imageUpload.enabled` | 2025-09-09 | 454 | Justin Chen | github.copilot |
+| `github.copilot.chat.responsesApiReasoningSummary` | 2025-09-12 | 451 | Rob Lourens | github.copilot |
+| `github.copilot.chat.languageContext.typescript.includeDocumentation` | 2025-09-29 | 434 | Dirk Bäumer | github.copilot |
+| `github.copilot.chat.languageContext.typescript.items` | 2025-09-29 | 434 | Dirk Bäumer | github.copilot |
+| `http.experimental.networkInterfaceCheckInterval` | 2025-09-30 | 433 | Christof Marti | http.experimental |
+| `editor.inlineSuggest.experimental.emptyResponseInformation` | 2025-10-01 | 432 | BeniBenj | editor.inlineSuggest |
+| `github.copilot.chat.completionsFetcher` | 2025-10-07 | 426 | Christof Marti | github.copilot |
+| `github.copilot.chat.nesFetcher` | 2025-10-07 | 426 | Christof Marti | github.copilot |
+| `workbench.commandPalette.showAskInChat` | 2025-10-10 | 423 | Dmitriy Vasyura | workbench.commandPalette |
+| `github.copilot.chat.anthropic.tools.websearch.enabled` | 2025-10-30 | 403 | Bhavya U | github.copilot |
+| `github.copilot.chat.tools.memory.enabled` | 2025-10-30 | 403 | Bhavya U | github.copilot |
+| `scm.repositories.explorer` | 2025-10-30 | 403 | Ladislau Szomoru | scm.repositories |
+| `http.systemCertificatesNode` | 2025-11-02 | 400 | Christof Marti | http.systemCertificatesNode |
+| `github.copilot.chat.anthropic.tools.websearch.allowedDomains` | 2025-11-03 | 399 | Bhavya U | github.copilot |
+| `github.copilot.chat.anthropic.tools.websearch.blockedDomains` | 2025-11-03 | 399 | Bhavya U | github.copilot |
+| `github.copilot.chat.anthropic.tools.websearch.maxUses` | 2025-11-03 | 399 | Bhavya U | github.copilot |
+| `github.copilot.chat.anthropic.tools.websearch.userLocation` | 2025-11-03 | 399 | Bhavya U | github.copilot |
+| `editor.inlineSuggest.edits.showLongDistanceHint` | 2025-11-12 | 390 | Henning Dieterichs | editor.inlineSuggest |
+| `github.copilot.chat.agent.temperature` | 2025-11-14 | 388 | Sandeep Somavarapu | github.copilot |
+| `github.copilot.chat.agentHistorySummarizationMode` | 2025-11-14 | 388 | Sandeep Somavarapu | github.copilot |
+| `github.copilot.chat.cli.mcp.enabled` | 2025-11-14 | 388 | Sandeep Somavarapu | github.copilot |
+| `github.copilot.chat.codesearch.agent.enabled` | 2025-11-14 | 388 | Sandeep Somavarapu | github.copilot |
+| `github.copilot.chat.debugTerminalCommandPatterns` | 2025-11-14 | 388 | Sandeep Somavarapu | github.copilot |
+| `github.copilot.chat.editRecording.enabled` | 2025-11-14 | 388 | Sandeep Somavarapu | github.copilot |
+| `github.copilot.chat.feedback.onChange` | 2025-11-14 | 388 | Sandeep Somavarapu | github.copilot |
+| `github.copilot.chat.gpt5AlternativePatch` | 2025-11-14 | 388 | Sandeep Somavarapu | github.copilot |
+| `github.copilot.chat.inlineEdits.nextCursorPrediction.currentFileMaxTokens` | 2025-11-14 | 388 | Sandeep Somavarapu | github.copilot |
+| `github.copilot.chat.inlineEdits.nextCursorPrediction.displayLine` | 2025-11-14 | 388 | Sandeep Somavarapu | github.copilot |
+| `github.copilot.chat.inlineEdits.triggerOnEditorChangeAfterSeconds` | 2025-11-14 | 388 | Sandeep Somavarapu | github.copilot |
+| `github.copilot.chat.instantApply.shortContextLimit` | 2025-11-14 | 388 | Sandeep Somavarapu | github.copilot |
+| `github.copilot.chat.instantApply.shortContextModelName` | 2025-11-14 | 388 | Sandeep Somavarapu | github.copilot |
+| `github.copilot.chat.localWorkspaceRecording.enabled` | 2025-11-14 | 388 | Sandeep Somavarapu | github.copilot |
+| `github.copilot.chat.notebook.alternativeFormat` | 2025-11-14 | 388 | Sandeep Somavarapu | github.copilot |
+| `github.copilot.chat.notebook.alternativeNESFormat.enabled` | 2025-11-14 | 388 | Sandeep Somavarapu | github.copilot |
+| `github.copilot.chat.notebook.summaryExperimentEnabled` | 2025-11-14 | 388 | Sandeep Somavarapu | github.copilot |
+| `github.copilot.chat.notebook.variableFilteringEnabled` | 2025-11-14 | 388 | Sandeep Somavarapu | github.copilot |
+| `github.copilot.chat.omitBaseAgentInstructions` | 2025-11-14 | 388 | Sandeep Somavarapu | github.copilot |
+| `github.copilot.chat.projectLabels.chat` | 2025-11-14 | 388 | Sandeep Somavarapu | github.copilot |
+| `github.copilot.chat.projectLabels.expanded` | 2025-11-14 | 388 | Sandeep Somavarapu | github.copilot |
+| `github.copilot.chat.projectLabels.inline` | 2025-11-14 | 388 | Sandeep Somavarapu | github.copilot |
+| `github.copilot.chat.promptFileContextProvider.enabled` | 2025-11-14 | 388 | Sandeep Somavarapu | github.copilot |
+| `github.copilot.chat.review.intent` | 2025-11-14 | 388 | Sandeep Somavarapu | github.copilot |
+| `github.copilot.chat.summarizeAgentConversationHistoryThreshold` | 2025-11-14 | 388 | Sandeep Somavarapu | github.copilot |
+| `github.copilot.chat.tools.defaultToolsGrouped` | 2025-11-14 | 388 | Sandeep Somavarapu | github.copilot |
+| `github.copilot.chat.useResponsesApiTruncation` | 2025-11-14 | 388 | Sandeep Somavarapu | github.copilot |
+| `github.copilot.chat.workspace.enableCodeSearch` | 2025-11-14 | 388 | Sandeep Somavarapu | github.copilot |
+| `github.copilot.chat.workspace.maxLocalIndexSize` | 2025-11-14 | 388 | Sandeep Somavarapu | github.copilot |
+| `github.copilot.chat.workspace.preferredEmbeddingsModel` | 2025-11-14 | 388 | Sandeep Somavarapu | github.copilot |
+| `github.copilot.chat.workspace.prototypeAdoCodeSearchEndpointOverride` | 2025-11-14 | 388 | Sandeep Somavarapu | github.copilot |
+| `github.copilot.chat.debug.requestLogger.maxEntries` | 2025-11-17 | 385 | Sandeep Somavarapu | github.copilot |
+| `github.copilot.chat.inlineEdits.diagnosticsContextProvider.enabled` | 2025-11-17 | 385 | Sandeep Somavarapu | github.copilot |
+| `github.copilot.chat.githubMcpServer.enabled` | 2025-11-20 | 382 | Tyler James Leonhardt | github.copilot |
+| `github.copilot.chat.githubMcpServer.lockdown` | 2025-11-20 | 382 | Tyler James Leonhardt | github.copilot |
+| `github.copilot.chat.githubMcpServer.readonly` | 2025-11-20 | 382 | Tyler James Leonhardt | github.copilot |
+| `github.copilot.chat.githubMcpServer.toolsets` | 2025-11-20 | 382 | Tyler James Leonhardt | github.copilot |
+| `github.copilot.chat.edits.gemini3MultiReplaceString` | 2025-11-24 | 378 | Connor Peet | github.copilot |
+| `github.copilot.chat.inlineEdits.renameSymbolSuggestions` | 2025-11-24 | 378 | Benjamin Christopher Simmonds | github.copilot |
+| `github.copilot.chat.inlineChat.selectionRatioThreshold` | 2025-12-01 | 371 | Johannes Rieken | github.copilot |
+| `github.copilot.nextEditSuggestions.preferredModel` | 2025-12-02 | 370 | Ulugbek Abdullaev | github.copilot |
+| `github.copilot.chat.alternateGeminiModelFPrompt.enabled` | 2025-12-16 | 356 | Paul | github.copilot |
+| `github.copilot.chat.cli.autoCommit.enabled` | 2025-12-23 | 349 | Ladislau Szomoru | github.copilot |
+| `git.worktreeIncludeFiles` | 2026-01-09 | 332 | Ladislau Szomoru | git.worktreeIncludeFiles |
+| `github.copilot.chat.searchSubagent.enabled` | 2026-01-14 | 327 | Anisha Agarwal | github.copilot |
+| `github.copilot.chat.anthropic.toolSearchTool.enabled` | 2026-01-15 | 326 | Bhavya U | github.copilot |
+| `github.copilot.chat.agent.omitFileAttachmentContents` | 2026-01-18 | 323 | Rob Lourens | github.copilot |
+| `github.copilot.chat.inlineEdits.chatSessionContextProvider.enabled` | 2026-01-22 | 319 | Benjamin Christopher Simmonds | github.copilot |
+| `github.copilot.chat.planAgent.additionalTools` | 2026-01-22 | 319 | Harald Kirschner | github.copilot |
+| `github.copilot.chat.agent.largeToolResultsToDisk.enabled` | 2026-01-23 | 318 | Connor Peet | github.copilot |
+| `github.copilot.chat.agent.largeToolResultsToDisk.thresholdBytes` | 2026-01-23 | 318 | Connor Peet | github.copilot |
+| `github.copilot.chat.implementAgent.model` | 2026-01-25 | 316 | Eleanor Boyd | github.copilot |
+| `workbench.secondarySideBar.forceMaximized` | 2026-01-25 | 316 | Benjamin Pasero | workbench.secondarySideBar |
+| `github.copilot.chat.copilotMemory.enabled` | 2026-01-28 | 313 | Bhavya U | github.copilot |
+| `github.copilot.chat.searchSubagent.model` | 2026-01-29 | 312 | Anisha Agarwal | github.copilot |
+| `github.copilot.chat.searchSubagent.toolCallLimit` | 2026-01-29 | 312 | Anisha Agarwal | github.copilot |
+| `github.copilot.chat.switchAgent.enabled` | 2026-01-29 | 312 | SteVen Batten | github.copilot |
+| `github.copilot.chat.askAgent.additionalTools` | 2026-02-10 | 300 | Benjamin Christopher Simmonds | github.copilot |
+| `github.copilot.chat.askAgent.model` | 2026-02-10 | 300 | Benjamin Christopher Simmonds | github.copilot |
+| `github.copilot.chat.backgroundCompaction` | 2026-02-11 | 299 | Bhavya U | github.copilot |
+| `github.copilot.chat.exploreAgent.model` | 2026-02-12 | 298 | Harald Kirschner | github.copilot |
+| `github.copilot.chat.responsesApiContextManagement.enabled` | 2026-02-15 | 295 | dileepyavan | github.copilot |
+| `extensions.allowOpenInModalEditor` | 2026-02-16 | 294 | Benjamin Pasero | extensions.allowOpenInModalEditor |
+| `github.copilot.chat.anthropic.contextEditing.mode` | 2026-02-17 | 293 | Bhavya U | github.copilot |
+| `github.copilot.chat.updated53CodexPrompt.enabled` | 2026-02-17 | 293 | dileepyavan | github.copilot |
+| `github.copilot.chat.getSearchViewResultsSkill.enabled` | 2026-02-23 | 287 | Alex Ross | github.copilot |
+| `github.copilot.chat.installExtensionSkill.enabled` | 2026-02-23 | 287 | Alex Ross | github.copilot |
+| `github.copilot.chat.projectSetupInfoSkill.enabled` | 2026-02-23 | 287 | Alex Ross | github.copilot |
+| `github.copilot.nextEditSuggestions.eagerness` | 2026-03-02 | 280 | Benjamin Christopher Simmonds | github.copilot |
+| `github.copilot.chat.anthropic.toolSearchTool.mode` | 2026-03-04 | 278 | Bhavya U | github.copilot |
+| `github.copilot.chat.agentDebugLog.enabled` | 2026-03-13 | 269 | Paul | github.copilot |
+| `github.copilot.chat.agentDebugLog.fileLogging.enabled` | 2026-03-13 | 269 | Vijay Upadya | github.copilot |
+| `github.copilot.chat.agentDebugLog.fileLogging.flushIntervalMs` | 2026-03-13 | 269 | Vijay Upadya | github.copilot |
+| `github.copilot.chat.tools.viewImage.enabled` | 2026-03-13 | 269 | Rob Lourens | github.copilot |
+| `imageCarousel.explorerContextMenu.enabled` | 2026-03-13 | 269 | Tyler James Leonhardt | imageCarousel.explorerContextMenu |
+| `github.copilot.chat.conversationTranscriptLookup.enabled` | 2026-03-17 | 265 | Bhavya U | github.copilot |
+| `github.copilot.chat.debug.promptOverrideFile` | 2026-03-17 | 265 | Ross Wollman | github.copilot |
+| `github.copilot.chat.anthropic.promptCaching.extendedTtl` | 2026-03-19 | 263 | Bhavya U | github.copilot |
+| `github.copilot.chat.executionSubagent.enabled` | 2026-03-19 | 263 | Vikram Nitin | github.copilot |
+| `github.copilot.chat.executionSubagent.model` | 2026-03-19 | 263 | Vikram Nitin | github.copilot |
+| `github.copilot.chat.executionSubagent.toolCallLimit` | 2026-03-19 | 263 | Vikram Nitin | github.copilot |
+| `github.copilot.chat.responsesApi.promptCacheKey.enabled` | 2026-03-24 | 258 | Giuseppe Cianci | github.copilot |
+| `github.copilot.chat.gpt54ConcisePrompt.enabled` | 2026-03-26 | 256 | dileepyavan | github.copilot |
+| `github.copilot.chat.gpt54LargePrompt.enabled` | 2026-03-26 | 256 | dileepyavan | github.copilot |
+| `github.copilot.chat.workspace.maxDiffSizeBeforeUsingExternalIngest` | 2026-03-26 | 256 | Matt Bierner | github.copilot |
+| `github.copilot.chat.agentDebugLog.fileLogging.maxRetainedSessionLogs` | 2026-03-30 | 252 | Vijay Upadya | github.copilot |
+| `github.copilot.chat.agentDebugLog.fileLogging.maxSessionLogSizeMB` | 2026-03-31 | 251 | Vijay Upadya | github.copilot |
+| `github.copilot.chat.githubMcpServer.channel` | 2026-04-02 | 249 | Harald Kirschner | github.copilot |
+| `github.copilot.chat.agentHistorySummarizationInline` | 2026-04-03 | 248 | Bhavya U | github.copilot |
+| `github.copilot.chat.edits.batchReplaceStringDescriptions` | 2026-04-03 | 248 | Connor Peet | github.copilot |
+| `github.copilot.chat.exploreAgent.enabled` | 2026-04-07 | 244 | Bhavya U | github.copilot |
+| `telemetry.performance.inputLatencySamplingProbability` | 2026-04-09 | 242 | Henning Dieterichs | telemetry.performance |
+| `workbench.welcomePage.experimentalOnboarding` | 2026-04-10 | 241 | Elijah King | workbench.welcomePage |
+| `github.copilot.chat.searchSubagent.thoroughnessEnabled` | 2026-04-14 | 237 | Anisha Agarwal | github.copilot |
+| `github.copilot.chat.inlineChat.enableThinking` | 2026-04-20 | 231 | Johannes | github.copilot |
+| `github.copilot.chat.executionSubagent.useAgenticProxy` | 2026-04-22 | 229 | Vikram Nitin | github.copilot |
+| `github.copilot.chat.skillTool.enabled` | 2026-04-24 | 227 | Paul | github.copilot |
+| `github.copilot.chat.inlineEdits.xtabProvider.modelConfiguration` | 2026-04-30 | 221 | Ulugbek Abdullaev | github.copilot |
+| `github.copilot.chat.agent.backgroundTodoAgent.enabled` | 2026-05-02 | 219 | vritant24 | github.copilot |
+| `github.copilot.chat.getChangedFilesTool.enabled` | 2026-05-07 | 214 | Isidor | github.copilot |
+| `github.copilot.chat.gpt55GetChangedFilesTool.enabled` | 2026-05-07 | 214 | dileepyavan | github.copilot |
+| `github.copilot.chat.gpt55ReadFileTool.enabled` | 2026-05-07 | 214 | dileepyavan | github.copilot |
+| `chat.agentHost.forwardSSHAgent` | 2026-05-13 | 208 | Sandeep Somavarapu | chat.agentHost |
+| `chat.sshRemoteAgentHostCommand` | 2026-05-13 | 208 | Sandeep Somavarapu | chat.sshRemoteAgentHostCommand |
+| `search.experimental.useIgnoreFilesInFindFiles` | 2026-05-13 | 208 | Osvaldo Ortega | search.experimental |
+| `github.copilot.chat.anthropic.promptCaching.extendedTtlMessages` | 2026-05-15 | 206 | Bhavya U | github.copilot |
+| `chat.allowAnonymousAccess` | 2026-05-19 | 202 | vs-code-engineering[bot] | chat.allowAnonymousAccess |
+| `chat.editing.explainChanges.enabled` | 2026-05-19 | 202 | vs-code-engineering[bot] | chat.editing |
+| `chat.experimentalSessionsWindowOverride` | 2026-05-19 | 202 | vs-code-engineering[bot] | chat.experimentalSessionsWindowOverride |
+| `chat.extensionUnification.enabled` | 2026-05-19 | 202 | vs-code-engineering[bot] | chat.extensionUnification |
+| `chat.implicitContext.enabled` | 2026-05-19 | 202 | vs-code-engineering[bot] | chat.implicitContext |
+| `github.copilot.chat.agent.longToolCallCachePreservation.enabled` | 2026-05-29 | 192 | Vikram Nitin | github.copilot |
+| `github.copilot.chat.agent.longToolCallCachePreservation.maxProbes` | 2026-05-29 | 192 | Vikram Nitin | github.copilot |
+| `github.copilot.chat.gemini3GetChangedFilesTool.enabled` | 2026-05-29 | 192 | Vijay Upadya | github.copilot |
+| `workbench.browser.experimentalUserTools.enabled` | 2026-05-29 | 192 | Joaquín Ruales | workbench.browser |
+| `agents.voice.enabled` | 2026-06-11 | 179 | Megan Rogge | agents.voice |
+| `github.copilot.chat.gemini35FlashReducedToolUsePrompt.enabled` | 2026-06-12 | 178 | Vijay Upadya | github.copilot |
+| `github.copilot.chat.tools.grepSearch.outputFormat` | 2026-06-16 | 174 | Dirk Bäumer | github.copilot |
+| `github.copilot.chat.tools.grepSearch.defaultMaxResults` | 2026-06-30 | 160 | Dirk Bäumer | github.copilot |
+| `github.copilot.chat.tools.grepSearch.maxResultsCap` | 2026-06-30 | 160 | Dirk Bäumer | github.copilot |
+| `chat.implicitContext.includeActiveEditor` | 2026-07-01 | 159 | Dmitriy Vasyura | chat.implicitContext |
+| `github.copilot.chat.responsesApi.promptCacheBreakpoint.enabled` | 2026-07-02 | 158 | dileepyavan | github.copilot |
+| `breadcrumbs.showEditorType` | 2026-07-07 | 153 | Henning Dieterichs | breadcrumbs.showEditorType |
+| `chat.editor.localAgent.enabled` | 2026-07-08 | 152 | Sandeep Somavarapu | chat.editor |
+| `editor.inlineSuggest.edits.longDistanceHintContextLineCount` | 2026-07-08 | 152 | Ulugbek Abdullaev | editor.inlineSuggest |
+| `github.copilot.chat.claudeSonnet5Prompt.enabled` | 2026-07-08 | 152 | Bhavya U | github.copilot |
+| `github.copilot.chat.gpt56Verbosity.enabled` | 2026-07-20 | 140 | Dileep Yavanmandha | github.copilot |
+| `dictation.enabled` | 2026-07-23 | 137 | Megan Rogge | dictation.enabled |
+| `dictation.experimental.llmCleanup` | 2026-07-23 | 137 | Megan Rogge | dictation.experimental |
+| `dictation.model` | 2026-07-23 | 137 | Megan Rogge | dictation.model |
+| `github.copilot.chat.claudeOpus5Prompt.enabled` | 2026-07-24 | 136 | Bhavya U | github.copilot |
+| `markdown.experimental.richLinks.enabled` | 2026-08-14 | 115 | Henning Dieterichs | markdown.experimental |
+| `dictation.experimental.llmCleanupModel` | 2026-08-17 | 112 | Megan Rogge | dictation.experimental |
+| `github.copilot.chat.languageContext.typescript7.enabled` | 2026-08-21 | 108 | Dirk Bäumer | github.copilot |
+| `chat.wslRemoteAgentHostCommand` | 2026-08-26 | 103 | Connor Peet | chat.wslRemoteAgentHostCommand |
+| `github.copilot.chat.geminiFlashPromptAdditions.enabled` | 2026-08-29 | 100 | Vijay Upadya | github.copilot |
+| `github.copilot.chat.searchSubagent.subagentSemanticSearchEnabled` | 2026-09-01 | 97 | Anisha Agarwal | github.copilot |
+| `github.copilot.chat.executionSubagent.turnWisePrompting` | 2026-09-21 | 77 | Vikram Nitin | github.copilot |
+| `git.worktreeSymlinkFolders` | 2026-09-27 | 71 | Ladislau Szomoru | git.worktreeSymlinkFolders |
+| `github.copilot.chat.tools.readFile.allowLineAdjustments` | 2026-09-28 | 70 | Dirk Bäumer | github.copilot |
