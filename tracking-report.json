@@ -1,1189 +1,1204 @@
 {
-  "date": "2026-12-07",
-  "runNumber": 49,
-  "totalActive": 213,
+  "date": "2026-12-15",
+  "runNumber": 50,
+  "totalActive": 218,
   "newSettings": [
     {
-      "name": "chat.customizations.location",
-      "firstSeen": "2026-12-07",
-      "addedDate": "2026-12-02",
-      "addedCommit": "717de41",
+      "name": "chat.nextActionPrediction.suggest.answers",
+      "firstSeen": "2026-12-15",
+      "addedDate": "2026-12-14",
+      "addedCommit": "351e9b0",
       "addedBy": {
-        "name": "Martin Aeschlimann",
-        "email": "martinae@microsoft.com"
+        "name": "Julia Gong",
+        "email": "113055677+juliagongms@users.noreply.github.com"
       },
       "owner": {
-        "name": "Martin Aeschlimann",
-        "email": "martinae@microsoft.com",
-        "date": "2026-12-02",
-        "commit": "717de41"
+        "name": "Julia Gong",
+        "email": "113055677+juliagongms@users.noreply.github.com",
+        "date": "2026-12-14",
+        "commit": "351e9b0"
       },
-      "area": "chat.customizations",
-      "default": "'auto'",
-      "tags": [
-        "experimental"
-      ]
-    },
-    {
-      "name": "editor.dirtyDiff.useDiffPackage",
-      "firstSeen": "2026-12-07",
-      "addedDate": "2026-12-02",
-      "addedCommit": "8fca116",
-      "addedBy": {
-        "name": "Henning Dieterichs",
-        "email": "hdieterichs@microsoft.com"
-      },
-      "owner": {
-        "name": "Henning Dieterichs",
-        "email": "hdieterichs@microsoft.com",
-        "date": "2026-12-02",
-        "commit": "8fca116"
-      },
-      "area": "editor.dirtyDiff",
-      "default": "false",
+      "area": "chat.nextActionPrediction",
+      "default": "true",
       "tags": [
         "experimental",
         "advanced"
       ]
     },
     {
-      "name": "editor.minimalEdits.useDiffPackage",
-      "firstSeen": "2026-12-07",
-      "addedDate": "2026-12-02",
-      "addedCommit": "8fca116",
+      "name": "chat.nextActionPrediction.suggest.planReviews",
+      "firstSeen": "2026-12-15",
+      "addedDate": "2026-12-14",
+      "addedCommit": "351e9b0",
       "addedBy": {
-        "name": "Henning Dieterichs",
-        "email": "hdieterichs@microsoft.com"
+        "name": "Julia Gong",
+        "email": "113055677+juliagongms@users.noreply.github.com"
       },
       "owner": {
-        "name": "Henning Dieterichs",
-        "email": "hdieterichs@microsoft.com",
-        "date": "2026-12-02",
-        "commit": "8fca116"
+        "name": "Julia Gong",
+        "email": "113055677+juliagongms@users.noreply.github.com",
+        "date": "2026-12-14",
+        "commit": "351e9b0"
       },
-      "area": "editor.minimalEdits",
-      "default": "false",
+      "area": "chat.nextActionPrediction",
+      "default": "true",
       "tags": [
         "experimental",
         "advanced"
       ]
     },
     {
-      "name": "editor.textMateWebAssembly",
-      "firstSeen": "2026-12-07",
-      "addedDate": "2026-11-30",
-      "addedCommit": "b452e0d",
+      "name": "chat.nextActionPrediction.suggest.redrafts",
+      "firstSeen": "2026-12-15",
+      "addedDate": "2026-12-14",
+      "addedCommit": "351e9b0",
       "addedBy": {
-        "name": "Alexandru Dima",
-        "email": "alex.dima@outlook.com"
+        "name": "Julia Gong",
+        "email": "113055677+juliagongms@users.noreply.github.com"
       },
       "owner": {
-        "name": "Alexandru Dima",
-        "email": "alex.dima@outlook.com",
-        "date": "2026-11-30",
-        "commit": "b452e0d"
+        "name": "Julia Gong",
+        "email": "113055677+juliagongms@users.noreply.github.com",
+        "date": "2026-12-14",
+        "commit": "351e9b0"
       },
-      "area": "editor.textMateWebAssembly",
-      "default": "false",
+      "area": "chat.nextActionPrediction",
+      "default": "true",
       "tags": [
-        "experimental"
+        "experimental",
+        "advanced"
       ]
     },
     {
-      "name": "markdown-mermaid.interactiveEditing.enabled",
-      "firstSeen": "2026-12-07",
-      "addedDate": "2026-12-07",
-      "addedCommit": "be8d3fd",
+      "name": "chat.nextActionPrediction.suggest.replies",
+      "firstSeen": "2026-12-15",
+      "addedDate": "2026-12-14",
+      "addedCommit": "351e9b0",
       "addedBy": {
-        "name": "Henning Dieterichs",
-        "email": "hdieterichs@microsoft.com"
+        "name": "Julia Gong",
+        "email": "113055677+juliagongms@users.noreply.github.com"
       },
       "owner": {
-        "name": "Henning Dieterichs",
-        "email": "hdieterichs@microsoft.com",
-        "date": "2026-12-07",
-        "commit": "be8d3fd"
+        "name": "Julia Gong",
+        "email": "113055677+juliagongms@users.noreply.github.com",
+        "date": "2026-12-14",
+        "commit": "351e9b0"
       },
-      "area": "markdown-mermaid.interactiveEditing",
-      "default": "false",
+      "area": "chat.nextActionPrediction",
+      "default": "true",
       "tags": [
-        "experimental"
+        "experimental",
+        "advanced"
+      ]
+    },
+    {
+      "name": "chat.nextActionPrediction.suggest.steers",
+      "firstSeen": "2026-12-15",
+      "addedDate": "2026-12-14",
+      "addedCommit": "351e9b0",
+      "addedBy": {
+        "name": "Julia Gong",
+        "email": "113055677+juliagongms@users.noreply.github.com"
+      },
+      "owner": {
+        "name": "Julia Gong",
+        "email": "113055677+juliagongms@users.noreply.github.com",
+        "date": "2026-12-14",
+        "commit": "351e9b0"
+      },
+      "area": "chat.nextActionPrediction",
+      "default": "true",
+      "tags": [
+        "experimental",
+        "advanced"
       ]
     }
   ],
-  "removedSettings": [
-    {
-      "name": "github.copilot.chat.cli.sandbox.enabled",
-      "firstSeen": "2026-06-08",
-      "totalRuns": 26,
-      "removedDate": "2026-12-07"
-    },
-    {
-      "name": "github.copilot.chat.cli.legacyProvider.enabled",
-      "firstSeen": "2026-11-16",
-      "totalRuns": 3,
-      "removedDate": "2026-12-07"
-    }
-  ],
+  "removedSettings": [],
   "existingSettings": [
     {
       "name": "chat.agent.thinking.collapsedTools",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "chat.allowAnonymousAccess",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "chat.extensionUnification.enabled",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "editor.experimental.asyncTokenization",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "editor.experimental.asyncTokenizationVerification",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "editor.experimental.preferTreeSitter.css",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "editor.experimental.preferTreeSitter.ini",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "editor.experimental.preferTreeSitter.regex",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "editor.experimental.preferTreeSitter.typescript",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "editor.experimental.treeSitterTelemetry",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "editor.inlineSuggest.edits.showLongDistanceHint",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "editor.inlineSuggest.experimental.emptyResponseInformation",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "editor.inlineSuggest.experimental.showOnSuggestConflict",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "editor.inlineSuggest.experimental.suppressInlineSuggestions",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "editor.inlineSuggest.triggerCommandOnProviderChange",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "git.optimisticUpdate",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.agent.temperature",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.agentHistorySummarizationMode",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.alternateGeminiModelFPrompt.enabled",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.alternateGptPrompt.enabled",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.anthropic.tools.websearch.allowedDomains",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.anthropic.tools.websearch.blockedDomains",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.anthropic.tools.websearch.enabled",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.anthropic.tools.websearch.maxUses",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.anthropic.tools.websearch.userLocation",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.cli.autoCommit.enabled",
       "firstSeen": "2026-01-21",
-      "runCount": 41
+      "runCount": 42
     },
     {
       "name": "github.copilot.chat.cli.mcp.enabled",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.codeGeneration.instructions",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.codesearch.agent.enabled",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.codesearch.enabled",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.commitMessageGeneration.instructions",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.completionsFetcher",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.copilotDebugCommand.enabled",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.debug.requestLogger.maxEntries",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.debugTerminalCommandPatterns",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.editRecording.enabled",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.edits.gemini3MultiReplaceString",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.enableUserPreferences",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.feedback.onChange",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.githubMcpServer.enabled",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.githubMcpServer.lockdown",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.githubMcpServer.readonly",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.githubMcpServer.toolsets",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.gpt5AlternativePatch",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.imageUpload.enabled",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.inlineChat.selectionRatioThreshold",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.inlineEdits.diagnosticsContextProvider.enabled",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.inlineEdits.nextCursorPrediction.currentFileMaxTokens",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.inlineEdits.nextCursorPrediction.displayLine",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.inlineEdits.renameSymbolSuggestions",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.inlineEdits.triggerOnEditorChangeAfterSeconds",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.instantApply.shortContextLimit",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.instantApply.shortContextModelName",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.languageContext.fix.typescript.enabled",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.languageContext.inline.typescript.enabled",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.languageContext.typescript.cacheTimeout",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.languageContext.typescript.enabled",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.languageContext.typescript.includeDocumentation",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.languageContext.typescript.items",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.localWorkspaceRecording.enabled",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.nesFetcher",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.newWorkspace.useContext7",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.newWorkspaceCreation.enabled",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.notebook.alternativeFormat",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.notebook.alternativeNESFormat.enabled",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.notebook.enhancedNextEditSuggestions.enabled",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.notebook.followCellExecution.enabled",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.notebook.summaryExperimentEnabled",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.notebook.variableFilteringEnabled",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.omitBaseAgentInstructions",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.projectLabels.chat",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.projectLabels.expanded",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.projectLabels.inline",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.promptFileContextProvider.enabled",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.pullRequestDescriptionGeneration.instructions",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.responsesApiReasoningSummary",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.review.intent",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.setupTests.enabled",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.summarizeAgentConversationHistory.enabled",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.summarizeAgentConversationHistoryThreshold",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.testGeneration.instructions",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.tools.defaultToolsGrouped",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.tools.memory.enabled",
       "firstSeen": "2026-01-21",
-      "runCount": 48
+      "runCount": 49
     },
     {
       "name": "github.copilot.chat.useResponsesApiTruncation",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.virtualTools.threshold",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.workspace.enableCodeSearch",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.workspace.maxLocalIndexSize",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.workspace.preferredEmbeddingsModel",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.workspace.prototypeAdoCodeSearchEndpointOverride",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.nextEditSuggestions.preferredModel",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "http.experimental.networkInterfaceCheckInterval",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "http.experimental.systemCertificatesV2",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "http.systemCertificatesNode",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "ipynb.experimental.serialization",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "scm.repositories.explorer",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "search.searchView.keywordSuggestions",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "search.searchView.semanticSearchBehavior",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "workbench.experimental.share.enabled",
       "firstSeen": "2026-01-21",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "name": "github.copilot.chat.agent.omitFileAttachmentContents",
       "firstSeen": "2026-01-22",
-      "runCount": 46
+      "runCount": 47
     },
     {
       "name": "github.copilot.chat.anthropic.toolSearchTool.enabled",
       "firstSeen": "2026-01-22",
-      "runCount": 46
+      "runCount": 47
     },
     {
       "name": "github.copilot.chat.inlineEdits.chatSessionContextProvider.enabled",
       "firstSeen": "2026-01-22",
-      "runCount": 46
+      "runCount": 47
     },
     {
       "name": "github.copilot.chat.searchSubagent.enabled",
       "firstSeen": "2026-01-22",
-      "runCount": 46
+      "runCount": 47
     },
     {
       "name": "chat.editing.explainChanges.enabled",
       "firstSeen": "2026-02-01",
-      "runCount": 45
+      "runCount": 46
     },
     {
       "name": "git.worktreeIncludeFiles",
       "firstSeen": "2026-02-01",
-      "runCount": 45
+      "runCount": 46
     },
     {
       "name": "github.copilot.chat.agent.largeToolResultsToDisk.enabled",
       "firstSeen": "2026-02-01",
-      "runCount": 45
+      "runCount": 46
     },
     {
       "name": "github.copilot.chat.agent.largeToolResultsToDisk.thresholdBytes",
       "firstSeen": "2026-02-01",
-      "runCount": 45
+      "runCount": 46
     },
     {
       "name": "github.copilot.chat.copilotMemory.enabled",
       "firstSeen": "2026-02-01",
-      "runCount": 45
+      "runCount": 46
     },
     {
       "name": "github.copilot.chat.implementAgent.model",
       "firstSeen": "2026-02-01",
-      "runCount": 45
+      "runCount": 46
     },
     {
       "name": "github.copilot.chat.planAgent.additionalTools",
       "firstSeen": "2026-02-01",
-      "runCount": 45
+      "runCount": 46
     },
     {
       "name": "github.copilot.chat.searchSubagent.model",
       "firstSeen": "2026-02-01",
-      "runCount": 45
+      "runCount": 46
     },
     {
       "name": "github.copilot.chat.searchSubagent.toolCallLimit",
       "firstSeen": "2026-02-01",
-      "runCount": 45
+      "runCount": 46
     },
     {
       "name": "github.copilot.chat.switchAgent.enabled",
       "firstSeen": "2026-02-01",
-      "runCount": 45
+      "runCount": 46
     },
     {
       "name": "github.copilot.chat.askAgent.additionalTools",
       "firstSeen": "2026-02-10",
-      "runCount": 44
+      "runCount": 45
     },
     {
       "name": "github.copilot.chat.askAgent.model",
       "firstSeen": "2026-02-10",
-      "runCount": 44
+      "runCount": 45
     },
     {
       "name": "application.experimental.rendererProfiling",
       "firstSeen": "2026-02-10",
-      "runCount": 42
+      "runCount": 43
     },
     {
       "name": "workbench.commandPalette.experimental.askChatLocation",
       "firstSeen": "2026-02-10",
-      "runCount": 42
+      "runCount": 43
     },
     {
       "name": "workbench.commandPalette.experimental.enableNaturalLanguageSearch",
       "firstSeen": "2026-02-10",
-      "runCount": 42
+      "runCount": 43
     },
     {
       "name": "workbench.commandPalette.experimental.suggestCommands",
       "firstSeen": "2026-02-10",
-      "runCount": 42
+      "runCount": 43
     },
     {
       "name": "workbench.commandPalette.showAskInChat",
       "firstSeen": "2026-02-10",
-      "runCount": 42
+      "runCount": 43
     },
     {
       "name": "workbench.experimental.cloudChanges.autoStore",
       "firstSeen": "2026-02-10",
-      "runCount": 42
+      "runCount": 43
     },
     {
       "name": "workbench.experimental.cloudChanges.partialMatches.enabled",
       "firstSeen": "2026-02-10",
-      "runCount": 42
+      "runCount": 43
     },
     {
       "name": "workbench.secondarySideBar.forceMaximized",
       "firstSeen": "2026-02-10",
-      "runCount": 42
+      "runCount": 43
     },
     {
       "name": "chat.implicitContext.enabled",
       "firstSeen": "2026-03-01",
-      "runCount": 41
+      "runCount": 42
     },
     {
       "name": "extensions.allowOpenInModalEditor",
       "firstSeen": "2026-03-01",
-      "runCount": 41
+      "runCount": 42
     },
     {
       "name": "github.copilot.chat.anthropic.contextEditing.mode",
       "firstSeen": "2026-03-01",
-      "runCount": 41
+      "runCount": 42
     },
     {
       "name": "github.copilot.chat.backgroundCompaction",
       "firstSeen": "2026-03-01",
-      "runCount": 41
+      "runCount": 42
     },
     {
       "name": "github.copilot.chat.exploreAgent.model",
       "firstSeen": "2026-03-01",
-      "runCount": 41
+      "runCount": 42
     },
     {
       "name": "github.copilot.chat.getSearchViewResultsSkill.enabled",
       "firstSeen": "2026-03-01",
-      "runCount": 41
+      "runCount": 42
     },
     {
       "name": "github.copilot.chat.installExtensionSkill.enabled",
       "firstSeen": "2026-03-01",
-      "runCount": 41
+      "runCount": 42
     },
     {
       "name": "github.copilot.chat.projectSetupInfoSkill.enabled",
       "firstSeen": "2026-03-01",
-      "runCount": 41
+      "runCount": 42
     },
     {
       "name": "github.copilot.chat.responsesApiContextManagement.enabled",
       "firstSeen": "2026-03-01",
-      "runCount": 41
+      "runCount": 42
     },
     {
       "name": "github.copilot.chat.updated53CodexPrompt.enabled",
       "firstSeen": "2026-03-01",
-      "runCount": 41
+      "runCount": 42
     },
     {
       "name": "chat.experimentalSessionsWindowOverride",
       "firstSeen": "2026-03-09",
-      "runCount": 40
+      "runCount": 41
     },
     {
       "name": "github.copilot.chat.anthropic.toolSearchTool.mode",
       "firstSeen": "2026-03-09",
-      "runCount": 40
+      "runCount": 41
     },
     {
       "name": "github.copilot.nextEditSuggestions.eagerness",
       "firstSeen": "2026-03-09",
-      "runCount": 40
+      "runCount": 41
     },
     {
       "name": "github.copilot.chat.agentDebugLog.enabled",
       "firstSeen": "2026-03-16",
-      "runCount": 39
+      "runCount": 40
     },
     {
       "name": "github.copilot.chat.agentDebugLog.fileLogging.enabled",
       "firstSeen": "2026-03-16",
-      "runCount": 39
+      "runCount": 40
     },
     {
       "name": "github.copilot.chat.agentDebugLog.fileLogging.flushIntervalMs",
       "firstSeen": "2026-03-16",
-      "runCount": 39
+      "runCount": 40
     },
     {
       "name": "github.copilot.chat.tools.viewImage.enabled",
       "firstSeen": "2026-03-16",
-      "runCount": 39
+      "runCount": 40
     },
     {
       "name": "imageCarousel.explorerContextMenu.enabled",
       "firstSeen": "2026-03-16",
-      "runCount": 39
+      "runCount": 40
     },
     {
       "name": "github.copilot.chat.anthropic.promptCaching.extendedTtl",
       "firstSeen": "2026-03-23",
-      "runCount": 31
+      "runCount": 32
     },
     {
       "name": "github.copilot.chat.conversationTranscriptLookup.enabled",
       "firstSeen": "2026-03-23",
-      "runCount": 38
+      "runCount": 39
     },
     {
       "name": "github.copilot.chat.debug.promptOverrideFile",
       "firstSeen": "2026-03-23",
-      "runCount": 38
+      "runCount": 39
     },
     {
       "name": "github.copilot.chat.executionSubagent.enabled",
       "firstSeen": "2026-03-23",
-      "runCount": 38
+      "runCount": 39
     },
     {
       "name": "github.copilot.chat.executionSubagent.model",
       "firstSeen": "2026-03-23",
-      "runCount": 38
+      "runCount": 39
     },
     {
       "name": "github.copilot.chat.executionSubagent.toolCallLimit",
       "firstSeen": "2026-03-23",
-      "runCount": 38
+      "runCount": 39
     },
     {
       "name": "github.copilot.chat.gpt54ConcisePrompt.enabled",
       "firstSeen": "2026-03-30",
-      "runCount": 37
+      "runCount": 38
     },
     {
       "name": "github.copilot.chat.gpt54LargePrompt.enabled",
       "firstSeen": "2026-03-30",
-      "runCount": 37
+      "runCount": 38
     },
     {
       "name": "github.copilot.chat.responsesApi.promptCacheKey.enabled",
       "firstSeen": "2026-03-30",
-      "runCount": 37
+      "runCount": 38
     },
     {
       "name": "github.copilot.chat.workspace.maxDiffSizeBeforeUsingExternalIngest",
       "firstSeen": "2026-03-30",
-      "runCount": 37
+      "runCount": 38
     },
     {
       "name": "chat.sshRemoteAgentHostCommand",
       "firstSeen": "2026-04-06",
-      "runCount": 36
+      "runCount": 37
     },
     {
       "name": "github.copilot.chat.agentDebugLog.fileLogging.maxRetainedSessionLogs",
       "firstSeen": "2026-04-06",
-      "runCount": 36
+      "runCount": 37
     },
     {
       "name": "github.copilot.chat.agentDebugLog.fileLogging.maxSessionLogSizeMB",
       "firstSeen": "2026-04-06",
-      "runCount": 36
+      "runCount": 37
     },
     {
       "name": "github.copilot.chat.agentHistorySummarizationInline",
       "firstSeen": "2026-04-06",
-      "runCount": 36
+      "runCount": 37
     },
     {
       "name": "github.copilot.chat.edits.batchReplaceStringDescriptions",
       "firstSeen": "2026-04-06",
-      "runCount": 36
+      "runCount": 37
     },
     {
       "name": "github.copilot.chat.githubMcpServer.channel",
       "firstSeen": "2026-04-06",
-      "runCount": 36
+      "runCount": 37
     },
     {
       "name": "github.copilot.chat.exploreAgent.enabled",
       "firstSeen": "2026-04-13",
-      "runCount": 35
+      "runCount": 36
     },
     {
       "name": "telemetry.performance.inputLatencySamplingProbability",
       "firstSeen": "2026-04-13",
-      "runCount": 35
+      "runCount": 36
     },
     {
       "name": "workbench.welcomePage.experimentalOnboarding",
       "firstSeen": "2026-04-13",
-      "runCount": 35
+      "runCount": 36
     },
     {
       "name": "github.copilot.chat.searchSubagent.thoroughnessEnabled",
       "firstSeen": "2026-04-20",
-      "runCount": 34
+      "runCount": 35
     },
     {
       "name": "chat.agentHost.forwardSSHAgent",
       "firstSeen": "2026-04-27",
-      "runCount": 33
+      "runCount": 34
     },
     {
       "name": "github.copilot.chat.executionSubagent.useAgenticProxy",
       "firstSeen": "2026-04-27",
-      "runCount": 33
+      "runCount": 34
     },
     {
       "name": "github.copilot.chat.inlineChat.enableThinking",
       "firstSeen": "2026-04-27",
-      "runCount": 33
+      "runCount": 34
     },
     {
       "name": "github.copilot.chat.skillTool.enabled",
       "firstSeen": "2026-04-27",
-      "runCount": 33
+      "runCount": 34
     },
     {
       "name": "github.copilot.chat.agent.backgroundTodoAgent.enabled",
       "firstSeen": "2026-05-04",
-      "runCount": 32
+      "runCount": 33
     },
     {
       "name": "github.copilot.chat.inlineEdits.xtabProvider.modelConfiguration",
       "firstSeen": "2026-05-04",
-      "runCount": 32
+      "runCount": 33
     },
     {
       "name": "github.copilot.chat.getChangedFilesTool.enabled",
       "firstSeen": "2026-05-11",
-      "runCount": 31
+      "runCount": 32
     },
     {
       "name": "github.copilot.chat.gpt55GetChangedFilesTool.enabled",
       "firstSeen": "2026-05-11",
-      "runCount": 31
+      "runCount": 32
     },
     {
       "name": "github.copilot.chat.gpt55ReadFileTool.enabled",
       "firstSeen": "2026-05-11",
-      "runCount": 31
+      "runCount": 32
     },
     {
       "name": "github.copilot.chat.anthropic.promptCaching.extendedTtlMessages",
       "firstSeen": "2026-05-18",
-      "runCount": 30
+      "runCount": 31
     },
     {
       "name": "search.experimental.useIgnoreFilesInFindFiles",
       "firstSeen": "2026-05-18",
-      "runCount": 30
+      "runCount": 31
     },
     {
       "name": "github.copilot.chat.agent.longToolCallCachePreservation.enabled",
       "firstSeen": "2026-06-01",
-      "runCount": 28
+      "runCount": 29
     },
     {
       "name": "github.copilot.chat.agent.longToolCallCachePreservation.maxProbes",
       "firstSeen": "2026-06-01",
-      "runCount": 28
+      "runCount": 29
     },
     {
       "name": "github.copilot.chat.gemini3GetChangedFilesTool.enabled",
       "firstSeen": "2026-06-01",
-      "runCount": 28
+      "runCount": 29
     },
     {
       "name": "workbench.browser.experimentalUserTools.enabled",
       "firstSeen": "2026-06-01",
-      "runCount": 28
+      "runCount": 29
     },
     {
       "name": "github.copilot.chat.gemini35FlashReducedToolUsePrompt.enabled",
       "firstSeen": "2026-06-15",
-      "runCount": 26
+      "runCount": 27
     },
     {
       "name": "chat.editor.localAgent.enabled",
       "firstSeen": "2026-06-22",
-      "runCount": 25
+      "runCount": 26
     },
     {
       "name": "github.copilot.chat.tools.grepSearch.outputFormat",
       "firstSeen": "2026-06-22",
-      "runCount": 25
+      "runCount": 26
     },
     {
       "name": "chat.implicitContext.includeActiveEditor",
       "firstSeen": "2026-07-06",
-      "runCount": 23
+      "runCount": 24
     },
     {
       "name": "github.copilot.chat.responsesApi.promptCacheBreakpoint.enabled",
       "firstSeen": "2026-07-06",
-      "runCount": 23
+      "runCount": 24
     },
     {
       "name": "github.copilot.chat.tools.grepSearch.defaultMaxResults",
       "firstSeen": "2026-07-06",
-      "runCount": 23
+      "runCount": 24
     },
     {
       "name": "github.copilot.chat.tools.grepSearch.maxResultsCap",
       "firstSeen": "2026-07-06",
-      "runCount": 23
+      "runCount": 24
     },
     {
       "name": "breadcrumbs.showEditorType",
       "firstSeen": "2026-07-13",
-      "runCount": 22
+      "runCount": 23
     },
     {
       "name": "editor.inlineSuggest.edits.longDistanceHintContextLineCount",
       "firstSeen": "2026-07-13",
-      "runCount": 22
+      "runCount": 23
     },
     {
       "name": "github.copilot.chat.claudeSonnet5Prompt.enabled",
       "firstSeen": "2026-07-13",
-      "runCount": 20
+      "runCount": 21
     },
     {
       "name": "agents.voice.enabled",
       "firstSeen": "2026-07-20",
-      "runCount": 21
+      "runCount": 22
     },
     {
       "name": "dictation.enabled",
       "firstSeen": "2026-07-27",
-      "runCount": 20
+      "runCount": 21
     },
     {
       "name": "dictation.experimental.llmCleanup",
       "firstSeen": "2026-07-27",
-      "runCount": 20
+      "runCount": 21
     },
     {
       "name": "dictation.model",
       "firstSeen": "2026-07-27",
-      "runCount": 20
+      "runCount": 21
     },
     {
       "name": "github.copilot.chat.claudeOpus5Prompt.enabled",
       "firstSeen": "2026-07-27",
-      "runCount": 20
+      "runCount": 21
     },
     {
       "name": "github.copilot.chat.gpt56Verbosity.enabled",
       "firstSeen": "2026-07-27",
-      "runCount": 20
+      "runCount": 21
     },
     {
       "name": "markdown.experimental.richLinks.enabled",
       "firstSeen": "2026-08-17",
-      "runCount": 17
+      "runCount": 18
     },
     {
       "name": "dictation.experimental.llmCleanupModel",
       "firstSeen": "2026-08-24",
-      "runCount": 16
+      "runCount": 17
     },
     {
       "name": "github.copilot.chat.languageContext.typescript7.enabled",
       "firstSeen": "2026-08-24",
-      "runCount": 16
+      "runCount": 17
     },
     {
       "name": "chat.wslRemoteAgentHostCommand",
       "firstSeen": "2026-08-31",
-      "runCount": 15
+      "runCount": 16
     },
     {
       "name": "github.copilot.chat.geminiFlashPromptAdditions.enabled",
       "firstSeen": "2026-08-31",
-      "runCount": 15
+      "runCount": 16
     },
     {
       "name": "github.copilot.chat.searchSubagent.subagentSemanticSearchEnabled",
       "firstSeen": "2026-09-07",
-      "runCount": 14
+      "runCount": 15
     },
     {
       "name": "git.worktreeSymlinkFolders",
       "firstSeen": "2026-09-28",
-      "runCount": 11
+      "runCount": 12
     },
     {
       "name": "github.copilot.chat.executionSubagent.turnWisePrompting",
       "firstSeen": "2026-09-28",
-      "runCount": 11
+      "runCount": 12
     },
     {
       "name": "github.copilot.chat.tools.readFile.allowLineAdjustments",
       "firstSeen": "2026-09-28",
-      "runCount": 11
+      "runCount": 12
     },
     {
       "name": "diffEditor.experimental.verifyDiffSampleRate",
       "firstSeen": "2026-11-02",
-      "runCount": 6
+      "runCount": 7
     },
     {
       "name": "github.copilot.chat.recordVideoSkill.enabled",
       "firstSeen": "2026-11-02",
-      "runCount": 6
+      "runCount": 7
     },
     {
       "name": "update.restartWhenIdle",
       "firstSeen": "2026-11-09",
-      "runCount": 5
+      "runCount": 6
     },
     {
       "name": "scm.structuralDiff.enabled",
       "firstSeen": "2026-11-16",
-      "runCount": 4
+      "runCount": 5
     },
     {
       "name": "workbench.editor.experimental.emptyEditorHintActions",
       "firstSeen": "2026-11-16",
-      "runCount": 4
+      "runCount": 5
     },
     {
       "name": "markdown.editor.initialMode",
       "firstSeen": "2026-11-23",
-      "runCount": 3
+      "runCount": 4
     },
     {
       "name": "sessions.keepAwakeWhileWorking",
       "firstSeen": "2026-11-23",
-      "runCount": 3
+      "runCount": 4
     },
     {
       "name": "update.enableEarlyStaging",
       "firstSeen": "2026-11-23",
-      "runCount": 3
+      "runCount": 4
     },
     {
       "name": "workbench.editor.experimental.emptyEditorHintOpenInMarkdownEditor",
       "firstSeen": "2026-11-23",
-      "runCount": 3
+      "runCount": 4
     },
     {
       "name": "editor.experimental.editorViewGlyphCache",
       "firstSeen": "2026-11-30",
-      "runCount": 2
+      "runCount": 3
     },
     {
       "name": "editor.experimental.editorViewIncrementalRendering",
       "firstSeen": "2026-11-30",
-      "runCount": 2
+      "runCount": 3
     },
     {
       "name": "editor.experimental.editorViewOverscan",
       "firstSeen": "2026-11-30",
+      "runCount": 3
+    },
+    {
+      "name": "chat.customizations.location",
+      "firstSeen": "2026-12-07",
+      "runCount": 2
+    },
+    {
+      "name": "editor.dirtyDiff.useDiffPackage",
+      "firstSeen": "2026-12-07",
+      "runCount": 2
+    },
+    {
+      "name": "editor.minimalEdits.useDiffPackage",
+      "firstSeen": "2026-12-07",
+      "runCount": 2
+    },
+    {
+      "name": "editor.textMateWebAssembly",
+      "firstSeen": "2026-12-07",
+      "runCount": 2
+    },
+    {
+      "name": "markdown-mermaid.interactiveEditing.enabled",
+      "firstSeen": "2026-12-07",
       "runCount": 2
     }
   ],
@@ -1191,7 +1206,7 @@
     {
       "name": "chat.agent.thinking.collapsedTools",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Justin Chen",
@@ -1207,7 +1222,7 @@
     {
       "name": "chat.allowAnonymousAccess",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "vs-code-engineering[bot]",
@@ -1223,7 +1238,7 @@
     {
       "name": "chat.extensionUnification.enabled",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "vs-code-engineering[bot]",
@@ -1239,7 +1254,7 @@
     {
       "name": "editor.experimental.asyncTokenization",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Henning Dieterichs",
@@ -1255,7 +1270,7 @@
     {
       "name": "editor.experimental.asyncTokenizationVerification",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Henning Dieterichs",
@@ -1271,7 +1286,7 @@
     {
       "name": "editor.experimental.preferTreeSitter.css",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Alex Ross",
@@ -1287,7 +1302,7 @@
     {
       "name": "editor.experimental.preferTreeSitter.ini",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Alex Ross",
@@ -1303,7 +1318,7 @@
     {
       "name": "editor.experimental.preferTreeSitter.regex",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Alex Ross",
@@ -1319,7 +1334,7 @@
     {
       "name": "editor.experimental.preferTreeSitter.typescript",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Alex Ross",
@@ -1335,7 +1350,7 @@
     {
       "name": "editor.experimental.treeSitterTelemetry",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Alex Ross",
@@ -1351,7 +1366,7 @@
     {
       "name": "editor.inlineSuggest.edits.showLongDistanceHint",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Henning Dieterichs",
@@ -1368,7 +1383,7 @@
     {
       "name": "editor.inlineSuggest.experimental.emptyResponseInformation",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "BeniBenj",
@@ -1384,7 +1399,7 @@
     {
       "name": "editor.inlineSuggest.experimental.showOnSuggestConflict",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Henning Dieterichs",
@@ -1400,7 +1415,7 @@
     {
       "name": "editor.inlineSuggest.experimental.suppressInlineSuggestions",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Benjamin Christopher Simmonds",
@@ -1416,7 +1431,7 @@
     {
       "name": "editor.inlineSuggest.triggerCommandOnProviderChange",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Henning Dieterichs",
@@ -1432,7 +1447,7 @@
     {
       "name": "git.optimisticUpdate",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Ladislau Szomoru",
@@ -1448,7 +1463,7 @@
     {
       "name": "github.copilot.chat.agent.temperature",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -1465,7 +1480,7 @@
     {
       "name": "github.copilot.chat.agentHistorySummarizationMode",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -1482,7 +1497,7 @@
     {
       "name": "github.copilot.chat.alternateGeminiModelFPrompt.enabled",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -1499,7 +1514,7 @@
     {
       "name": "github.copilot.chat.alternateGptPrompt.enabled",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -1515,7 +1530,7 @@
     {
       "name": "github.copilot.chat.anthropic.tools.websearch.allowedDomains",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -1531,7 +1546,7 @@
     {
       "name": "github.copilot.chat.anthropic.tools.websearch.blockedDomains",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -1547,7 +1562,7 @@
     {
       "name": "github.copilot.chat.anthropic.tools.websearch.enabled",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -1564,7 +1579,7 @@
     {
       "name": "github.copilot.chat.anthropic.tools.websearch.maxUses",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -1580,7 +1595,7 @@
     {
       "name": "github.copilot.chat.anthropic.tools.websearch.userLocation",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -1596,7 +1611,7 @@
     {
       "name": "github.copilot.chat.cli.mcp.enabled",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Sandeep Somavarapu",
@@ -1613,7 +1628,7 @@
     {
       "name": "github.copilot.chat.codeGeneration.instructions",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -1629,7 +1644,7 @@
     {
       "name": "github.copilot.chat.codesearch.agent.enabled",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -1646,7 +1661,7 @@
     {
       "name": "github.copilot.chat.codesearch.enabled",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -1662,7 +1677,7 @@
     {
       "name": "github.copilot.chat.commitMessageGeneration.instructions",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -1678,7 +1693,7 @@
     {
       "name": "github.copilot.chat.completionsFetcher",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -1695,7 +1710,7 @@
     {
       "name": "github.copilot.chat.copilotDebugCommand.enabled",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -1711,7 +1726,7 @@
     {
       "name": "github.copilot.chat.debug.requestLogger.maxEntries",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -1728,7 +1743,7 @@
     {
       "name": "github.copilot.chat.debugTerminalCommandPatterns",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -1745,7 +1760,7 @@
     {
       "name": "github.copilot.chat.editRecording.enabled",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -1762,7 +1777,7 @@
     {
       "name": "github.copilot.chat.edits.gemini3MultiReplaceString",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -1780,7 +1795,7 @@
     {
       "name": "github.copilot.chat.enableUserPreferences",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -1797,7 +1812,7 @@
     {
       "name": "github.copilot.chat.feedback.onChange",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -1814,7 +1829,7 @@
     {
       "name": "github.copilot.chat.githubMcpServer.enabled",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -1830,7 +1845,7 @@
     {
       "name": "github.copilot.chat.githubMcpServer.lockdown",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -1846,7 +1861,7 @@
     {
       "name": "github.copilot.chat.githubMcpServer.readonly",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -1862,7 +1877,7 @@
     {
       "name": "github.copilot.chat.githubMcpServer.toolsets",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -1878,7 +1893,7 @@
     {
       "name": "github.copilot.chat.gpt5AlternativePatch",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -1896,7 +1911,7 @@
     {
       "name": "github.copilot.chat.imageUpload.enabled",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Justin Chen",
@@ -1913,7 +1928,7 @@
     {
       "name": "github.copilot.chat.inlineChat.selectionRatioThreshold",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Johannes Rieken",
@@ -1931,7 +1946,7 @@
     {
       "name": "github.copilot.chat.inlineEdits.diagnosticsContextProvider.enabled",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -1949,7 +1964,7 @@
     {
       "name": "github.copilot.chat.inlineEdits.nextCursorPrediction.currentFileMaxTokens",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -1967,7 +1982,7 @@
     {
       "name": "github.copilot.chat.inlineEdits.nextCursorPrediction.displayLine",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Sandeep Somavarapu",
@@ -1985,7 +2000,7 @@
     {
       "name": "github.copilot.chat.inlineEdits.renameSymbolSuggestions",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -2003,7 +2018,7 @@
     {
       "name": "github.copilot.chat.inlineEdits.triggerOnEditorChangeAfterSeconds",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -2021,7 +2036,7 @@
     {
       "name": "github.copilot.chat.instantApply.shortContextLimit",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -2039,7 +2054,7 @@
     {
       "name": "github.copilot.chat.instantApply.shortContextModelName",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -2057,7 +2072,7 @@
     {
       "name": "github.copilot.chat.languageContext.fix.typescript.enabled",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -2074,7 +2089,7 @@
     {
       "name": "github.copilot.chat.languageContext.inline.typescript.enabled",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -2091,7 +2106,7 @@
     {
       "name": "github.copilot.chat.languageContext.typescript.cacheTimeout",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -2108,7 +2123,7 @@
     {
       "name": "github.copilot.chat.languageContext.typescript.enabled",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -2125,7 +2140,7 @@
     {
       "name": "github.copilot.chat.languageContext.typescript.includeDocumentation",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -2142,7 +2157,7 @@
     {
       "name": "github.copilot.chat.languageContext.typescript.items",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Dirk Bäumer",
@@ -2159,7 +2174,7 @@
     {
       "name": "github.copilot.chat.localWorkspaceRecording.enabled",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -2176,7 +2191,7 @@
     {
       "name": "github.copilot.chat.nesFetcher",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -2193,7 +2208,7 @@
     {
       "name": "github.copilot.chat.newWorkspace.useContext7",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Bhavya U",
@@ -2209,7 +2224,7 @@
     {
       "name": "github.copilot.chat.newWorkspaceCreation.enabled",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "kieferrm",
@@ -2225,7 +2240,7 @@
     {
       "name": "github.copilot.chat.notebook.alternativeFormat",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -2243,7 +2258,7 @@
     {
       "name": "github.copilot.chat.notebook.alternativeNESFormat.enabled",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -2261,7 +2276,7 @@
     {
       "name": "github.copilot.chat.notebook.enhancedNextEditSuggestions.enabled",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -2278,7 +2293,7 @@
     {
       "name": "github.copilot.chat.notebook.followCellExecution.enabled",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -2294,7 +2309,7 @@
     {
       "name": "github.copilot.chat.notebook.summaryExperimentEnabled",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -2311,7 +2326,7 @@
     {
       "name": "github.copilot.chat.notebook.variableFilteringEnabled",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -2328,7 +2343,7 @@
     {
       "name": "github.copilot.chat.omitBaseAgentInstructions",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -2345,7 +2360,7 @@
     {
       "name": "github.copilot.chat.projectLabels.chat",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -2363,7 +2378,7 @@
     {
       "name": "github.copilot.chat.projectLabels.expanded",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -2381,7 +2396,7 @@
     {
       "name": "github.copilot.chat.projectLabels.inline",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -2399,7 +2414,7 @@
     {
       "name": "github.copilot.chat.promptFileContextProvider.enabled",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -2417,7 +2432,7 @@
     {
       "name": "github.copilot.chat.pullRequestDescriptionGeneration.instructions",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -2433,7 +2448,7 @@
     {
       "name": "github.copilot.chat.responsesApiReasoningSummary",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Rob Lourens",
@@ -2450,7 +2465,7 @@
     {
       "name": "github.copilot.chat.review.intent",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -2467,7 +2482,7 @@
     {
       "name": "github.copilot.chat.setupTests.enabled",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -2483,7 +2498,7 @@
     {
       "name": "github.copilot.chat.summarizeAgentConversationHistory.enabled",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -2499,7 +2514,7 @@
     {
       "name": "github.copilot.chat.summarizeAgentConversationHistoryThreshold",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -2516,7 +2531,7 @@
     {
       "name": "github.copilot.chat.testGeneration.instructions",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -2532,7 +2547,7 @@
     {
       "name": "github.copilot.chat.tools.defaultToolsGrouped",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -2550,7 +2565,7 @@
     {
       "name": "github.copilot.chat.useResponsesApiTruncation",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -2567,7 +2582,7 @@
     {
       "name": "github.copilot.chat.virtualTools.threshold",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -2583,7 +2598,7 @@
     {
       "name": "github.copilot.chat.workspace.enableCodeSearch",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -2601,7 +2616,7 @@
     {
       "name": "github.copilot.chat.workspace.maxLocalIndexSize",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -2619,7 +2634,7 @@
     {
       "name": "github.copilot.chat.workspace.preferredEmbeddingsModel",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -2637,7 +2652,7 @@
     {
       "name": "github.copilot.chat.workspace.prototypeAdoCodeSearchEndpointOverride",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Sandeep Somavarapu",
@@ -2654,7 +2669,7 @@
     {
       "name": "github.copilot.nextEditSuggestions.preferredModel",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -2672,7 +2687,7 @@
     {
       "name": "http.experimental.networkInterfaceCheckInterval",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Christof Marti",
@@ -2688,7 +2703,7 @@
     {
       "name": "http.experimental.systemCertificatesV2",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Christof Marti",
@@ -2704,7 +2719,7 @@
     {
       "name": "http.systemCertificatesNode",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Christof Marti",
@@ -2720,7 +2735,7 @@
     {
       "name": "ipynb.experimental.serialization",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Don Jayamanne",
@@ -2736,7 +2751,7 @@
     {
       "name": "scm.repositories.explorer",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Ladislau Szomoru",
@@ -2752,7 +2767,7 @@
     {
       "name": "search.searchView.keywordSuggestions",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Osvaldo Ortega",
@@ -2768,7 +2783,7 @@
     {
       "name": "search.searchView.semanticSearchBehavior",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Osvaldo Ortega",
@@ -2784,7 +2799,7 @@
     {
       "name": "workbench.experimental.share.enabled",
       "addedDate": "2026-01-08",
-      "ageInDays": 333,
+      "ageInDays": 341,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Joyce Er",
@@ -2800,7 +2815,7 @@
     {
       "name": "github.copilot.chat.agent.omitFileAttachmentContents",
       "addedDate": "2026-01-18",
-      "ageInDays": 323,
+      "ageInDays": 331,
       "flaggedDate": "2026-03-23",
       "owner": {
         "name": "Matt Bierner",
@@ -2817,7 +2832,7 @@
     {
       "name": "github.copilot.chat.anthropic.toolSearchTool.enabled",
       "addedDate": "2026-01-15",
-      "ageInDays": 326,
+      "ageInDays": 334,
       "flaggedDate": "2026-03-23",
       "owner": {
         "name": "Bhavya U",
@@ -2833,7 +2848,7 @@
     {
       "name": "github.copilot.chat.inlineEdits.chatSessionContextProvider.enabled",
       "addedDate": "2026-01-22",
-      "ageInDays": 319,
+      "ageInDays": 327,
       "flaggedDate": "2026-03-30",
       "owner": {
         "name": "Matt Bierner",
@@ -2851,7 +2866,7 @@
     {
       "name": "github.copilot.chat.searchSubagent.enabled",
       "addedDate": "2026-01-14",
-      "ageInDays": 327,
+      "ageInDays": 335,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Matt Bierner",
@@ -2869,7 +2884,7 @@
     {
       "name": "chat.editing.explainChanges.enabled",
       "addedDate": "2026-01-22",
-      "ageInDays": 319,
+      "ageInDays": 327,
       "flaggedDate": "2026-03-30",
       "owner": {
         "name": "vs-code-engineering[bot]",
@@ -2885,7 +2900,7 @@
     {
       "name": "git.worktreeIncludeFiles",
       "addedDate": "2026-01-09",
-      "ageInDays": 332,
+      "ageInDays": 340,
       "flaggedDate": "2026-03-16",
       "owner": {
         "name": "Ladislau Szomoru",
@@ -2901,7 +2916,7 @@
     {
       "name": "github.copilot.chat.agent.largeToolResultsToDisk.enabled",
       "addedDate": "2026-01-23",
-      "ageInDays": 318,
+      "ageInDays": 326,
       "flaggedDate": "2026-03-30",
       "owner": {
         "name": "Matt Bierner",
@@ -2919,7 +2934,7 @@
     {
       "name": "github.copilot.chat.agent.largeToolResultsToDisk.thresholdBytes",
       "addedDate": "2026-01-23",
-      "ageInDays": 318,
+      "ageInDays": 326,
       "flaggedDate": "2026-03-30",
       "owner": {
         "name": "Matt Bierner",
@@ -2937,7 +2952,7 @@
     {
       "name": "github.copilot.chat.copilotMemory.enabled",
       "addedDate": "2026-01-28",
-      "ageInDays": 313,
+      "ageInDays": 321,
       "flaggedDate": "2026-03-30",
       "owner": {
         "name": "Bhavya U",
@@ -2953,7 +2968,7 @@
     {
       "name": "github.copilot.chat.implementAgent.model",
       "addedDate": "2026-01-25",
-      "ageInDays": 316,
+      "ageInDays": 324,
       "flaggedDate": "2026-03-30",
       "owner": {
         "name": "Matt Bierner",
@@ -2969,7 +2984,7 @@
     {
       "name": "github.copilot.chat.planAgent.additionalTools",
       "addedDate": "2026-01-22",
-      "ageInDays": 319,
+      "ageInDays": 327,
       "flaggedDate": "2026-03-30",
       "owner": {
         "name": "Matt Bierner",
@@ -2985,7 +3000,7 @@
     {
       "name": "github.copilot.chat.searchSubagent.model",
       "addedDate": "2026-01-29",
-      "ageInDays": 312,
+      "ageInDays": 320,
       "flaggedDate": "2026-04-06",
       "owner": {
         "name": "Matt Bierner",
@@ -3003,7 +3018,7 @@
     {
       "name": "github.copilot.chat.searchSubagent.toolCallLimit",
       "addedDate": "2026-01-29",
-      "ageInDays": 312,
+      "ageInDays": 320,
       "flaggedDate": "2026-04-06",
       "owner": {
         "name": "Matt Bierner",
@@ -3021,7 +3036,7 @@
     {
       "name": "github.copilot.chat.switchAgent.enabled",
       "addedDate": "2026-01-29",
-      "ageInDays": 312,
+      "ageInDays": 320,
       "flaggedDate": "2026-04-06",
       "owner": {
         "name": "Matt Bierner",
@@ -3038,7 +3053,7 @@
     {
       "name": "github.copilot.chat.askAgent.additionalTools",
       "addedDate": "2026-02-10",
-      "ageInDays": 300,
+      "ageInDays": 308,
       "flaggedDate": "2026-04-13",
       "owner": {
         "name": "Matt Bierner",
@@ -3054,7 +3069,7 @@
     {
       "name": "github.copilot.chat.askAgent.model",
       "addedDate": "2026-02-10",
-      "ageInDays": 300,
+      "ageInDays": 308,
       "flaggedDate": "2026-04-13",
       "owner": {
         "name": "Matt Bierner",
@@ -3070,7 +3085,7 @@
     {
       "name": "application.experimental.rendererProfiling",
       "addedDate": "2025-06-09",
-      "ageInDays": 546,
+      "ageInDays": 554,
       "flaggedDate": "2026-02-10",
       "owner": {
         "name": "Johannes Rieken",
@@ -3086,7 +3101,7 @@
     {
       "name": "workbench.commandPalette.experimental.askChatLocation",
       "addedDate": "2023-09-08",
-      "ageInDays": 1186,
+      "ageInDays": 1194,
       "flaggedDate": "2026-02-10",
       "owner": {
         "name": "Tyler James Leonhardt",
@@ -3102,7 +3117,7 @@
     {
       "name": "workbench.commandPalette.experimental.enableNaturalLanguageSearch",
       "addedDate": "2023-08-25",
-      "ageInDays": 1200,
+      "ageInDays": 1208,
       "flaggedDate": "2026-02-10",
       "owner": {
         "name": "Tyler James Leonhardt",
@@ -3118,7 +3133,7 @@
     {
       "name": "workbench.commandPalette.experimental.suggestCommands",
       "addedDate": "2023-01-17",
-      "ageInDays": 1420,
+      "ageInDays": 1428,
       "flaggedDate": "2026-02-10",
       "owner": {
         "name": "Tyler James Leonhardt",
@@ -3134,7 +3149,7 @@
     {
       "name": "workbench.commandPalette.showAskInChat",
       "addedDate": "2025-10-10",
-      "ageInDays": 423,
+      "ageInDays": 431,
       "flaggedDate": "2026-02-10",
       "owner": {
         "name": "Dmitriy Vasyura",
@@ -3150,7 +3165,7 @@
     {
       "name": "workbench.experimental.cloudChanges.autoStore",
       "addedDate": "2022-11-29",
-      "ageInDays": 1469,
+      "ageInDays": 1477,
       "flaggedDate": "2026-02-10",
       "owner": {
         "name": "Joyce Er",
@@ -3164,7 +3179,7 @@
     {
       "name": "workbench.experimental.cloudChanges.partialMatches.enabled",
       "addedDate": "2022-11-29",
-      "ageInDays": 1469,
+      "ageInDays": 1477,
       "flaggedDate": "2026-02-10",
       "owner": {
         "name": "Joyce Er",
@@ -3178,7 +3193,7 @@
     {
       "name": "workbench.secondarySideBar.forceMaximized",
       "addedDate": "2026-01-25",
-      "ageInDays": 316,
+      "ageInDays": 324,
       "flaggedDate": "2026-03-30",
       "owner": {
         "name": "Benjamin Pasero",
@@ -3194,7 +3209,7 @@
     {
       "name": "chat.implicitContext.enabled",
       "addedDate": "2025-02-24",
-      "ageInDays": 651,
+      "ageInDays": 659,
       "flaggedDate": "2026-03-01",
       "owner": {
         "name": "vs-code-engineering[bot]",
@@ -3210,7 +3225,7 @@
     {
       "name": "extensions.allowOpenInModalEditor",
       "addedDate": "2026-02-16",
-      "ageInDays": 294,
+      "ageInDays": 302,
       "flaggedDate": "2026-04-20",
       "owner": {
         "name": "Benjamin Pasero",
@@ -3226,7 +3241,7 @@
     {
       "name": "github.copilot.chat.anthropic.contextEditing.mode",
       "addedDate": "2026-02-17",
-      "ageInDays": 293,
+      "ageInDays": 301,
       "flaggedDate": "2026-04-20",
       "owner": {
         "name": "Matt Bierner",
@@ -3243,7 +3258,7 @@
     {
       "name": "github.copilot.chat.backgroundCompaction",
       "addedDate": "2026-02-11",
-      "ageInDays": 299,
+      "ageInDays": 307,
       "flaggedDate": "2026-04-13",
       "owner": {
         "name": "Bhavya U",
@@ -3260,7 +3275,7 @@
     {
       "name": "github.copilot.chat.exploreAgent.model",
       "addedDate": "2026-02-12",
-      "ageInDays": 298,
+      "ageInDays": 306,
       "flaggedDate": "2026-04-20",
       "owner": {
         "name": "Matt Bierner",
@@ -3276,7 +3291,7 @@
     {
       "name": "github.copilot.chat.getSearchViewResultsSkill.enabled",
       "addedDate": "2026-02-23",
-      "ageInDays": 287,
+      "ageInDays": 295,
       "flaggedDate": "2026-04-27",
       "owner": {
         "name": "Alex Ross",
@@ -3293,7 +3308,7 @@
     {
       "name": "github.copilot.chat.installExtensionSkill.enabled",
       "addedDate": "2026-02-23",
-      "ageInDays": 287,
+      "ageInDays": 295,
       "flaggedDate": "2026-04-27",
       "owner": {
         "name": "Alex Ross",
@@ -3311,7 +3326,7 @@
     {
       "name": "github.copilot.chat.projectSetupInfoSkill.enabled",
       "addedDate": "2026-02-23",
-      "ageInDays": 287,
+      "ageInDays": 295,
       "flaggedDate": "2026-04-27",
       "owner": {
         "name": "Alex Ross",
@@ -3329,7 +3344,7 @@
     {
       "name": "github.copilot.chat.responsesApiContextManagement.enabled",
       "addedDate": "2026-02-15",
-      "ageInDays": 295,
+      "ageInDays": 303,
       "flaggedDate": "2026-04-20",
       "owner": {
         "name": "Matt Bierner",
@@ -3346,7 +3361,7 @@
     {
       "name": "github.copilot.chat.updated53CodexPrompt.enabled",
       "addedDate": "2026-02-17",
-      "ageInDays": 293,
+      "ageInDays": 301,
       "flaggedDate": "2026-04-20",
       "owner": {
         "name": "Matt Bierner",
@@ -3363,7 +3378,7 @@
     {
       "name": "chat.experimentalSessionsWindowOverride",
       "addedDate": "2026-03-02",
-      "ageInDays": 280,
+      "ageInDays": 288,
       "flaggedDate": "2026-05-04",
       "owner": {
         "name": "vs-code-engineering[bot]",
@@ -3379,7 +3394,7 @@
     {
       "name": "github.copilot.chat.anthropic.toolSearchTool.mode",
       "addedDate": "2026-03-04",
-      "ageInDays": 278,
+      "ageInDays": 286,
       "flaggedDate": "2026-05-04",
       "owner": {
         "name": "Bhavya U",
@@ -3396,7 +3411,7 @@
     {
       "name": "github.copilot.nextEditSuggestions.eagerness",
       "addedDate": "2026-03-02",
-      "ageInDays": 280,
+      "ageInDays": 288,
       "flaggedDate": "2026-05-04",
       "owner": {
         "name": "Matt Bierner",
@@ -3413,7 +3428,7 @@
     {
       "name": "github.copilot.chat.agentDebugLog.enabled",
       "addedDate": "2026-03-13",
-      "ageInDays": 269,
+      "ageInDays": 277,
       "flaggedDate": "2026-05-18",
       "owner": {
         "name": "Paul",
@@ -3430,7 +3445,7 @@
     {
       "name": "github.copilot.chat.agentDebugLog.fileLogging.enabled",
       "addedDate": "2026-03-13",
-      "ageInDays": 269,
+      "ageInDays": 277,
       "flaggedDate": "2026-05-18",
       "owner": {
         "name": "Matt Bierner",
@@ -3448,7 +3463,7 @@
     {
       "name": "github.copilot.chat.agentDebugLog.fileLogging.flushIntervalMs",
       "addedDate": "2026-03-13",
-      "ageInDays": 269,
+      "ageInDays": 277,
       "flaggedDate": "2026-05-18",
       "owner": {
         "name": "Matt Bierner",
@@ -3465,7 +3480,7 @@
     {
       "name": "github.copilot.chat.tools.viewImage.enabled",
       "addedDate": "2026-03-13",
-      "ageInDays": 269,
+      "ageInDays": 277,
       "flaggedDate": "2026-05-18",
       "owner": {
         "name": "Matt Bierner",
@@ -3482,13 +3497,13 @@
     {
       "name": "imageCarousel.explorerContextMenu.enabled",
       "addedDate": "2026-03-13",
-      "ageInDays": 269,
+      "ageInDays": 277,
       "flaggedDate": "2026-05-18",
       "owner": {
-        "name": "Tyler James Leonhardt",
-        "email": "2644648+TylerLeonhardt@users.noreply.github.com",
-        "date": "2026-03-13",
-        "commit": "6cd9d43"
+        "name": "Osvaldo Ortega",
+        "email": "48293249+osortega@users.noreply.github.com",
+        "date": "2026-12-10",
+        "commit": "fa95c3d"
       },
       "area": "imageCarousel.explorerContextMenu",
       "tags": [
@@ -3498,7 +3513,7 @@
     {
       "name": "github.copilot.chat.conversationTranscriptLookup.enabled",
       "addedDate": "2026-03-17",
-      "ageInDays": 265,
+      "ageInDays": 273,
       "flaggedDate": "2026-05-18",
       "owner": {
         "name": "Bhavya U",
@@ -3515,7 +3530,7 @@
     {
       "name": "github.copilot.chat.debug.promptOverrideFile",
       "addedDate": "2026-03-17",
-      "ageInDays": 265,
+      "ageInDays": 273,
       "flaggedDate": "2026-05-18",
       "owner": {
         "name": "Ross Wollman",
@@ -3532,7 +3547,7 @@
     {
       "name": "github.copilot.chat.executionSubagent.enabled",
       "addedDate": "2026-03-19",
-      "ageInDays": 263,
+      "ageInDays": 271,
       "flaggedDate": "2026-05-25",
       "owner": {
         "name": "Matt Bierner",
@@ -3550,7 +3565,7 @@
     {
       "name": "github.copilot.chat.executionSubagent.model",
       "addedDate": "2026-03-19",
-      "ageInDays": 263,
+      "ageInDays": 271,
       "flaggedDate": "2026-05-25",
       "owner": {
         "name": "Matt Bierner",
@@ -3568,7 +3583,7 @@
     {
       "name": "github.copilot.chat.executionSubagent.toolCallLimit",
       "addedDate": "2026-03-19",
-      "ageInDays": 263,
+      "ageInDays": 271,
       "flaggedDate": "2026-05-25",
       "owner": {
         "name": "Matt Bierner",
@@ -3586,7 +3601,7 @@
     {
       "name": "github.copilot.chat.gpt54ConcisePrompt.enabled",
       "addedDate": "2026-03-26",
-      "ageInDays": 256,
+      "ageInDays": 264,
       "flaggedDate": "2026-06-01",
       "owner": {
         "name": "dileepyavan",
@@ -3603,7 +3618,7 @@
     {
       "name": "github.copilot.chat.gpt54LargePrompt.enabled",
       "addedDate": "2026-03-26",
-      "ageInDays": 256,
+      "ageInDays": 264,
       "flaggedDate": "2026-06-01",
       "owner": {
         "name": "dileepyavan",
@@ -3620,7 +3635,7 @@
     {
       "name": "github.copilot.chat.responsesApi.promptCacheKey.enabled",
       "addedDate": "2026-03-24",
-      "ageInDays": 258,
+      "ageInDays": 266,
       "flaggedDate": "2026-05-25",
       "owner": {
         "name": "Matt Bierner",
@@ -3637,7 +3652,7 @@
     {
       "name": "github.copilot.chat.workspace.maxDiffSizeBeforeUsingExternalIngest",
       "addedDate": "2026-03-26",
-      "ageInDays": 256,
+      "ageInDays": 264,
       "flaggedDate": "2026-06-01",
       "owner": {
         "name": "Matt Bierner",
@@ -3655,7 +3670,7 @@
     {
       "name": "chat.sshRemoteAgentHostCommand",
       "addedDate": "2026-03-31",
-      "ageInDays": 251,
+      "ageInDays": 259,
       "flaggedDate": "2026-06-01",
       "owner": {
         "name": "Rob Lourens",
@@ -3672,7 +3687,7 @@
     {
       "name": "github.copilot.chat.agentDebugLog.fileLogging.maxRetainedSessionLogs",
       "addedDate": "2026-03-30",
-      "ageInDays": 252,
+      "ageInDays": 260,
       "flaggedDate": "2026-06-01",
       "owner": {
         "name": "Matt Bierner",
@@ -3690,7 +3705,7 @@
     {
       "name": "github.copilot.chat.agentDebugLog.fileLogging.maxSessionLogSizeMB",
       "addedDate": "2026-03-31",
-      "ageInDays": 251,
+      "ageInDays": 259,
       "flaggedDate": "2026-06-01",
       "owner": {
         "name": "Matt Bierner",
@@ -3708,7 +3723,7 @@
     {
       "name": "github.copilot.chat.agentHistorySummarizationInline",
       "addedDate": "2026-04-03",
-      "ageInDays": 248,
+      "ageInDays": 256,
       "flaggedDate": "2026-06-08",
       "owner": {
         "name": "Bhavya U",
@@ -3726,7 +3741,7 @@
     {
       "name": "github.copilot.chat.edits.batchReplaceStringDescriptions",
       "addedDate": "2026-04-03",
-      "ageInDays": 248,
+      "ageInDays": 256,
       "flaggedDate": "2026-06-08",
       "owner": {
         "name": "Matt Bierner",
@@ -3744,7 +3759,7 @@
     {
       "name": "github.copilot.chat.githubMcpServer.channel",
       "addedDate": "2026-04-02",
-      "ageInDays": 249,
+      "ageInDays": 257,
       "flaggedDate": "2026-06-08",
       "owner": {
         "name": "Matt Bierner",
@@ -3760,7 +3775,7 @@
     {
       "name": "github.copilot.chat.exploreAgent.enabled",
       "addedDate": "2026-04-07",
-      "ageInDays": 244,
+      "ageInDays": 252,
       "flaggedDate": "2026-06-08",
       "owner": {
         "name": "Matt Bierner",
@@ -3777,7 +3792,7 @@
     {
       "name": "telemetry.performance.inputLatencySamplingProbability",
       "addedDate": "2026-04-09",
-      "ageInDays": 242,
+      "ageInDays": 250,
       "flaggedDate": "2026-06-15",
       "owner": {
         "name": "Henning Dieterichs",
@@ -3793,7 +3808,7 @@
     {
       "name": "workbench.welcomePage.experimentalOnboarding",
       "addedDate": "2026-04-10",
-      "ageInDays": 241,
+      "ageInDays": 249,
       "flaggedDate": "2026-06-15",
       "owner": {
         "name": "Elijah King",
@@ -3809,7 +3824,7 @@
     {
       "name": "github.copilot.chat.searchSubagent.thoroughnessEnabled",
       "addedDate": "2026-04-14",
-      "ageInDays": 237,
+      "ageInDays": 245,
       "flaggedDate": "2026-06-15",
       "owner": {
         "name": "Matt Bierner",
@@ -3827,7 +3842,7 @@
     {
       "name": "chat.agentHost.forwardSSHAgent",
       "addedDate": "2026-04-22",
-      "ageInDays": 229,
+      "ageInDays": 237,
       "flaggedDate": "2026-06-22",
       "owner": {
         "name": "Josh Spicer",
@@ -3844,7 +3859,7 @@
     {
       "name": "github.copilot.chat.executionSubagent.useAgenticProxy",
       "addedDate": "2026-04-22",
-      "ageInDays": 229,
+      "ageInDays": 237,
       "flaggedDate": "2026-06-22",
       "owner": {
         "name": "Matt Bierner",
@@ -3862,7 +3877,7 @@
     {
       "name": "github.copilot.chat.inlineChat.enableThinking",
       "addedDate": "2026-04-20",
-      "ageInDays": 231,
+      "ageInDays": 239,
       "flaggedDate": "2026-06-22",
       "owner": {
         "name": "Matt Bierner",
@@ -3880,7 +3895,7 @@
     {
       "name": "github.copilot.chat.skillTool.enabled",
       "addedDate": "2026-04-24",
-      "ageInDays": 227,
+      "ageInDays": 235,
       "flaggedDate": "2026-06-29",
       "owner": {
         "name": "Matt Bierner",
@@ -3897,7 +3912,7 @@
     {
       "name": "github.copilot.chat.agent.backgroundTodoAgent.enabled",
       "addedDate": "2026-05-02",
-      "ageInDays": 219,
+      "ageInDays": 227,
       "flaggedDate": "2026-07-06",
       "owner": {
         "name": "Matt Bierner",
@@ -3915,7 +3930,7 @@
     {
       "name": "github.copilot.chat.inlineEdits.xtabProvider.modelConfiguration",
       "addedDate": "2026-04-30",
-      "ageInDays": 221,
+      "ageInDays": 229,
       "flaggedDate": "2026-07-06",
       "owner": {
         "name": "Matt Bierner",
@@ -3932,7 +3947,7 @@
     {
       "name": "github.copilot.chat.getChangedFilesTool.enabled",
       "addedDate": "2026-05-07",
-      "ageInDays": 214,
+      "ageInDays": 222,
       "flaggedDate": "2026-07-13",
       "owner": {
         "name": "Matt Bierner",
@@ -3950,7 +3965,7 @@
     {
       "name": "github.copilot.chat.gpt55GetChangedFilesTool.enabled",
       "addedDate": "2026-05-07",
-      "ageInDays": 214,
+      "ageInDays": 222,
       "flaggedDate": "2026-07-13",
       "owner": {
         "name": "Matt Bierner",
@@ -3967,7 +3982,7 @@
     {
       "name": "github.copilot.chat.gpt55ReadFileTool.enabled",
       "addedDate": "2026-05-07",
-      "ageInDays": 214,
+      "ageInDays": 222,
       "flaggedDate": "2026-07-13",
       "owner": {
         "name": "Matt Bierner",
@@ -3984,7 +3999,7 @@
     {
       "name": "github.copilot.chat.anthropic.promptCaching.extendedTtlMessages",
       "addedDate": "2026-05-15",
-      "ageInDays": 206,
+      "ageInDays": 214,
       "flaggedDate": "2026-07-20",
       "owner": {
         "name": "Matt Bierner",
@@ -4002,7 +4017,7 @@
     {
       "name": "search.experimental.useIgnoreFilesInFindFiles",
       "addedDate": "2026-05-13",
-      "ageInDays": 208,
+      "ageInDays": 216,
       "flaggedDate": "2026-07-13",
       "owner": {
         "name": "Osvaldo Ortega",
@@ -4018,7 +4033,7 @@
     {
       "name": "github.copilot.chat.agent.longToolCallCachePreservation.enabled",
       "addedDate": "2026-05-29",
-      "ageInDays": 192,
+      "ageInDays": 200,
       "flaggedDate": "2026-08-03",
       "owner": {
         "name": "Vikram Nitin",
@@ -4036,7 +4051,7 @@
     {
       "name": "github.copilot.chat.agent.longToolCallCachePreservation.maxProbes",
       "addedDate": "2026-05-29",
-      "ageInDays": 192,
+      "ageInDays": 200,
       "flaggedDate": "2026-08-03",
       "owner": {
         "name": "Vikram Nitin",
@@ -4054,7 +4069,7 @@
     {
       "name": "github.copilot.chat.gemini3GetChangedFilesTool.enabled",
       "addedDate": "2026-05-29",
-      "ageInDays": 192,
+      "ageInDays": 200,
       "flaggedDate": "2026-08-03",
       "owner": {
         "name": "Vijay Upadya",
@@ -4071,7 +4086,7 @@
     {
       "name": "workbench.browser.experimentalUserTools.enabled",
       "addedDate": "2026-05-29",
-      "ageInDays": 192,
+      "ageInDays": 200,
       "flaggedDate": "2026-08-03",
       "owner": {
         "name": "Joaquín Ruales",
@@ -4087,7 +4102,7 @@
     {
       "name": "github.copilot.chat.gemini35FlashReducedToolUsePrompt.enabled",
       "addedDate": "2026-06-12",
-      "ageInDays": 178,
+      "ageInDays": 186,
       "flaggedDate": "2026-08-17",
       "owner": {
         "name": "Vijay Upadya",
@@ -4104,7 +4119,7 @@
     {
       "name": "chat.editor.localAgent.enabled",
       "addedDate": "2026-06-15",
-      "ageInDays": 175,
+      "ageInDays": 183,
       "flaggedDate": "2026-08-17",
       "owner": {
         "name": "Anthony Kim",
@@ -4120,7 +4135,7 @@
     {
       "name": "github.copilot.chat.tools.grepSearch.outputFormat",
       "addedDate": "2026-06-16",
-      "ageInDays": 174,
+      "ageInDays": 182,
       "flaggedDate": "2026-08-17",
       "owner": {
         "name": "Dirk Bäumer",
@@ -4137,7 +4152,7 @@
     {
       "name": "chat.implicitContext.includeActiveEditor",
       "addedDate": "2026-07-01",
-      "ageInDays": 159,
+      "ageInDays": 167,
       "flaggedDate": "2026-08-31",
       "owner": {
         "name": "Dmitriy Vasyura",
@@ -4153,7 +4168,7 @@
     {
       "name": "github.copilot.chat.responsesApi.promptCacheBreakpoint.enabled",
       "addedDate": "2026-07-02",
-      "ageInDays": 158,
+      "ageInDays": 166,
       "flaggedDate": "2026-09-07",
       "owner": {
         "name": "dileepyavan",
@@ -4170,7 +4185,7 @@
     {
       "name": "github.copilot.chat.tools.grepSearch.defaultMaxResults",
       "addedDate": "2026-06-30",
-      "ageInDays": 160,
+      "ageInDays": 168,
       "flaggedDate": "2026-08-31",
       "owner": {
         "name": "Dirk Bäumer",
@@ -4187,7 +4202,7 @@
     {
       "name": "github.copilot.chat.tools.grepSearch.maxResultsCap",
       "addedDate": "2026-06-30",
-      "ageInDays": 160,
+      "ageInDays": 168,
       "flaggedDate": "2026-08-31",
       "owner": {
         "name": "Dirk Bäumer",
@@ -4204,7 +4219,7 @@
     {
       "name": "breadcrumbs.showEditorType",
       "addedDate": "2026-07-07",
-      "ageInDays": 153,
+      "ageInDays": 161,
       "flaggedDate": "2026-09-07",
       "owner": {
         "name": "Henning Dieterichs",
@@ -4220,7 +4235,7 @@
     {
       "name": "editor.inlineSuggest.edits.longDistanceHintContextLineCount",
       "addedDate": "2026-07-08",
-      "ageInDays": 152,
+      "ageInDays": 160,
       "flaggedDate": "2026-09-07",
       "owner": {
         "name": "Ulugbek Abdullaev",
@@ -4237,7 +4252,7 @@
     {
       "name": "agents.voice.enabled",
       "addedDate": "2026-06-11",
-      "ageInDays": 179,
+      "ageInDays": 187,
       "flaggedDate": "2026-08-17",
       "owner": {
         "name": "Megan Rogge",
@@ -4253,7 +4268,7 @@
     {
       "name": "dictation.enabled",
       "addedDate": "2026-07-23",
-      "ageInDays": 137,
+      "ageInDays": 145,
       "flaggedDate": "2026-09-28",
       "owner": {
         "name": "Megan Rogge",
@@ -4269,7 +4284,7 @@
     {
       "name": "dictation.experimental.llmCleanup",
       "addedDate": "2026-07-23",
-      "ageInDays": 137,
+      "ageInDays": 145,
       "flaggedDate": "2026-09-28",
       "owner": {
         "name": "Megan Rogge",
@@ -4285,7 +4300,7 @@
     {
       "name": "dictation.model",
       "addedDate": "2026-07-23",
-      "ageInDays": 137,
+      "ageInDays": 145,
       "flaggedDate": "2026-09-28",
       "owner": {
         "name": "Megan Rogge",
@@ -4301,7 +4316,7 @@
     {
       "name": "github.copilot.chat.claudeOpus5Prompt.enabled",
       "addedDate": "2026-07-24",
-      "ageInDays": 136,
+      "ageInDays": 144,
       "flaggedDate": "2026-09-28",
       "owner": {
         "name": "Bhavya U",
@@ -4318,7 +4333,7 @@
     {
       "name": "github.copilot.chat.gpt56Verbosity.enabled",
       "addedDate": "2026-07-20",
-      "ageInDays": 140,
+      "ageInDays": 148,
       "flaggedDate": "2026-09-21",
       "owner": {
         "name": "Dileep Yavanmandha",
@@ -4335,7 +4350,7 @@
     {
       "name": "markdown.experimental.richLinks.enabled",
       "addedDate": "2026-08-14",
-      "ageInDays": 115,
+      "ageInDays": 123,
       "flaggedDate": "2026-10-19",
       "owner": {
         "name": "Henning Dieterichs",
@@ -4352,7 +4367,7 @@
     {
       "name": "dictation.experimental.llmCleanupModel",
       "addedDate": "2026-08-17",
-      "ageInDays": 112,
+      "ageInDays": 120,
       "flaggedDate": "2026-10-19",
       "owner": {
         "name": "Megan Rogge",
@@ -4368,7 +4383,7 @@
     {
       "name": "github.copilot.chat.languageContext.typescript7.enabled",
       "addedDate": "2026-08-21",
-      "ageInDays": 108,
+      "ageInDays": 116,
       "flaggedDate": "2026-10-26",
       "owner": {
         "name": "Dirk Bäumer",
@@ -4384,7 +4399,7 @@
     {
       "name": "chat.wslRemoteAgentHostCommand",
       "addedDate": "2026-08-26",
-      "ageInDays": 103,
+      "ageInDays": 111,
       "flaggedDate": "2026-10-26",
       "owner": {
         "name": "Connor Peet",
@@ -4401,7 +4416,7 @@
     {
       "name": "github.copilot.chat.geminiFlashPromptAdditions.enabled",
       "addedDate": "2026-08-29",
-      "ageInDays": 100,
+      "ageInDays": 108,
       "flaggedDate": "2026-11-02",
       "owner": {
         "name": "Vijay Upadya",
@@ -4418,7 +4433,7 @@
     {
       "name": "github.copilot.chat.searchSubagent.subagentSemanticSearchEnabled",
       "addedDate": "2026-09-01",
-      "ageInDays": 97,
+      "ageInDays": 105,
       "flaggedDate": "2026-11-02",
       "owner": {
         "name": "Anisha Agarwal",
@@ -4436,7 +4451,7 @@
     {
       "name": "git.worktreeSymlinkFolders",
       "addedDate": "2026-09-27",
-      "ageInDays": 71,
+      "ageInDays": 79,
       "flaggedDate": "2026-11-30",
       "owner": {
         "name": "Ladislau Szomoru",
@@ -4452,7 +4467,7 @@
     {
       "name": "github.copilot.chat.executionSubagent.turnWisePrompting",
       "addedDate": "2026-09-21",
-      "ageInDays": 77,
+      "ageInDays": 85,
       "flaggedDate": "2026-11-23",
       "owner": {
         "name": "Vikram Nitin",
@@ -4470,7 +4485,7 @@
     {
       "name": "github.copilot.chat.tools.readFile.allowLineAdjustments",
       "addedDate": "2026-09-28",
-      "ageInDays": 70,
+      "ageInDays": 78,
       "flaggedDate": "2026-11-30",
       "owner": {
         "name": "Dirk Bäumer",

@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-07T22:29:52.814Z",
-  "count": 217,
+  "timestamp": "2026-12-15T06:05:49.215Z",
+  "count": 222,
   "settings": [
     {
       "name": "agents.voice.enabled",
@@ -55,7 +55,7 @@
     {
       "name": "breadcrumbs.showEditorType",
       "file": "[VS Code] src/vs/workbench/browser/parts/editor/breadcrumbs.ts",
-      "line": 211,
+      "line": 212,
       "area": "breadcrumbs.showEditorType",
       "default": "true",
       "tags": [
@@ -131,7 +131,7 @@
     {
       "name": "chat.allowAnonymousAccess",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 2587,
+      "line": 2647,
       "area": "chat.allowAnonymousAccess",
       "default": "false",
       "tags": [
@@ -181,7 +181,7 @@
     {
       "name": "chat.editing.explainChanges.enabled",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 594,
+      "line": 599,
       "area": "chat.editing",
       "default": "false",
       "tags": [
@@ -231,7 +231,7 @@
     {
       "name": "chat.experimentalSessionsWindowOverride",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 348,
+      "line": 353,
       "area": "chat.experimentalSessionsWindowOverride",
       "default": "false",
       "tags": [
@@ -256,7 +256,7 @@
     {
       "name": "chat.extensionUnification.enabled",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 2632,
+      "line": 2692,
       "area": "chat.extensionUnification",
       "default": "true",
       "tags": [
@@ -281,7 +281,7 @@
     {
       "name": "chat.implicitContext.enabled",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 540,
+      "line": 545,
       "area": "chat.implicitContext",
       "default": "{",
       "tags": [
@@ -306,7 +306,7 @@
     {
       "name": "chat.implicitContext.includeActiveEditor",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 568,
+      "line": 573,
       "area": "chat.implicitContext",
       "default": "true",
       "tags": [
@@ -326,6 +326,136 @@
         "email": "dmitriv@microsoft.com",
         "date": "2026-07-02",
         "commit": "ed577ee"
+      }
+    },
+    {
+      "name": "chat.nextActionPrediction.suggest.answers",
+      "file": "[VS Code] src/vs/workbench/contrib/chat/browser/sessionObserver/sessionObserver.contribution.ts",
+      "line": 84,
+      "area": "chat.nextActionPrediction",
+      "default": "true",
+      "tags": [
+        "experimental",
+        "advanced"
+      ],
+      "repoPath": "./vscode",
+      "repoFile": "src/vs/workbench/contrib/chat/browser/sessionObserver/sessionObserver.contribution.ts",
+      "repoName": "VS Code",
+      "addedDate": "2026-12-14",
+      "addedCommit": "351e9b0",
+      "addedBy": {
+        "name": "Julia Gong",
+        "email": "113055677+juliagongms@users.noreply.github.com"
+      },
+      "owner": {
+        "name": "Julia Gong",
+        "email": "113055677+juliagongms@users.noreply.github.com",
+        "date": "2026-12-14",
+        "commit": "351e9b0"
+      }
+    },
+    {
+      "name": "chat.nextActionPrediction.suggest.planReviews",
+      "file": "[VS Code] src/vs/workbench/contrib/chat/browser/sessionObserver/sessionObserver.contribution.ts",
+      "line": 93,
+      "area": "chat.nextActionPrediction",
+      "default": "true",
+      "tags": [
+        "experimental",
+        "advanced"
+      ],
+      "repoPath": "./vscode",
+      "repoFile": "src/vs/workbench/contrib/chat/browser/sessionObserver/sessionObserver.contribution.ts",
+      "repoName": "VS Code",
+      "addedDate": "2026-12-14",
+      "addedCommit": "351e9b0",
+      "addedBy": {
+        "name": "Julia Gong",
+        "email": "113055677+juliagongms@users.noreply.github.com"
+      },
+      "owner": {
+        "name": "Julia Gong",
+        "email": "113055677+juliagongms@users.noreply.github.com",
+        "date": "2026-12-14",
+        "commit": "351e9b0"
+      }
+    },
+    {
+      "name": "chat.nextActionPrediction.suggest.redrafts",
+      "file": "[VS Code] src/vs/workbench/contrib/chat/browser/sessionObserver/sessionObserver.contribution.ts",
+      "line": 75,
+      "area": "chat.nextActionPrediction",
+      "default": "true",
+      "tags": [
+        "experimental",
+        "advanced"
+      ],
+      "repoPath": "./vscode",
+      "repoFile": "src/vs/workbench/contrib/chat/browser/sessionObserver/sessionObserver.contribution.ts",
+      "repoName": "VS Code",
+      "addedDate": "2026-12-14",
+      "addedCommit": "351e9b0",
+      "addedBy": {
+        "name": "Julia Gong",
+        "email": "113055677+juliagongms@users.noreply.github.com"
+      },
+      "owner": {
+        "name": "Julia Gong",
+        "email": "113055677+juliagongms@users.noreply.github.com",
+        "date": "2026-12-14",
+        "commit": "351e9b0"
+      }
+    },
+    {
+      "name": "chat.nextActionPrediction.suggest.replies",
+      "file": "[VS Code] src/vs/workbench/contrib/chat/browser/sessionObserver/sessionObserver.contribution.ts",
+      "line": 57,
+      "area": "chat.nextActionPrediction",
+      "default": "true",
+      "tags": [
+        "experimental",
+        "advanced"
+      ],
+      "repoPath": "./vscode",
+      "repoFile": "src/vs/workbench/contrib/chat/browser/sessionObserver/sessionObserver.contribution.ts",
+      "repoName": "VS Code",
+      "addedDate": "2026-12-14",
+      "addedCommit": "351e9b0",
+      "addedBy": {
+        "name": "Julia Gong",
+        "email": "113055677+juliagongms@users.noreply.github.com"
+      },
+      "owner": {
+        "name": "Julia Gong",
+        "email": "113055677+juliagongms@users.noreply.github.com",
+        "date": "2026-12-14",
+        "commit": "351e9b0"
+      }
+    },
+    {
+      "name": "chat.nextActionPrediction.suggest.steers",
+      "file": "[VS Code] src/vs/workbench/contrib/chat/browser/sessionObserver/sessionObserver.contribution.ts",
+      "line": 66,
+      "area": "chat.nextActionPrediction",
+      "default": "true",
+      "tags": [
+        "experimental",
+        "advanced"
+      ],
+      "repoPath": "./vscode",
+      "repoFile": "src/vs/workbench/contrib/chat/browser/sessionObserver/sessionObserver.contribution.ts",
+      "repoName": "VS Code",
+      "addedDate": "2026-12-14",
+      "addedCommit": "351e9b0",
+      "addedBy": {
+        "name": "Julia Gong",
+        "email": "113055677+juliagongms@users.noreply.github.com"
+      },
+      "owner": {
+        "name": "Julia Gong",
+        "email": "113055677+juliagongms@users.noreply.github.com",
+        "date": "2026-12-14",
+        "commit": "351e9b0"
       }
     },
     {
@@ -383,7 +513,7 @@
     {
       "name": "dictation.enabled",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 373,
+      "line": 378,
       "area": "dictation.enabled",
       "default": "true",
       "tags": [
@@ -408,7 +538,7 @@
     {
       "name": "dictation.experimental.llmCleanup",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 442,
+      "line": 447,
       "area": "dictation.experimental",
       "default": "true",
       "tags": [
@@ -433,7 +563,7 @@
     {
       "name": "dictation.experimental.llmCleanupModel",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 459,
+      "line": 464,
       "area": "dictation.experimental",
       "default": "'auto'",
       "tags": [
@@ -458,7 +588,7 @@
     {
       "name": "dictation.model",
       "file": "[VS Code] src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts",
-      "line": 390,
+      "line": 395,
       "area": "dictation.model",
       "default": "<computed>",
       "tags": [
@@ -784,7 +914,7 @@
     {
       "name": "editor.inlineSuggest.edits.longDistanceHintContextLineCount",
       "file": "[VS Code] src/vs/editor/common/config/editorOptions.ts",
-      "line": 4863,
+      "line": 4868,
       "area": "editor.inlineSuggest",
       "default": "defaults.edits.longDistanceHintContextLineCount",
       "tags": [
@@ -810,7 +940,7 @@
     {
       "name": "editor.inlineSuggest.edits.showLongDistanceHint",
       "file": "[VS Code] src/vs/editor/common/config/editorOptions.ts",
-      "line": 4857,
+      "line": 4862,
       "area": "editor.inlineSuggest",
       "default": "defaults.edits.showLongDistanceHint",
       "tags": [
@@ -836,7 +966,7 @@
     {
       "name": "editor.inlineSuggest.experimental.emptyResponseInformation",
       "file": "[VS Code] src/vs/editor/common/config/editorOptions.ts",
-      "line": 4816,
+      "line": 4821,
       "area": "editor.inlineSuggest",
       "default": "defaults.experimental.emptyResponseInformation",
       "tags": [
@@ -861,7 +991,7 @@
     {
       "name": "editor.inlineSuggest.experimental.showOnSuggestConflict",
       "file": "[VS Code] src/vs/editor/common/config/editorOptions.ts",
-      "line": 4834,
+      "line": 4839,
       "area": "editor.inlineSuggest",
       "default": "defaults.experimental.showOnSuggestConflict",
       "tags": [
@@ -886,7 +1016,7 @@
     {
       "name": "editor.inlineSuggest.experimental.suppressInlineSuggestions",
       "file": "[VS Code] src/vs/editor/common/config/editorOptions.ts",
-      "line": 4807,
+      "line": 4812,
       "area": "editor.inlineSuggest",
       "default": "defaults.experimental.suppressInlineSuggestions",
       "tags": [
@@ -911,7 +1041,7 @@
     {
       "name": "editor.inlineSuggest.triggerCommandOnProviderChange",
       "file": "[VS Code] src/vs/editor/common/config/editorOptions.ts",
-      "line": 4825,
+      "line": 4830,
       "area": "editor.inlineSuggest",
       "default": "defaults.triggerCommandOnProviderChange",
       "tags": [
@@ -4949,27 +5079,27 @@
     },
     {
       "name": "imageCarousel.explorerContextMenu.enabled",
-      "file": "[VS Code] src/vs/workbench/contrib/imageCarousel/browser/imageCarousel.contribution.ts",
-      "line": 42,
+      "file": "[VS Code] src/vs/workbench/contrib/imageCarousel/common/imageCarouselConfiguration.ts",
+      "line": 17,
       "area": "imageCarousel.explorerContextMenu",
       "default": "true",
       "tags": [
         "experimental"
       ],
       "repoPath": "./vscode",
-      "repoFile": "src/vs/workbench/contrib/imageCarousel/browser/imageCarousel.contribution.ts",
+      "repoFile": "src/vs/workbench/contrib/imageCarousel/common/imageCarouselConfiguration.ts",
       "repoName": "VS Code",
-      "addedDate": "2026-03-13",
-      "addedCommit": "6cd9d43",
+      "addedDate": "2026-12-10",
+      "addedCommit": "fa95c3d",
       "addedBy": {
-        "name": "Tyler James Leonhardt",
-        "email": "2644648+TylerLeonhardt@users.noreply.github.com"
+        "name": "Osvaldo Ortega",
+        "email": "48293249+osortega@users.noreply.github.com"
       },
       "owner": {
-        "name": "Tyler James Leonhardt",
-        "email": "2644648+TylerLeonhardt@users.noreply.github.com",
-        "date": "2026-03-13",
-        "commit": "6cd9d43"
+        "name": "Osvaldo Ortega",
+        "email": "48293249+osortega@users.noreply.github.com",
+        "date": "2026-12-10",
+        "commit": "fa95c3d"
       }
     },
     {
@@ -5025,7 +5155,7 @@
     {
       "name": "markdown.editor.initialMode",
       "file": "[VS Code] extensions/markdown-language-features/package.json",
-      "line": 1654,
+      "line": 1756,
       "area": "markdown.editor",
       "default": "\"read\"",
       "tags": [
@@ -5051,7 +5181,7 @@
     {
       "name": "markdown.experimental.richLinks.enabled",
       "file": "[VS Code] extensions/markdown-language-features/package.json",
-      "line": 1630,
+      "line": 1732,
       "area": "markdown.experimental",
       "default": "true",
       "tags": [
@@ -5202,7 +5332,7 @@
     {
       "name": "sessions.keepAwakeWhileWorking",
       "file": "[VS Code] src/vs/platform/agentHost/common/agentHostStarter.config.contribution.ts",
-      "line": 247,
+      "line": 249,
       "area": "sessions.keepAwakeWhileWorking",
       "default": null,
       "tags": [
@@ -5327,7 +5457,7 @@
     {
       "name": "workbench.commandPalette.experimental.askChatLocation",
       "file": "[VS Code] src/vs/workbench/browser/workbench.contribution.ts",
-      "line": 558,
+      "line": 566,
       "area": "workbench.commandPalette",
       "default": null,
       "tags": [
@@ -5352,7 +5482,7 @@
     {
       "name": "workbench.commandPalette.experimental.enableNaturalLanguageSearch",
       "file": "[VS Code] src/vs/workbench/browser/workbench.contribution.ts",
-      "line": 575,
+      "line": 583,
       "area": "workbench.commandPalette",
       "default": null,
       "tags": [
@@ -5377,7 +5507,7 @@
     {
       "name": "workbench.commandPalette.experimental.suggestCommands",
       "file": "[VS Code] src/vs/workbench/browser/workbench.contribution.ts",
-      "line": 552,
+      "line": 560,
       "area": "workbench.commandPalette",
       "default": null,
       "tags": [
@@ -5402,7 +5532,7 @@
     {
       "name": "workbench.commandPalette.showAskInChat",
       "file": "[VS Code] src/vs/workbench/browser/workbench.contribution.ts",
-      "line": 569,
+      "line": 577,
       "area": "workbench.commandPalette",
       "default": null,
       "tags": [
@@ -5427,7 +5557,7 @@
     {
       "name": "workbench.editor.experimental.emptyEditorHintActions",
       "file": "[VS Code] src/vs/workbench/browser/workbench.contribution.ts",
-      "line": 183,
+      "line": 185,
       "area": "workbench.editor",
       "default": null,
       "tags": [],
@@ -5450,7 +5580,7 @@
     {
       "name": "workbench.editor.experimental.emptyEditorHintOpenInMarkdownEditor",
       "file": "[VS Code] src/vs/workbench/browser/workbench.contribution.ts",
-      "line": 190,
+      "line": 192,
       "area": "workbench.editor",
       "default": null,
       "tags": [],
@@ -5544,7 +5674,7 @@
     {
       "name": "workbench.secondarySideBar.forceMaximized",
       "file": "[VS Code] src/vs/workbench/browser/workbench.contribution.ts",
-      "line": 656,
+      "line": 665,
       "area": "workbench.secondarySideBar",
       "default": "false",
       "tags": [
@@ -5569,7 +5699,7 @@
     {
       "name": "workbench.welcomePage.experimentalOnboarding",
       "file": "[VS Code] src/vs/workbench/contrib/welcomeGettingStarted/browser/gettingStarted.contribution.ts",
-      "line": 322,
+      "line": 339,
       "area": "workbench.welcomePage",
       "default": "true",
       "tags": [
